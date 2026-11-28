@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28 06:42:44",
- "base_generated_at": "2026-11-28 06:42:35",
+ "generated_at": "2026-11-29 06:27:17",
+ "base_generated_at": "2026-11-29 06:27:12",
  "source": "live",
  "thresholds": {
   "SPLIT_WINDOW_DAYS": 7,
@@ -18,27 +18,27 @@
   "YEAR_END_MIN_SHARE": 0.25
  },
  "summary": {
-  "total": 307,
+  "total": 309,
   "by_type": {
    "CONCENTRATION": 3,
-   "SPLIT": 279,
+   "SPLIT": 281,
    "NEWCOMER": 25
   },
   "amount_by_type": {
    "CONCENTRATION": 13777525300,
-   "SPLIT": 9416751580,
+   "SPLIT": 9498314580,
    "NEWCOMER": 105571261460
   },
-  "contracts": 11961,
-  "contract_amount": 947012856488,
+  "contracts": 12005,
+  "contract_amount": 947541565958,
   "agencies": 20,
   "by_agency": [
    {
     "id": "goe",
     "name": "강원특별자치도교육청",
     "category": "교육청",
-    "contracts": 1237,
-    "amount": 110280380550,
+    "contracts": 1241,
+    "amount": 110286825850,
     "anomalies": 19,
     "by_type": {
      "SPLIT": 17,
@@ -51,23 +51,23 @@
     "id": "chuncheon",
     "name": "춘천시",
     "category": "시군",
-    "contracts": 1195,
-    "amount": 88306581710,
-    "anomalies": 30,
+    "contracts": 1209,
+    "amount": 88481576710,
+    "anomalies": 32,
     "by_type": {
      "CONCENTRATION": 1,
-     "SPLIT": 27,
+     "SPLIT": 29,
      "NEWCOMER": 2
     },
     "status": "성공",
-    "source": "홈페이지 + 나라장터 API"
+    "source": "나라장터 API"
    },
    {
     "id": "wonju",
     "name": "원주시",
     "category": "시군",
-    "contracts": 1125,
-    "amount": 48184975140,
+    "contracts": 1132,
+    "amount": 48216257140,
     "anomalies": 18,
     "by_type": {
      "SPLIT": 16,
@@ -80,8 +80,8 @@
     "id": "gangneung",
     "name": "강릉시",
     "category": "시군",
-    "contracts": 867,
-    "amount": 61516521620,
+    "contracts": 871,
+    "amount": 61618510520,
     "anomalies": 12,
     "by_type": {
      "SPLIT": 10,
@@ -94,8 +94,8 @@
     "id": "donghae",
     "name": "동해시",
     "category": "시군",
-    "contracts": 331,
-    "amount": 19188620350,
+    "contracts": 334,
+    "amount": 19270179620,
     "anomalies": 6,
     "by_type": {
      "SPLIT": 5,
@@ -108,8 +108,8 @@
     "id": "hongcheon",
     "name": "홍천군",
     "category": "시군",
-    "contracts": 737,
-    "amount": 71962805170,
+    "contracts": 742,
+    "amount": 72022894170,
     "anomalies": 21,
     "by_type": {
      "SPLIT": 20,
@@ -122,8 +122,8 @@
     "id": "gwd",
     "name": "강원특별자치도",
     "category": "도청",
-    "contracts": 660,
-    "amount": 68146556936,
+    "contracts": 666,
+    "amount": 68197074936,
     "anomalies": 14,
     "by_type": {
      "CONCENTRATION": 1,
@@ -165,8 +165,8 @@
     "id": "yeongwol",
     "name": "영월군",
     "category": "시군",
-    "contracts": 371,
-    "amount": 57051322175,
+    "contracts": 372,
+    "amount": 57073154175,
     "anomalies": 18,
     "by_type": {
      "SPLIT": 17,
@@ -313,10 +313,10 @@
   ]
  },
  "contract_stats": {
-  "total": 11961,
+  "total": 12005,
   "bad_dates": 1,
-  "with_amount": 11957,
-  "with_vendor": 11913,
+  "with_amount": 12001,
+  "with_vendor": 11957,
   "period": [
    "2026-08-10",
    "2029-01-29"
@@ -396,19 +396,19 @@
    "type": "CONCENTRATION",
    "type_label": "일감 몰아주기",
    "severity": "상",
-   "title": "농업정책과 농정기획 · 춘천시산림조합 점유율 73.3%",
+   "title": "농업정책과 농정기획 · 춘천시산림조합 점유율 71.8%",
    "vendor": "춘천시산림조합",
    "agency": "춘천시",
    "department": "농업정책과 농정기획",
    "amount": 3918924340,
    "count": 17,
-   "summary": "농업정책과 농정기획 계약 53.5억 원 중 춘천시산림조합이 39.2억 원 (73.3%, 17건 / 모집단 80건)",
+   "summary": "농업정책과 농정기획 계약 54.6억 원 중 춘천시산림조합이 39.2억 원 (71.8%, 17건 / 모집단 90건)",
    "threshold": "부서 내 한 업체 점유율 35% 초과 & 3건 이상 & 5,000만 원 이상",
    "facts": {
-    "모집단 금액": 5348113740,
-    "모집단 건수": 80,
+    "모집단 금액": 5460031940,
+    "모집단 건수": 90,
     "업체 금액": 3918924340,
-    "점유율": "73.3%",
+    "점유율": "71.8%",
     "건수": 17
    },
    "checks": [
@@ -1684,19 +1684,19 @@
    "type": "CONCENTRATION",
    "type_label": "일감 몰아주기",
    "severity": "중",
-   "title": "관리운영과 · 춘천시산림조합 점유율 42.4%",
+   "title": "관리운영과 · 춘천시산림조합 점유율 41.1%",
    "vendor": "춘천시산림조합",
    "agency": "강원특별자치도",
    "department": "관리운영과",
    "amount": 690712000,
    "count": 3,
-   "summary": "관리운영과 계약 16.3억 원 중 춘천시산림조합이 6.9억 원 (42.4%, 3건 / 모집단 14건)",
+   "summary": "관리운영과 계약 16.8억 원 중 춘천시산림조합이 6.9억 원 (41.1%, 3건 / 모집단 20건)",
    "threshold": "부서 내 한 업체 점유율 35% 초과 & 3건 이상 & 5,000만 원 이상",
    "facts": {
-    "모집단 금액": 1628363000,
-    "모집단 건수": 14,
+    "모집단 금액": 1678881000,
+    "모집단 건수": 20,
     "업체 금액": 690712000,
-    "점유율": "42.4%",
+    "점유율": "41.1%",
     "건수": 3
    },
    "checks": [
@@ -3932,6 +3932,77 @@
    "agency_id": "hoengseong"
   },
   {
+   "id": "split-chuncheon:2ec6fdfe929b-chuncheon:b74a0cd",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "춘천시 회계과 · 빈집정비(활용)사업(봉의동 99-1) 철거공사 건설폐기물 처리 용역",
+   "vendor": "(주)강토개발",
+   "agency": "춘천시",
+   "department": "회계과",
+   "amount": 43624000,
+   "count": 3,
+   "summary": "(주)강토개발이 7일 안에 3건을 나눠 받음 · 합산 4,362만 원 (건별 최대 1,934만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 43624000,
+    "건수": 3,
+    "건별금액": [
+     19340000,
+     13350000,
+     10934000
+    ],
+    "기간": "2026-11-20 ~ 2026-11-27"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "chuncheon:fbf36f1987b3",
+     "agency_id": "chuncheon",
+     "agency": "춘천시",
+     "department": "회계과",
+     "contract_no": "R26TE20100860",
+     "title": "빈집정비(활용)사업(봉의동 99-1) 철거공사 건설폐기물 처리 용역",
+     "amount": 13350000,
+     "contract_date": "2026-11-20",
+     "vendor": "(주)강토개발",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02450707&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "chuncheon:2ec6fdfe929b",
+     "agency_id": "chuncheon",
+     "agency": "춘천시",
+     "department": "회계과",
+     "contract_no": "R26TE20369200",
+     "title": "소양정길(소양로1가) 도로정비 공사 건설폐기물 처리 용역",
+     "amount": 10934000,
+     "contract_date": "2026-11-26",
+     "vendor": "(주)강토개발",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02164298&ctrtChgOrd=02&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "chuncheon:b74a0cd66cee",
+     "agency_id": "chuncheon",
+     "agency": "춘천시",
+     "department": "회계과",
+     "contract_no": "R26TE20369291",
+     "title": "2026 하천정비 민원해소사업(노일천, 남산면 방곡리 471-6번지 일원) 건설폐기물 처리 용역",
+     "amount": 19340000,
+     "contract_date": "2026-11-27",
+     "vendor": "(주)강토개발",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01888332&ctrtChgOrd=03&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "chuncheon"
+  },
+  {
    "id": "split-wonju:0d5e73c43a0c-wonju:539927142042",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -4001,6 +4072,77 @@
     }
    ],
    "agency_id": "wonju"
+  },
+  {
+   "id": "split-chuncheon:23bbabf7167f-chuncheon:2ec6fdf",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "춘천시 회계과 · 2026 하천정비 민원해소사업(노일천, 남산면 방곡리 471-6번지 일원",
+   "vendor": "(주)강토개발",
+   "agency": "춘천시",
+   "department": "회계과",
+   "amount": 42904000,
+   "count": 3,
+   "summary": "(주)강토개발이 7일 안에 3건을 나눠 받음 · 합산 4,290만 원 (건별 최대 1,862만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 42904000,
+    "건수": 3,
+    "건별금액": [
+     18620000,
+     13350000,
+     10934000
+    ],
+    "기간": "2026-11-19 ~ 2026-11-26"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "chuncheon:23bbabf7167f",
+     "agency_id": "chuncheon",
+     "agency": "춘천시",
+     "department": "회계과",
+     "contract_no": "R26TE20100548",
+     "title": "2026 하천정비 민원해소사업(노일천, 남산면 방곡리 471-6번지 일원) 건설폐기물 처리 용역",
+     "amount": 18620000,
+     "contract_date": "2026-11-19",
+     "vendor": "(주)강토개발",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01888332&ctrtChgOrd=02&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "chuncheon:fbf36f1987b3",
+     "agency_id": "chuncheon",
+     "agency": "춘천시",
+     "department": "회계과",
+     "contract_no": "R26TE20100860",
+     "title": "빈집정비(활용)사업(봉의동 99-1) 철거공사 건설폐기물 처리 용역",
+     "amount": 13350000,
+     "contract_date": "2026-11-20",
+     "vendor": "(주)강토개발",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02450707&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "chuncheon:2ec6fdfe929b",
+     "agency_id": "chuncheon",
+     "agency": "춘천시",
+     "department": "회계과",
+     "contract_no": "R26TE20369200",
+     "title": "소양정길(소양로1가) 도로정비 공사 건설폐기물 처리 용역",
+     "amount": 10934000,
+     "contract_date": "2026-11-26",
+     "vendor": "(주)강토개발",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02164298&ctrtChgOrd=02&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "chuncheon"
   },
   {
    "id": "split-samcheok:9b2fdf04855b-samcheok:a9b7aa8c9",
@@ -8972,63 +9114,6 @@
    "agency_id": "goe"
   },
   {
-   "id": "split-chuncheon:23bbabf7167f-chuncheon:fbf36f1",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "춘천시 회계과 · 2026 하천정비 민원해소사업(노일천, 남산면 방곡리 471-6번지 일원",
-   "vendor": "(주)강토개발",
-   "agency": "춘천시",
-   "department": "회계과",
-   "amount": 31970000,
-   "count": 2,
-   "summary": "(주)강토개발이 7일 안에 2건을 나눠 받음 · 합산 3,197만 원 (건별 최대 1,862만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 31970000,
-    "건수": 2,
-    "건별금액": [
-     18620000,
-     13350000
-    ],
-    "기간": "2026-11-19 ~ 2026-11-20"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "chuncheon:23bbabf7167f",
-     "agency_id": "chuncheon",
-     "agency": "춘천시",
-     "department": "회계과",
-     "contract_no": "R26TE20100548",
-     "title": "2026 하천정비 민원해소사업(노일천, 남산면 방곡리 471-6번지 일원) 건설폐기물 처리 용역",
-     "amount": 18620000,
-     "contract_date": "2026-11-19",
-     "vendor": "(주)강토개발",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01888332&ctrtChgOrd=02&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "chuncheon:fbf36f1987b3",
-     "agency_id": "chuncheon",
-     "agency": "춘천시",
-     "department": "회계과",
-     "contract_no": "R26TE20100860",
-     "title": "빈집정비(활용)사업(봉의동 99-1) 철거공사 건설폐기물 처리 용역",
-     "amount": 13350000,
-     "contract_date": "2026-11-20",
-     "vendor": "(주)강토개발",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02450707&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    }
-   ],
-   "agency_id": "chuncheon"
-  },
-  {
    "id": "split-hwacheon:c32934c1c9ed-hwacheon:d7abf8a43",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -12273,6 +12358,63 @@
     }
    ],
    "agency_id": "hongcheon"
+  },
+  {
+   "id": "split-chuncheon:36eb1704988e-chuncheon:dbf2cb4",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "춘천시 회계과 · 2026 도시계획도로 개설 및 개선사업(현진에버빌 3차 일원) 건설폐기물",
+   "vendor": "(자)강원산업",
+   "agency": "춘천시",
+   "department": "회계과",
+   "amount": 27005000,
+   "count": 2,
+   "summary": "(자)강원산업이 7일 안에 2건을 나눠 받음 · 합산 2,700만 원 (건별 최대 1,908만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 27005000,
+    "건수": 2,
+    "건별금액": [
+     19080000,
+     7925000
+    ],
+    "기간": "2026-11-24 ~ 2026-11-27"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "chuncheon:dbf2cb4d3f44",
+     "agency_id": "chuncheon",
+     "agency": "춘천시",
+     "department": "회계과",
+     "contract_no": "R26TE20275030",
+     "title": "2026 도시계획도로 개설 및 개선사업(현진에버빌 3차 일원) 건설폐기물 처리 용역",
+     "amount": 19080000,
+     "contract_date": "2026-11-24",
+     "vendor": "(자)강원산업",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02465198&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "chuncheon:36eb1704988e",
+     "agency_id": "chuncheon",
+     "agency": "춘천시",
+     "department": "회계과",
+     "contract_no": "R26TE20369232",
+     "title": "교통사고 잦은 곳 개선사업(온의사거리) 건설폐기물 처리 용역",
+     "amount": 7925000,
+     "contract_date": "2026-11-27",
+     "vendor": "(자)강원산업",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01880293&ctrtChgOrd=05&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "chuncheon"
   },
   {
    "id": "split-chuncheon:0484d053f62b-chuncheon:100df18",
@@ -15663,14 +15805,14 @@
    "agency_id": "goseong"
   },
   {
-   "id": "split-chuncheon:a0717624b8f1-chuncheon:a99d925",
+   "id": "split-chuncheon:92393d412ce7-chuncheon:c5e5812",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
    "severity": "중",
-   "title": "춘천시 농업정책과 · 2026년 소나무재선충병 방제사업(오월리 가구뱅이골, 뒷골, 성지골지구)",
+   "title": "춘천시 농업정책과 농정기획 · 2026년 소나무재선충병 방제사업(오월리 가구뱅이골, 뒷골, 성지골지구)",
    "vendor": "세일산림기술사사무소",
    "agency": "춘천시",
-   "department": "농업정책과",
+   "department": "농업정책과 농정기획",
    "amount": 22420000,
    "count": 2,
    "summary": "세일산림기술사사무소가 7일 안에 2건을 나눠 받음 · 합산 2,242만 원 (건별 최대 1,359만 원)",
@@ -15691,29 +15833,29 @@
    ],
    "contracts": [
     {
-     "id": "chuncheon:a0717624b8f1",
+     "id": "chuncheon:c5e5812ced93",
      "agency_id": "chuncheon",
      "agency": "춘천시",
-     "department": "농업정책과",
-     "contract_no": "202600218180",
-     "title": "2026년 소나무재선충병 방제사업(오월리 가구뱅이골, 뒷골, 성지골지구) 감리용역 시행 결의",
+     "department": "농업정책과 농정기획",
+     "contract_no": "R26TE20209635",
+     "title": "2026년 소나무재선충병 방제사업(오월리 가구뱅이골, 뒷골, 성지골지구) 감리 용역",
      "amount": 13588000,
      "contract_date": "2026-11-25",
      "vendor": "세일산림기술사사무소",
-     "detail_url": "https://www.chuncheon.go.kr/contract/data/data1/data1-4/detail?ctrtAcctBookMngNo=202600218180",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02461139&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
      "source_type": "both"
     },
     {
-     "id": "chuncheon:a99d92522b65",
+     "id": "chuncheon:92393d412ce7",
      "agency_id": "chuncheon",
      "agency": "춘천시",
-     "department": "농업정책과",
-     "contract_no": "202600218183",
-     "title": "2026년 소나무재선충병 방제사업(지암리 심방골, 미야골지구) 감리용역 시행 결의",
+     "department": "농업정책과 농정기획",
+     "contract_no": "R26TE20205488",
+     "title": "2026년 소나무재선충병 방제사업(지암리 심방골, 미야골지구) 감리 용역",
      "amount": 8832000,
      "contract_date": "2026-11-25",
      "vendor": "세일산림기술사사무소",
-     "detail_url": "https://www.chuncheon.go.kr/contract/data/data1/data1-4/detail?ctrtAcctBookMngNo=202600218183",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02455104&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
      "source_type": "both"
     }
    ],
@@ -16575,14 +16717,14 @@
    "agency_id": "hoengseong"
   },
   {
-   "id": "split-chuncheon:6fceedc36b2c-chuncheon:7d81130",
+   "id": "split-chuncheon:c4caccce3fef-chuncheon:dbcafe6",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
    "severity": "중",
-   "title": "춘천시 농업정책과 · 2026년 소나무재선충병 방제사업(지내리 골안골, 사태골지구) 감리용역 ",
+   "title": "춘천시 농업정책과 농정기획 · 2026년 소나무재선충병 방제사업(지내리 골안골, 사태골지구) 감리 용역",
    "vendor": "(주)수이엔지",
    "agency": "춘천시",
-   "department": "농업정책과",
+   "department": "농업정책과 농정기획",
    "amount": 21752000,
    "count": 2,
    "summary": "(주)수이엔지가 7일 안에 2건을 나눠 받음 · 합산 2,175만 원 (건별 최대 1,370만 원)",
@@ -16603,29 +16745,29 @@
    ],
    "contracts": [
     {
-     "id": "chuncheon:6fceedc36b2c",
+     "id": "chuncheon:dbcafe68fdd7",
      "agency_id": "chuncheon",
      "agency": "춘천시",
-     "department": "농업정책과",
-     "contract_no": "202600218184",
-     "title": "2026년 소나무재선충병 방제사업(지내리 골안골, 사태골지구) 감리용역 시행 결의",
+     "department": "농업정책과 농정기획",
+     "contract_no": "R26TE20205394",
+     "title": "2026년 소나무재선충병 방제사업(지내리 골안골, 사태골지구) 감리 용역",
      "amount": 13703000,
      "contract_date": "2026-11-25",
      "vendor": "(주)수이엔지",
-     "detail_url": "https://www.chuncheon.go.kr/contract/data/data1/data1-4/detail?ctrtAcctBookMngNo=202600218184",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02455107&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
      "source_type": "both"
     },
     {
-     "id": "chuncheon:7d81130f3a9c",
+     "id": "chuncheon:c4caccce3fef",
      "agency_id": "chuncheon",
      "agency": "춘천시",
-     "department": "농업정책과",
-     "contract_no": "202600218186",
-     "title": "2026년 소나무재선충병 방제사업(지촌리 큰알미산, 오탄리 소말미산지구) 감리용역 시행 결의",
+     "department": "농업정책과 농정기획",
+     "contract_no": "R26TE20205131",
+     "title": "2026년 소나무재선충병 방제사업(지촌리 큰알미산, 오탄리 소말미산지구) 감리 용역",
      "amount": 8049000,
      "contract_date": "2026-11-25",
      "vendor": "(주)수이엔지",
-     "detail_url": "https://www.chuncheon.go.kr/contract/data/data1/data1-4/detail?ctrtAcctBookMngNo=202600218186",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02461151&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
      "source_type": "both"
     }
    ],
