@@ -695,6 +695,7 @@ def p_yanggu_ajax(ag, http, pages):
     (js/basis/optionalList.js)가 쓰는 파라미터를 그대로 보낸다.
     """
     items = []
+    stale = 0
     row_num = int(ag.get("row_num", 50))
     for pg in range(1, pages + 1):
         payload = json.dumps({
@@ -714,6 +715,10 @@ def p_yanggu_ajax(ag, http, pages):
             ymd = str(r.get("ctrtYmd") or "")
             date = (f"{ymd[:4]}-{ymd[4:6]}-{ymd[6:8]}" if re.fullmatch(r"\d{8}", ymd)
                     else norm_date(ymd))
+            # 원자료가 옛 연도 아카이브를 내려주는 기관 방지(인제군은 목록이 2023-12에서 끝난다)
+            if date and date < (datetime.now(KST) - timedelta(days=400)).strftime("%Y-%m-%d"):
+                stale += 1
+                continue
             vendor = (r.get("custNm") or "").strip()
             no = r.get("ctrtAcctBookMngNo") or ""
             items.append(rec(ag["id"], ag["category"], ag["name"],
@@ -732,6 +737,8 @@ def p_yanggu_ajax(ag, http, pages):
         print(f"    · {ag['name']} {pg}페이지 {len(rows)}건 / 전체 {data.get('totalCount')}건")
         if len(rows) < row_num:
             break
+    if stale:
+        print(f"    ! {ag['name']} 기간 밖(400일 이전) {stale}건 제외")
     return items
 
 
