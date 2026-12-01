@@ -199,14 +199,17 @@ python3 scripts/fetch_contracts.py --full   # 20개 기관 전부 API까지 합�
 
 ## 4. 매일 갱신
 
-### (A) GitHub Actions (권장 · 서버 불필요)
+### (A) GitHub Actions (지금은 꺼 둠)
 
-`.github/workflows/update-data.yml` 이 매일 **06:10 KST**(21:10 UTC)에 수집·탐지 후
-`data/*.json` 을 자동 커밋합니다.
+`.github/workflows/update-data.yml` 은 YAML 들여쓰기가 깨져 있어 매일 06:10 KST 에
+아무것도 못 하고 **실패 알림만** 보냈습니다. 그래서 이 워크플로는 **비활성(disabled_manually)**
+으로 꺼 두었고, 대신 **매일 06:15 KST** 에 도는 별도 자동화가 `scripts/fetch_contracts.py` →
+`scripts/detect_anomalies.py` 를 실행해 `data/*.json` 을 커밋·푸시합니다(실제 수집은 이쪽이 담당).
 
-- 저장소 → Settings → Actions → General → **Workflow permissions: Read and write** 로 설정
-- API 키를 쓰려면 Settings → Secrets → Actions 에 `DATA_GO_KR_KEY` 추가 (선택)
-- Actions 탭 → `update-data` → **Run workflow** 로 수동 실행도 가능
+- 워크플로를 되살리려면 `.github/workflows/update-data.yml` 을 `scripts/update-data.yml.fixed.txt` 내용으로 바꾼 뒤
+  Actions 탭 → `update-data` → **Enable workflow**
+- 되살릴 때는 저장소 → Settings → Actions → General → **Workflow permissions: Read and write**,
+  API 키는 Settings → Secrets → Actions 에 `DATA_GO_KR_KEY` 추가(선택)
 
 ### (B) 내 PC에서 (수동/ cron)
 
