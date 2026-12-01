@@ -688,6 +688,22 @@ def p_table_post_multi(ag, http, pages):
     return items
 
 
+def is_garbled(*vals):
+    """응답이 깨져 바이너리·치환문자가 섞인 값인지.
+
+    2026-11-30 인제군 AJAX 응답에 필드가 NUL 로 채워진 행이 한 건 섞여
+    업체명이 깨진 계약처럼 데이터에 남았다. 그런 행은 실제 계약이 아니므로 버린다.
+    """
+    for v in vals:
+        if not isinstance(v, str) or not v:
+            continue
+        if "\x00" in v or "\ufffd" in v:
+            return True
+        if any(ord(ch) < 32 and ch not in "\t\n\r" for ch in v):
+            return True
+    return False
+
+
 def p_yanggu_ajax(ag, http, pages):
     """양구군 수의계약현황(jqGrid 목록).
 
@@ -696,6 +712,7 @@ def p_yanggu_ajax(ag, http, pages):
     """
     items = []
     stale = 0
+    broken = 0
     row_num = int(ag.get("row_num", 50))
     for pg in range(1, pages + 1):
         payload = json.dumps({
@@ -719,6 +736,9 @@ def p_yanggu_ajax(ag, http, pages):
             if date and date < (datetime.now(KST) - timedelta(days=400)).strftime("%Y-%m-%d"):
                 stale += 1
                 continue
+            if is_garbled(r.get("ctrtNm"), r.get("custNm"), r.get("ctrtGovNm")):
+                broken += 1
+                continue
             vendor = (r.get("custNm") or "").strip()
             no = r.get("ctrtAcctBookMngNo") or ""
             items.append(rec(ag["id"], ag["category"], ag["name"],
@@ -739,6 +759,8 @@ def p_yanggu_ajax(ag, http, pages):
             break
     if stale:
         print(f"    ! {ag['name']} 기간 밖(400일 이전) {stale}건 제외")
+    if broken:
+        print(f"    ! {ag['name']} 응답이 깨진 {broken}건 제외")
     return items
 
 
