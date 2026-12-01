@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-01 06:28:08",
- "total": 12725,
+ "total": 12724,
  "source": "live",
  "period": {
   "from": "2026-08-10",
@@ -666,9 +666,9 @@
    "elapsed": 0
   }
  ],
- "amount_total": 1011852946398,
+ "amount_total": 1011839284398,
  "by_source": {
-  "crawl": 1463,
+  "crawl": 1462,
   "g2b_api": 9024,
   "both": 2238
  },

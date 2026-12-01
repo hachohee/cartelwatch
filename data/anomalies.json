@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 06:28:19",
+ "generated_at": "2026-12-01 21:09:24",
  "base_generated_at": "2026-12-01 06:28:08",
  "source": "live",
  "thresholds": {
@@ -316,7 +316,7 @@
  },
  "contract_stats": {
   "total": 12723,
-  "bad_dates": 2,
+  "bad_dates": 1,
   "with_amount": 12719,
   "with_vendor": 12670,
   "period": [
