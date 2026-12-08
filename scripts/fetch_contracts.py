@@ -452,7 +452,19 @@ def p_chuncheon(ag, http, pages):
         print(f"    · 춘천시 {pg}페이지 {found}건")
         if found == 0:
             break
-    return items
+    # 원자료가 옛 연도 아카이브를 내려주는 경우 방지(2026-12-09 게시판이 2025년 12월분을 내려줌)
+    # 수집 창(최근 120일) 밖 계약일자는 담지 않는다. 인제군 400일 필터와 같은 취지.
+    cutoff = (datetime.now(KST) - timedelta(days=120)).strftime("%Y-%m-%d")
+    kept, stale = [], 0
+    for r in items:
+        d = r.get("contract_date") or ""
+        if d and d < cutoff:
+            stale += 1
+            continue
+        kept.append(r)
+    if stale:
+        print(f"    ! 춘천시 수집 창({cutoff} 이후) 밖 {stale}건 제외")
+    return kept
 
 
 def p_wonju_table(ag, http, pages):

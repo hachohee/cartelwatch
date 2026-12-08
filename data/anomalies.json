@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09 06:30:07",
- "base_generated_at": "2026-12-09 06:29:57",
+ "generated_at": "2026-12-09 06:33:46",
+ "base_generated_at": "2026-12-09 06:33:38",
  "source": "live",
  "thresholds": {
   "SPLIT_WINDOW_DAYS": 7,
@@ -29,8 +29,8 @@
    "CONCENTRATION": 15690823570,
    "NEWCOMER": 104404062930
   },
-  "contracts": 17364,
-  "contract_amount": 1398372832283,
+  "contracts": 17284,
+  "contract_amount": 1395347337133,
   "agencies": 20,
   "by_agency": [
    {
@@ -51,8 +51,8 @@
     "id": "chuncheon",
     "name": "춘천시",
     "category": "시군",
-    "contracts": 1717,
-    "amount": 134526072670,
+    "contracts": 1637,
+    "amount": 131500577520,
     "anomalies": 52,
     "by_type": {
      "CONCENTRATION": 2,
@@ -60,7 +60,7 @@
      "NEWCOMER": 4
     },
     "status": "성공",
-    "source": "홈페이지 + 나라장터 API"
+    "source": "나라장터 API"
    },
    {
     "id": "wonju",
@@ -312,12 +312,12 @@
   ]
  },
  "contract_stats": {
-  "total": 17364,
+  "total": 17284,
   "bad_dates": 2,
-  "with_amount": 17360,
-  "with_vendor": 17265,
+  "with_amount": 17280,
+  "with_vendor": 17187,
   "period": [
-   "2025-12-22",
+   "2026-08-10",
    "2029-01-29"
   ]
  },
