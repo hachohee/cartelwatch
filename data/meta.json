@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10 06:27:38",
- "total": 18083,
+ "generated_at": "2026-12-10 06:31:29",
+ "total": 18088,
  "source": "live",
  "period": {
   "from": "2026-08-10",
@@ -269,15 +269,15 @@
    "id": "yangyang",
    "name": "양양군",
    "category": "시군",
-   "parser": "g2b_api(+gyeyak)",
+   "parser": "gyeyak",
    "url": "http://gyeyak.yangyang.go.kr/contract/lists?p={page}",
-   "note": "나라장터 API 수집(2026-12-01 ~ 2026-12-10) · 물품 9건·공사 55건·용역 34건",
+   "note": "양양군 계약정보공개시스템(계약현황 전체). 이 서버는 https 접속을 받지 않아 http로만 수집한다(공개 조회 페이지).",
    "status": "성공",
-   "count": 98,
-   "crawl_count": 0,
+   "count": 178,
+   "crawl_count": 80,
    "api_count": 98,
    "pages": 8,
-   "collected_at": "2026-12-10 06:27:14",
+   "collected_at": "2026-12-10 06:31:02",
    "error": "",
    "g2b": {
     "period": [
@@ -294,9 +294,8 @@
      "강원특별자치도 양양군"
     ]
    },
-   "source": "나라장터 API",
-   "crawl_error": "fetch failed: http://gyeyak.yangyang.go.kr/contract/lists?p=1 (<urlopen error [Errno -3] Temporary failure in name resolution>)",
-   "elapsed": 22.7
+   "source": "홈페이지 + 나라장터 API",
+   "elapsed": 27.1
   },
   {
    "id": "yeongwol",
@@ -662,17 +661,17 @@
    "status": "성공",
    "count": 15481,
    "pages": 1,
-   "collected_at": "2026-12-10 06:27:37",
+   "collected_at": "2026-12-10 06:31:29",
    "note": "20곳 전 기관 · 최근 10일 조회분 누적 15,481건",
    "error": "",
    "elapsed": 0
   }
  ],
- "amount_total": 1460011679387,
+ "amount_total": 1460156846387,
  "by_source": {
-  "crawl": 2602,
-  "g2b_api": 12311,
-  "both": 3170
+  "crawl": 2607,
+  "g2b_api": 12309,
+  "both": 3172
  },
  "api_window_days": 10,
  "registry": [

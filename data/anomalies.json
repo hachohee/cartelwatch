@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10 06:27:49",
- "base_generated_at": "2026-12-10 06:27:37",
+ "generated_at": "2026-12-10 06:31:34",
+ "base_generated_at": "2026-12-10 06:31:29",
  "source": "live",
  "thresholds": {
   "SPLIT_WINDOW_DAYS": 7,
@@ -26,11 +26,11 @@
   },
   "amount_by_type": {
    "CONCENTRATION": 38891571370,
-   "SPLIT": 14622816230,
+   "SPLIT": 14620429130,
    "NEWCOMER": 105106862740
   },
-  "contracts": 18081,
-  "contract_amount": 1460009459387,
+  "contracts": 18086,
+  "contract_amount": 1460154626387,
   "agencies": 20,
   "by_agency": [
    {
@@ -301,23 +301,23 @@
     "id": "yangyang",
     "name": "양양군",
     "category": "시군",
-    "contracts": 347,
-    "amount": 38174455428,
+    "contracts": 352,
+    "amount": 38319622428,
     "anomalies": 14,
     "by_type": {
      "CONCENTRATION": 1,
      "SPLIT": 13
     },
     "status": "성공",
-    "source": "나라장터 API"
+    "source": "홈페이지 + 나라장터 API"
    }
   ]
  },
  "contract_stats": {
-  "total": 18081,
+  "total": 18086,
   "bad_dates": 2,
-  "with_amount": 18077,
-  "with_vendor": 17982,
+  "with_amount": 18082,
+  "with_vendor": 17987,
   "period": [
    "2026-08-10",
    "2029-01-29"
@@ -825,19 +825,19 @@
    "type": "CONCENTRATION",
    "type_label": "일감 몰아주기",
    "severity": "상",
-   "title": "x · 주식회사 태성종합건설 점유율 61.2%",
+   "title": "x · 주식회사 태성종합건설 점유율 64.1%",
    "vendor": "주식회사 태성종합건설",
    "agency": "양양군",
    "department": "x",
    "amount": 129602000,
    "count": 3,
-   "summary": "x 계약 2.1억 원 중 주식회사 태성종합건설이 1.3억 원 (61.2%, 3건 / 모집단 9건)",
+   "summary": "x 계약 2.0억 원 중 주식회사 태성종합건설이 1.3억 원 (64.1%, 3건 / 모집단 8건)",
    "threshold": "부서 내 한 업체 점유율 35% 초과 & 3건 이상 & 5,000만 원 이상",
    "facts": {
-    "모집단 금액": 211847000,
-    "모집단 건수": 9,
+    "모집단 금액": 202247000,
+    "모집단 건수": 8,
     "업체 금액": 129602000,
-    "점유율": "61.2%",
+    "점유율": "64.1%",
     "건수": 3
    },
    "checks": [
@@ -6681,6 +6681,63 @@
    "agency_id": "gangneung"
   },
   {
+   "id": "split-yangyang:3f0327ead0e3-yangyang:ea3ae83bb",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "양양군 본청 · 현남면 실내게이트볼장 가로등 및 투광등 설치공사",
+   "vendor": "주식회사 태완기전",
+   "agency": "양양군",
+   "department": "본청",
+   "amount": 39344400,
+   "count": 2,
+   "summary": "주식회사 태완기전이 7일 안에 2건을 나눠 받음 · 합산 3,934만 원 (건별 최대 1,967만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 39344400,
+    "건수": 2,
+    "건별금액": [
+     19672200,
+     19672200
+    ],
+    "기간": "2026-12-02 ~ 2026-12-04"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "yangyang:3f0327ead0e3",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "본청",
+     "contract_no": "41268",
+     "title": "현남면 실내게이트볼장 가로등 및 투광등 설치공사",
+     "amount": 19672200,
+     "contract_date": "2026-12-02",
+     "vendor": "(주)태완기전",
+     "detail_url": "http://gyeyak.yangyang.go.kr/contract/post/41268",
+     "source_type": "both"
+    },
+    {
+     "id": "yangyang:ea3ae83bb15e",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "본청",
+     "contract_no": "41329",
+     "title": "현남면 실내게이트볼장 가로등 설치 및 투광등 설치공사",
+     "amount": 19672200,
+     "contract_date": "2026-12-04",
+     "vendor": "주식회사 태완기전",
+     "detail_url": "http://gyeyak.yangyang.go.kr/contract/post/41329",
+     "source_type": "crawl"
+    }
+   ],
+   "agency_id": "yangyang"
+  },
+  {
    "id": "split-inje:58ae4112b9a8-inje:87a5952f52e9",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -6978,63 +7035,6 @@
     }
    ],
    "agency_id": "samcheok"
-  },
-  {
-   "id": "split-yangyang:62a58df056c4-yangyang:d7877c457",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "양양군 세무회계과 · 물치 도시계획시설(도로) 아스콘 절삭 후 덧씌우기 공사",
-   "vendor": "(주)삼환건설",
-   "agency": "양양군",
-   "department": "세무회계과",
-   "amount": 39153500,
-   "count": 2,
-   "summary": "(주)삼환건설이 7일 안에 2건을 나눠 받음 · 합산 3,915만 원 (건별 최대 1,972만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 39153500,
-    "건수": 2,
-    "건별금액": [
-     19723500,
-     19430000
-    ],
-    "기간": "2026-12-04 ~ 2026-12-07"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "yangyang:d7877c4574eb",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "세무회계과",
-     "contract_no": "R26TE20706817",
-     "title": "물치 도시계획시설(도로) 아스콘 절삭 후 덧씌우기 공사",
-     "amount": 19723500,
-     "contract_date": "2026-12-04",
-     "vendor": "(주)삼환건설",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02501228&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "both"
-    },
-    {
-     "id": "yangyang:62a58df056c4",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "세무회계과",
-     "contract_no": "R26TE20611402",
-     "title": "도시계획시설(도로) 아스콘 절삭 후 덧씌우기 공사",
-     "amount": 19430000,
-     "contract_date": "2026-12-07",
-     "vendor": "(주)삼환건설",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02391316&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    }
-   ],
-   "agency_id": "yangyang"
   },
   {
    "id": "split-cheorwon:05a4ac83b225-cheorwon:d965fb394",
@@ -14213,63 +14213,6 @@
    "agency_id": "goe"
   },
   {
-   "id": "split-yangyang:6392c43033ef-yangyang:b53b94ac8",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "양양군 관리팀 · 강현면 금풍리 일원 지방상수도 관로 이설공사",
-   "vendor": "양주건설(주)",
-   "agency": "양양군",
-   "department": "관리팀",
-   "amount": 31978000,
-   "count": 2,
-   "summary": "양주건설(주)가 7일 안에 2건을 나눠 받음 · 합산 3,198만 원 (건별 최대 1,814만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 31978000,
-    "건수": 2,
-    "건별금액": [
-     18143000,
-     13835000
-    ],
-    "기간": "2026-12-01 ~ 2026-12-04"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "yangyang:6392c43033ef",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "관리팀",
-     "contract_no": "R26TE20433899",
-     "title": "강현면 금풍리 일원 지방상수도 관로 이설공사",
-     "amount": 13835000,
-     "contract_date": "2026-12-01",
-     "vendor": "양주건설(주)",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02464462&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "yangyang:b53b94ac8a3e",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "관리팀",
-     "contract_no": "R26TE20590822",
-     "title": "아테라아파트 일원 지방상수도 배수관로 신설공사",
-     "amount": 18143000,
-     "contract_date": "2026-12-04",
-     "vendor": "양주건설(주)",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02507196&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "both"
-    }
-   ],
-   "agency_id": "yangyang"
-  },
-  {
    "id": "split-hoengseong:24e6af876d2d-hoengseong:b0152",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -16120,63 +16063,6 @@
    "agency_id": "samcheok"
   },
   {
-   "id": "split-yangyang:6bd4bac12e89-yangyang:718a4686c",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "양양군 x · 용천리(132) 배수로 정비 공사",
-   "vendor": "주식회사 담록",
-   "agency": "양양군",
-   "department": "x",
-   "amount": 29550000,
-   "count": 2,
-   "summary": "주식회사 담록이 7일 안에 2건을 나눠 받음 · 합산 2,955만 원 (건별 최대 1,785만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 29550000,
-    "건수": 2,
-    "건별금액": [
-     17850000,
-     11700000
-    ],
-    "기간": "2026-12-03 ~ 2026-12-03"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "yangyang:718a4686c94f",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "x",
-     "contract_no": "R26TE20520141",
-     "title": "용천리(132) 배수로 정비 공사",
-     "amount": 17850000,
-     "contract_date": "2026-12-03",
-     "vendor": "주식회사 담록",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02502527&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "yangyang:6bd4bac12e89",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "x",
-     "contract_no": "R26TE20521395",
-     "title": "송천리(42) 배수로 정비 공사",
-     "amount": 11700000,
-     "contract_date": "2026-12-03",
-     "vendor": "주식회사 담록",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02502612&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    }
-   ],
-   "agency_id": "yangyang"
-  },
-  {
    "id": "split-yangyang:0dbee4ff1af4-yangyang:b2ce09ea9",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -16229,6 +16115,63 @@
      "vendor": "(주)담록건설",
      "detail_url": "http://gyeyak.yangyang.go.kr/contract/post/41309",
      "source_type": "crawl"
+    }
+   ],
+   "agency_id": "yangyang"
+  },
+  {
+   "id": "split-yangyang:6bd4bac12e89-yangyang:718a4686c",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "양양군 x · 용천리(132) 배수로 정비 공사",
+   "vendor": "주식회사 담록",
+   "agency": "양양군",
+   "department": "x",
+   "amount": 29550000,
+   "count": 2,
+   "summary": "주식회사 담록이 7일 안에 2건을 나눠 받음 · 합산 2,955만 원 (건별 최대 1,785만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 29550000,
+    "건수": 2,
+    "건별금액": [
+     17850000,
+     11700000
+    ],
+    "기간": "2026-12-03 ~ 2026-12-03"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "yangyang:718a4686c94f",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "x",
+     "contract_no": "R26TE20520141",
+     "title": "용천리(132) 배수로 정비 공사",
+     "amount": 17850000,
+     "contract_date": "2026-12-03",
+     "vendor": "주식회사 담록",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02502527&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "yangyang:6bd4bac12e89",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "x",
+     "contract_no": "R26TE20521395",
+     "title": "송천리(42) 배수로 정비 공사",
+     "amount": 11700000,
+     "contract_date": "2026-12-03",
+     "vendor": "주식회사 담록",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02502612&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
     }
    ],
    "agency_id": "yangyang"
@@ -16289,6 +16232,63 @@
     }
    ],
    "agency_id": "hoengseong"
+  },
+  {
+   "id": "split-yangyang:0f5ac348496e-yangyang:55c503d34",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "양양군 서면 · 장승리(189-5)외 1개소 공사 시행 (광산주변지역)",
+   "vendor": "(주)삼환건설",
+   "agency": "양양군",
+   "department": "서면",
+   "amount": 29400000,
+   "count": 2,
+   "summary": "(주)삼환건설이 7일 안에 2건을 나눠 받음 · 합산 2,940만 원 (건별 최대 1,980만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 29400000,
+    "건수": 2,
+    "건별금액": [
+     19800000,
+     9600000
+    ],
+    "기간": "2026-12-02 ~ 2026-12-09"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "yangyang:55c503d34d8d",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "서면",
+     "contract_no": "41372",
+     "title": "장승리(189-5)외 1개소 공사 시행 (광산주변지역)",
+     "amount": 9600000,
+     "contract_date": "2026-12-02",
+     "vendor": "(주)삼환건설",
+     "detail_url": "http://gyeyak.yangyang.go.kr/contract/post/41372",
+     "source_type": "both"
+    },
+    {
+     "id": "yangyang:0f5ac348496e",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "서면",
+     "contract_no": "41373",
+     "title": "장승리(310) 배수로 설치공사 시행",
+     "amount": 19800000,
+     "contract_date": "2026-12-09",
+     "vendor": "(주)삼환건설",
+     "detail_url": "http://gyeyak.yangyang.go.kr/contract/post/41373",
+     "source_type": "crawl"
+    }
+   ],
+   "agency_id": "yangyang"
   },
   {
    "id": "split-hoengseong:41a1a4c4e2f8-hoengseong:c2e6b",
@@ -28551,7 +28551,7 @@
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
    "severity": "중",
-   "title": "양양군 현북면 · 면옥치리(758) 농로 포장 공사",
+   "title": "양양군 현북면 · 면옥치리(758) 농로 포장공사",
    "vendor": "(주)한빛건설",
    "agency": "양양군",
    "department": "현북면",
@@ -28575,19 +28575,6 @@
    ],
    "contracts": [
     {
-     "id": "yangyang:a18783ad6be7",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "현북면",
-     "contract_no": "41322",
-     "title": "면옥치리(758) 농로 포장 공사",
-     "amount": 10230000,
-     "contract_date": "2026-12-01",
-     "vendor": "(주)한빛건설",
-     "detail_url": "http://gyeyak.yangyang.go.kr/contract/post/41322",
-     "source_type": "crawl"
-    },
-    {
      "id": "yangyang:15cdff192c1d",
      "agency_id": "yangyang",
      "agency": "양양군",
@@ -28598,6 +28585,19 @@
      "contract_date": "2026-12-01",
      "vendor": "(주)한빛건설",
      "detail_url": "http://gyeyak.yangyang.go.kr/contract/post/41323",
+     "source_type": "crawl"
+    },
+    {
+     "id": "yangyang:a18783ad6be7",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "현북면",
+     "contract_no": "41322",
+     "title": "면옥치리(758) 농로 포장 공사",
+     "amount": 10230000,
+     "contract_date": "2026-12-01",
+     "vendor": "(주)한빛건설",
+     "detail_url": "http://gyeyak.yangyang.go.kr/contract/post/41322",
      "source_type": "crawl"
     }
    ],
