@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11 06:41:07",
- "total": 18784,
+ "generated_at": "2026-12-12 06:40:19",
+ "total": 19454,
  "source": "live",
  "period": {
   "from": "2026-08-10",
@@ -15,21 +15,21 @@
    "url": "https://www.gwe.go.kr/open/keris/jaai001f.do?key=bTIzMDUzMTA3NzUwNTg%3D",
    "note": "교육청 수의계약내역공개. 목록에 금액·업체가 없어 상세페이지를 건별로 열어 보강(교육지원청·각급 학교 포함).",
    "status": "성공",
-   "count": 456,
+   "count": 450,
    "crawl_count": 70,
-   "api_count": 386,
+   "api_count": 380,
    "pages": 7,
-   "collected_at": "2026-12-11 06:30:35",
+   "collected_at": "2026-12-12 06:25:59",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 54,
-     "공사": 160,
-     "용역": 172
+     "물품": 53,
+     "공사": 169,
+     "용역": 158
     },
     "calls": 6,
     "instt_nm": [
@@ -37,7 +37,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 87.1
+   "elapsed": 211.8
   },
   {
    "id": "gwd",
@@ -47,30 +47,30 @@
    "url": "https://confin.gwd.go.kr/contract/continfo",
    "note": "강원특별자치도 세입세출 계약정보공개 시스템(계약체결 현황·공사). POST pageIndex 페이지네이션.",
    "status": "성공",
-   "count": 316,
+   "count": 308,
    "crawl_count": 80,
-   "api_count": 236,
+   "api_count": 228,
    "pages": 8,
-   "collected_at": "2026-12-11 06:34:41",
+   "collected_at": "2026-12-12 06:29:44",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
      "물품": 47,
      "공사": 92,
-     "용역": 97
+     "용역": 89
     },
     "calls": 10,
     "instt_nm": [
      "강원특별자치도"
     ],
-    "skipped_other_agency": 3456
+    "skipped_other_agency": 3345
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 46.2
+   "elapsed": 71.7
   },
   {
    "id": "gangneung",
@@ -80,21 +80,21 @@
    "url": "https://www.gn.go.kr/gyeyak/contract/lists?p={page}",
    "note": "강릉시 계약정보공개시스템(계약현황 전체)",
    "status": "성공",
-   "count": 409,
+   "count": 416,
    "crawl_count": 80,
-   "api_count": 329,
+   "api_count": 336,
    "pages": 8,
-   "collected_at": "2026-12-11 06:33:21",
+   "collected_at": "2026-12-12 06:30:58",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 72,
-     "공사": 160,
-     "용역": 97
+     "물품": 74,
+     "공사": 168,
+     "용역": 94
     },
     "calls": 6,
     "instt_nm": [
@@ -102,7 +102,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 22.8
+   "elapsed": 71.8
   },
   {
    "id": "goseong",
@@ -112,21 +112,21 @@
    "url": "https://www.gwgs.go.kr/gyeyak/contract/lists?p={page}",
    "note": "고성군(강원) 계약정보공개시스템. 군청 주소는 www.gwgs.go.kr이며 www.goseong.go.kr 은 경남 고성군이라 쓰면 안 된다.",
    "status": "성공",
-   "count": 244,
+   "count": 247,
    "crawl_count": 80,
-   "api_count": 164,
+   "api_count": 167,
    "pages": 8,
-   "collected_at": "2026-12-11 06:39:59",
+   "collected_at": "2026-12-12 06:32:10",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 16,
-     "공사": 88,
-     "용역": 60
+     "물품": 13,
+     "공사": 75,
+     "용역": 79
     },
     "calls": 6,
     "instt_nm": [
@@ -134,7 +134,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 20.4
+   "elapsed": 22.8
   },
   {
    "id": "donghae",
@@ -144,21 +144,21 @@
    "url": "https://www.dh.go.kr/gyeyak/contract/lists?p={page}",
    "note": "동해시 계약정보공개시스템(계약현황 전체)",
    "status": "성공",
-   "count": 133,
+   "count": 131,
    "crawl_count": 80,
-   "api_count": 53,
+   "api_count": 51,
    "pages": 8,
-   "collected_at": "2026-12-11 06:33:45",
+   "collected_at": "2026-12-12 06:32:37",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 10,
-     "공사": 28,
-     "용역": 15
+     "물품": 6,
+     "공사": 33,
+     "용역": 12
     },
     "calls": 6,
     "instt_nm": [
@@ -166,7 +166,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 18.9
+   "elapsed": 18.8
   },
   {
    "id": "samcheok",
@@ -174,23 +174,23 @@
    "category": "시군",
    "parser": "g2b_api(+auto)",
    "url": "https://www.samcheok.go.kr/contract/continfo",
-   "note": "나라장터 API 수집(2026-12-02 ~ 2026-12-11) · 물품 52건·공사 135건·용역 87건",
+   "note": "나라장터 API 수집(2026-12-03 ~ 2026-12-12) · 물품 56건·공사 134건·용역 78건",
    "status": "성공",
-   "count": 274,
+   "count": 268,
    "crawl_count": 0,
-   "api_count": 274,
+   "api_count": 268,
    "pages": 2,
-   "collected_at": "2026-12-11 06:36:37",
+   "collected_at": "2026-12-12 06:33:11",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 52,
-     "공사": 135,
-     "용역": 87
+     "물품": 56,
+     "공사": 134,
+     "용역": 78
     },
     "calls": 6,
     "instt_nm": [
@@ -199,7 +199,7 @@
    },
    "source": "나라장터 API",
    "crawl_error": "웹방화벽(WAF) 차단: https://www.samcheok.go.kr/contract/continfo (자동 요청 차단 — IP 기반으로 보임, 우회하지 않음)",
-   "elapsed": 7.9
+   "elapsed": 13.4
   },
   {
    "id": "sokcho",
@@ -209,21 +209,21 @@
    "url": "",
    "note": "속초시 세입세출 계약정보공개(confin.sokcho.go.kr). 시청 홈페이지 '입찰공고'가 이 시스템으로 연결. 인증서 체인이 불완전해 이 호스트만 검증을 완화. POST pageIndex 페이지네이션·8열 표.",
    "status": "성공",
-   "count": 213,
+   "count": 186,
    "crawl_count": 90,
-   "api_count": 123,
+   "api_count": 96,
    "pages": 3,
-   "collected_at": "2026-12-11 06:36:46",
+   "collected_at": "2026-12-12 06:33:25",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 10,
-     "공사": 87,
-     "용역": 26
+     "물품": 11,
+     "공사": 74,
+     "용역": 11
     },
     "calls": 6,
     "instt_nm": [
@@ -231,7 +231,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 20.4
+   "elapsed": 33.5
   },
   {
    "id": "yanggu",
@@ -241,21 +241,21 @@
    "url": "https://www.yanggu.go.kr/contract/basis/optionalList.do",
    "note": "양구군 계약정보공개시스템 중 수의계약현황. 목록이 jqGrid(AJAX)로 그려져 정적 HTML에 표가 없어, 화면 스크립트가 쓰는 ajaxOptionalList.do(JSON)를 직접 호출.",
    "status": "성공",
-   "count": 236,
+   "count": 228,
    "crawl_count": 120,
-   "api_count": 116,
+   "api_count": 108,
    "pages": 3,
-   "collected_at": "2026-12-11 06:40:53",
+   "collected_at": "2026-12-12 06:32:55",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 15,
-     "공사": 73,
-     "용역": 28
+     "물품": 11,
+     "공사": 67,
+     "용역": 30
     },
     "calls": 6,
     "instt_nm": [
@@ -263,7 +263,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 12.6
+   "elapsed": 16.0
   },
   {
    "id": "yangyang",
@@ -277,17 +277,17 @@
    "crawl_count": 80,
    "api_count": 82,
    "pages": 8,
-   "collected_at": "2026-12-11 06:40:20",
+   "collected_at": "2026-12-12 06:34:29",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
      "물품": 9,
-     "공사": 42,
-     "용역": 31
+     "공사": 37,
+     "용역": 36
     },
     "calls": 6,
     "instt_nm": [
@@ -295,7 +295,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 30.2
+   "elapsed": 34.6
   },
   {
    "id": "yeongwol",
@@ -305,21 +305,21 @@
    "url": "https://www.yw.go.kr/confin/contract/continfo",
    "note": "영월군 세입세출 계약정보공개(계약현황 전체). 목록 URL은 /confin/contract/continfo(하위 /contract 는 표 없는 안내 페이지). POST pageIndex 페이지네이션.",
    "status": "성공",
-   "count": 168,
+   "count": 162,
    "crawl_count": 80,
-   "api_count": 88,
+   "api_count": 82,
    "pages": 8,
-   "collected_at": "2026-12-11 06:35:44",
+   "collected_at": "2026-12-12 06:34:02",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 9,
-     "공사": 50,
-     "용역": 29
+     "물품": 10,
+     "공사": 42,
+     "용역": 30
     },
     "calls": 6,
     "instt_nm": [
@@ -327,7 +327,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 14.4
+   "elapsed": 17.0
   },
   {
    "id": "wonju",
@@ -337,21 +337,21 @@
    "url": "https://www.wonju.go.kr/www/selectVTcmSummarylistLfList.do?key=6410&cpn={page}",
    "note": "원주시 계약현황(상하수도사업소 공개분). 계약상대자 칸에 발주기관명이 들어간 원자료 오류는 파서가 걸러냅니다.",
    "status": "성공",
-   "count": 468,
+   "count": 438,
    "crawl_count": 60,
-   "api_count": 408,
+   "api_count": 378,
    "pages": 6,
-   "collected_at": "2026-12-11 06:32:30",
+   "collected_at": "2026-12-12 06:35:07",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 93,
-     "공사": 207,
-     "용역": 108
+     "물품": 85,
+     "공사": 187,
+     "용역": 106
     },
     "calls": 6,
     "instt_nm": [
@@ -359,7 +359,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 50.4
+   "elapsed": 39.0
   },
   {
    "id": "inje",
@@ -369,21 +369,21 @@
    "url": "https://www.inje.go.kr/contract/basis/optionalList.do",
    "note": "인제군 계약정보공개시스템(수의계약현황). 목록이 jqGrid AJAX(ajaxOptionalList.do JSON)로 그려져 정적 HTML에 표가 없다. 인증서 체인이 불완전해 이 호스트만 검증을 완화한다.",
    "status": "성공",
-   "count": 187,
+   "count": 188,
    "crawl_count": 120,
-   "api_count": 67,
+   "api_count": 68,
    "pages": 3,
-   "collected_at": "2026-12-11 06:38:21",
+   "collected_at": "2026-12-12 06:35:50",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 14,
-     "공사": 48,
-     "용역": 5
+     "물품": 9,
+     "공사": 35,
+     "용역": 24
     },
     "calls": 6,
     "instt_nm": [
@@ -391,7 +391,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 96.7
+   "elapsed": 77.5
   },
   {
    "id": "jeongseon",
@@ -401,21 +401,21 @@
    "url": "",
    "note": "정선군 수의계약현황(공사·용역·물품). POST pageIndex 페이지네이션.",
    "status": "성공",
-   "count": 310,
+   "count": 306,
    "crawl_count": 90,
-   "api_count": 220,
+   "api_count": 216,
    "pages": 3,
-   "collected_at": "2026-12-11 06:36:00",
+   "collected_at": "2026-12-12 06:37:33",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 61,
-     "공사": 110,
-     "용역": 49
+     "물품": 62,
+     "공사": 108,
+     "용역": 46
     },
     "calls": 6,
     "instt_nm": [
@@ -423,7 +423,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 35.3
+   "elapsed": 32.1
   },
   {
    "id": "cheorwon",
@@ -431,23 +431,23 @@
    "category": "시군",
    "parser": "g2b_api(+auto)",
    "url": "https://www.cwg.go.kr/contract/continfo",
-   "note": "나라장터 API 수집(2026-12-02 ~ 2026-12-11) · 물품 11건·공사 41건·용역 27건",
+   "note": "나라장터 API 수집(2026-12-03 ~ 2026-12-12) · 물품 15건·공사 43건·용역 26건",
    "status": "성공",
-   "count": 79,
+   "count": 84,
    "crawl_count": 0,
-   "api_count": 79,
+   "api_count": 84,
    "pages": 2,
-   "collected_at": "2026-12-11 06:37:36",
+   "collected_at": "2026-12-12 06:38:05",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 11,
-     "공사": 41,
-     "용역": 27
+     "물품": 15,
+     "공사": 43,
+     "용역": 26
     },
     "calls": 6,
     "instt_nm": [
@@ -456,7 +456,7 @@
    },
    "source": "나라장터 API",
    "crawl_error": "자동 판별 실패: www.cwg.go.kr: 알려진 표 구조 없음 / www.cwg.go.kr: 알려진 표 구조 없음",
-   "elapsed": 22.2
+   "elapsed": 19.2
   },
   {
    "id": "chuncheon",
@@ -466,21 +466,21 @@
    "url": "https://www.chuncheon.go.kr/contract/data/data1/data1-4/",
    "note": "춘천시청 계약정보공개 1인 견적 수의계약 목록",
    "status": "성공",
-   "count": 462,
+   "count": 469,
    "crawl_count": 80,
-   "api_count": 382,
+   "api_count": 389,
    "pages": 8,
-   "collected_at": "2026-12-11 06:32:13",
+   "collected_at": "2026-12-12 06:37:11",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 70,
-     "공사": 232,
-     "용역": 80
+     "물품": 68,
+     "공사": 248,
+     "용역": 73
     },
     "calls": 6,
     "instt_nm": [
@@ -488,7 +488,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 15.4
+   "elapsed": 22.7
   },
   {
    "id": "taebaek",
@@ -496,23 +496,23 @@
    "category": "시군",
    "parser": "g2b_api(+gyeyak)",
    "url": "https://ehojo.taebaek.go.kr/contract/lists?p={page}",
-   "note": "나라장터 API 수집(2026-12-02 ~ 2026-12-11) · 물품 8건·공사 21건·용역 26건",
+   "note": "나라장터 API 수집(2026-12-03 ~ 2026-12-12) · 물품 5건·공사 17건·용역 24건",
    "status": "성공",
-   "count": 55,
+   "count": 46,
    "crawl_count": 0,
-   "api_count": 55,
+   "api_count": 46,
    "pages": 8,
-   "collected_at": "2026-12-11 06:34:33",
+   "collected_at": "2026-12-12 06:34:19",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 8,
-     "공사": 21,
-     "용역": 26
+     "물품": 5,
+     "공사": 17,
+     "용역": 24
     },
     "calls": 6,
     "instt_nm": [
@@ -521,7 +521,7 @@
    },
    "source": "나라장터 API",
    "crawl_error": "웹방화벽(WAF) 차단(HTTP 403): https://ehojo.taebaek.go.kr/contract/lists?p=1 (자동 요청 차단 — IP 기반으로 보임, 우회하지 않음)",
-   "elapsed": 7.7
+   "elapsed": 10.0
   },
   {
    "id": "pyeongchang",
@@ -531,20 +531,20 @@
    "url": "https://www.pc.go.kr/contract/continfo",
    "note": "평창군 세입세출 계약정보공개 시스템",
    "status": "성공",
-   "count": 211,
+   "count": 199,
    "crawl_count": 120,
-   "api_count": 91,
+   "api_count": 79,
    "pages": 8,
-   "collected_at": "2026-12-11 06:35:29",
+   "collected_at": "2026-12-12 06:39:03",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 27,
-     "공사": 39,
+     "물품": 22,
+     "공사": 32,
      "용역": 25
     },
     "calls": 6,
@@ -553,7 +553,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 14.8
+   "elapsed": 16.8
   },
   {
    "id": "hongcheon",
@@ -563,21 +563,21 @@
    "url": "https://www.hongcheon.go.kr/gyeyak/contract/lists?p={page}",
    "note": "홍천군 계약정보공개시스템(계약현황 전체)",
    "status": "성공",
-   "count": 229,
+   "count": 233,
    "crawl_count": 80,
-   "api_count": 149,
+   "api_count": 153,
    "pages": 8,
-   "collected_at": "2026-12-11 06:34:05",
+   "collected_at": "2026-12-12 06:38:28",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 6,
-     "공사": 76,
-     "용역": 67
+     "물품": 7,
+     "공사": 81,
+     "용역": 65
     },
     "calls": 6,
     "instt_nm": [
@@ -585,7 +585,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 27.1
+   "elapsed": 34.3
   },
   {
    "id": "hwacheon",
@@ -595,21 +595,21 @@
    "url": "https://contract.ihc.go.kr/situ/2",
    "note": "화천군 계약정보시스템(contract.ihc.go.kr). 군청 도메인은 www.ihc.go.kr(기존 www.hwacheon.go.kr 는 없는 도메인). 목록은 /api/situ JSON(10건 단위)으로 그려진다.",
    "status": "성공",
-   "count": 288,
+   "count": 283,
    "crawl_count": 80,
-   "api_count": 208,
+   "api_count": 203,
    "pages": 8,
-   "collected_at": "2026-12-11 06:38:00",
+   "collected_at": "2026-12-12 06:39:50",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 26,
-     "공사": 132,
-     "용역": 50
+     "물품": 19,
+     "공사": 133,
+     "용역": 51
     },
     "calls": 6,
     "instt_nm": [
@@ -617,7 +617,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 20.7
+   "elapsed": 28.6
   },
   {
    "id": "hoengseong",
@@ -627,21 +627,21 @@
    "url": "https://gyeyak.hsg.go.kr/contract/lists?p={page}",
    "note": "횡성군 계약정보공개시스템(gyeyak.hsg.go.kr, 계약현황 전체). 군청 홈페이지 '계약정보공개' 메뉴가 이 시스템으로 연결.",
    "status": "성공",
-   "count": 262,
+   "count": 239,
    "crawl_count": 80,
-   "api_count": 182,
+   "api_count": 159,
    "pages": 8,
-   "collected_at": "2026-12-11 06:37:08",
+   "collected_at": "2026-12-12 06:39:19",
    "error": "",
    "g2b": {
     "period": [
-     "2026-12-02",
-     "2026-12-11"
+     "2026-12-03",
+     "2026-12-12"
     ],
     "by_category": {
-     "물품": 17,
-     "공사": 127,
-     "용역": 38
+     "물품": 15,
+     "공사": 108,
+     "용역": 36
     },
     "calls": 6,
     "instt_nm": [
@@ -649,7 +649,7 @@
     ]
    },
    "source": "홈페이지 + 나라장터 API",
-   "elapsed": 27.7
+   "elapsed": 30.6
   },
   {
    "id": "narajangter",
@@ -658,19 +658,19 @@
    "parser": "g2b_api",
    "url": "https://apis.data.go.kr/1230000/ao/CntrctInfoService",
    "status": "성공",
-   "count": 16004,
+   "count": 16523,
    "pages": 1,
-   "collected_at": "2026-12-11 06:41:13",
-   "note": "조회 20곳 · 최근 10일 · 강원특별자치도교육청 386건, 강원특별자치도 236건, 강릉시 329건, 고성군 164건, 동해시 53건, 삼척시 274건, 속초시 123건, 양구군 116건, 양양군 82건, 영월군 88건, 원주시 408건, 인제군 67건, 정선군 220건, 철원군 79건, 춘천시 382건, 태백시 55건, 평창군 91건, 홍천군 149건, 화천군 208건, 횡성군 182건",
+   "collected_at": "2026-12-12 06:40:19",
+   "note": "조회 20곳 · 최근 10일(2026-12-03 ~ 2026-12-12) · 강원특별자치도교육청 380건, 강원특별자치도 228건, 강릉시 336건, 고성군 167건, 동해시 51건, 삼척시 268건, 속초시 96건, 양구군 108건, 양양군 82건, 영월군 82건, 원주시 378건, 인제군 68건, 정선군 216건, 철원군 84건, 춘천시 389건, 태백시 46건, 평창군 79건, 홍천군 153건, 화천군 203건, 횡성군 159건",
    "error": "",
    "elapsed": 0
   }
  ],
- "amount_total": 1521699110387,
+ "amount_total": 1588283271047,
  "by_source": {
-  "crawl": 2780,
-  "g2b_api": 12675,
-  "both": 3329
+  "crawl": 2931,
+  "g2b_api": 13076,
+  "both": 3447
  },
  "api_window_days": 10,
  "registry": [
