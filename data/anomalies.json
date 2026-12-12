@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12 06:40:30",
- "base_generated_at": "2026-12-12 06:40:19",
+ "generated_at": "2026-12-13 06:29:54",
+ "base_generated_at": "2026-12-13 06:29:43",
  "source": "live",
  "thresholds": {
   "SPLIT_WINDOW_DAYS": 7,
@@ -18,27 +18,27 @@
   "YEAR_END_MIN_SHARE": 0.25
  },
  "summary": {
-  "total": 511,
+  "total": 516,
   "by_type": {
    "CONCENTRATION": 9,
-   "SPLIT": 477,
+   "SPLIT": 482,
    "NEWCOMER": 25
   },
   "amount_by_type": {
-   "CONCENTRATION": 39303009530,
-   "SPLIT": 16054575200,
+   "CONCENTRATION": 39324977410,
+   "SPLIT": 16205604580,
    "NEWCOMER": 97491583840
   },
-  "contracts": 19452,
-  "contract_amount": 1588281051047,
+  "contracts": 19536,
+  "contract_amount": 1594532102797,
   "agencies": 20,
   "by_agency": [
    {
     "id": "goe",
     "name": "강원특별자치도교육청",
     "category": "교육청",
-    "contracts": 2328,
-    "amount": 191869374900,
+    "contracts": 2338,
+    "amount": 191981035250,
     "anomalies": 28,
     "by_type": {
      "CONCENTRATION": 4,
@@ -52,8 +52,8 @@
     "id": "chuncheon",
     "name": "춘천시",
     "category": "시군",
-    "contracts": 1844,
-    "amount": 140157077130,
+    "contracts": 1845,
+    "amount": 140161994130,
     "anomalies": 53,
     "by_type": {
      "CONCENTRATION": 2,
@@ -81,12 +81,12 @@
     "id": "gangneung",
     "name": "강릉시",
     "category": "시군",
-    "contracts": 1545,
-    "amount": 92963860553,
-    "anomalies": 16,
+    "contracts": 1557,
+    "amount": 93152206443,
+    "anomalies": 17,
     "by_type": {
      "CONCENTRATION": 1,
-     "SPLIT": 14,
+     "SPLIT": 15,
      "NEWCOMER": 1
     },
     "status": "성공",
@@ -96,8 +96,8 @@
     "id": "donghae",
     "name": "동해시",
     "category": "시군",
-    "contracts": 638,
-    "amount": 33729422370,
+    "contracts": 640,
+    "amount": 34155079260,
     "anomalies": 8,
     "by_type": {
      "SPLIT": 7,
@@ -124,8 +124,8 @@
     "id": "gwd",
     "name": "강원특별자치도",
     "category": "도청",
-    "contracts": 1080,
-    "amount": 127870222456,
+    "contracts": 1083,
+    "amount": 128873317756,
     "anomalies": 14,
     "by_type": {
      "SPLIT": 12,
@@ -166,8 +166,8 @@
     "id": "yeongwol",
     "name": "영월군",
     "category": "시군",
-    "contracts": 517,
-    "amount": 82303135425,
+    "contracts": 519,
+    "amount": 83350114425,
     "anomalies": 20,
     "by_type": {
      "SPLIT": 18,
@@ -221,8 +221,8 @@
     "id": "sokcho",
     "name": "속초시",
     "category": "시군",
-    "contracts": 623,
-    "amount": 30772207500,
+    "contracts": 632,
+    "amount": 30837178040,
     "anomalies": 17,
     "by_type": {
      "SPLIT": 17
@@ -234,11 +234,11 @@
     "id": "hoengseong",
     "name": "횡성군",
     "category": "시군",
-    "contracts": 1121,
-    "amount": 69757604450,
-    "anomalies": 71,
+    "contracts": 1146,
+    "amount": 72490303000,
+    "anomalies": 72,
     "by_type": {
-     "SPLIT": 70,
+     "SPLIT": 71,
      "NEWCOMER": 1
     },
     "status": "성공",
@@ -248,8 +248,8 @@
     "id": "cheorwon",
     "name": "철원군",
     "category": "시군",
-    "contracts": 490,
-    "amount": 63932857310,
+    "contracts": 492,
+    "amount": 64098999140,
     "anomalies": 11,
     "by_type": {
      "SPLIT": 10,
@@ -262,11 +262,11 @@
     "id": "hwacheon",
     "name": "화천군",
     "category": "시군",
-    "contracts": 1028,
-    "amount": 81401815279,
-    "anomalies": 37,
+    "contracts": 1037,
+    "amount": 81605413679,
+    "anomalies": 38,
     "by_type": {
-     "SPLIT": 35,
+     "SPLIT": 36,
      "NEWCOMER": 2
     },
     "status": "성공",
@@ -283,18 +283,18 @@
      "SPLIT": 26
     },
     "status": "성공",
-    "source": "홈페이지 + 나라장터 API"
+    "source": "나라장터 API"
    },
    {
     "id": "goseong",
     "name": "고성군",
     "category": "시군",
-    "contracts": 741,
-    "amount": 60600731020,
-    "anomalies": 28,
+    "contracts": 750,
+    "amount": 60903719020,
+    "anomalies": 29,
     "by_type": {
      "CONCENTRATION": 1,
-     "SPLIT": 27
+     "SPLIT": 28
     },
     "status": "성공",
     "source": "홈페이지 + 나라장터 API"
@@ -305,21 +305,21 @@
     "category": "시군",
     "contracts": 383,
     "amount": 41717918438,
-    "anomalies": 16,
+    "anomalies": 17,
     "by_type": {
      "CONCENTRATION": 1,
-     "SPLIT": 15
+     "SPLIT": 16
     },
     "status": "성공",
-    "source": "홈페이지 + 나라장터 API"
+    "source": "나라장터 API"
    }
   ]
  },
  "contract_stats": {
-  "total": 19452,
+  "total": 19536,
   "bad_dates": 2,
-  "with_amount": 19448,
-  "with_vendor": 19341,
+  "with_amount": 19532,
+  "with_vendor": 19426,
   "period": [
    "2026-08-10",
    "2029-01-29"
@@ -659,74 +659,6 @@
     }
    ],
    "agency_id": "wonju"
-  },
-  {
-   "id": "conc-양양군-x-주식회사 태성종합건설",
-   "type": "CONCENTRATION",
-   "type_label": "일감 몰아주기",
-   "severity": "상",
-   "title": "x · 주식회사 태성종합건설 점유율 64.1%",
-   "vendor": "주식회사 태성종합건설",
-   "agency": "양양군",
-   "department": "x",
-   "amount": 129602000,
-   "count": 3,
-   "summary": "x 계약 2.0억 원 중 주식회사 태성종합건설이 1.3억 원 (64.1%, 3건 / 모집단 8건)",
-   "threshold": "부서 내 한 업체 점유율 35% 초과 & 3건 이상 & 5,000만 원 이상",
-   "facts": {
-    "모집단 금액": 202247000,
-    "모집단 건수": 8,
-    "업체 금액": 129602000,
-    "점유율": "64.1%",
-    "건수": 3
-   },
-   "checks": [
-    "해당 업체의 다른 지자체·부서 수주 이력(지역·부서 편중)",
-    "업체 대표·주소·설립일과 발주부서 공무원과의 관계(이해충돌)",
-    "경쟁 업체가 입찰하지 못한 이유(자격 제한·지역 제한·견적 미요청)"
-   ],
-   "contracts": [
-    {
-     "id": "yangyang:f0b2de4823d7",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "x",
-     "contract_no": "R26TE20193233",
-     "title": "서림리(450) 석축 보강공사",
-     "amount": 49900000,
-     "contract_date": "2026-11-24",
-     "vendor": "주식회사 태성종합건설",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02421315&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "yangyang:c254a7d5ae66",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "x",
-     "contract_no": "R26TE20710169",
-     "title": "서림리(450) 석축 보강공사",
-     "amount": 49702000,
-     "contract_date": "2026-12-09",
-     "vendor": "주식회사 태성종합건설",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02421315&ctrtChgOrd=02&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "yangyang:c115e5ebd432",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "x",
-     "contract_no": "R26TE19897577",
-     "title": "서림리(450) 석축 보강공사",
-     "amount": 30000000,
-     "contract_date": "2026-11-12",
-     "vendor": "주식회사 태성종합건설",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02421315&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    }
-   ],
-   "agency_id": "yangyang"
   },
   {
    "id": "split-sokcho:0e44dbaba5cc-sokcho:1d00e4420f96",
@@ -2703,20 +2635,20 @@
    "type": "CONCENTRATION",
    "type_label": "일감 몰아주기",
    "severity": "중",
-   "title": "도로과 · 강원동서부아스콘사업협동조합 점유율 36.5%",
+   "title": "도로과 · 강원동서부아스콘사업협동조합 점유율 37.1%",
    "vendor": "강원동서부아스콘사업협동조합",
    "agency": "강릉시",
    "department": "도로과",
-   "amount": 803270640,
-   "count": 5,
-   "summary": "도로과 계약 22.0억 원 중 강원동서부아스콘사업협동조합이 8.0억 원 (36.5%, 5건 / 모집단 35건)",
+   "amount": 825238520,
+   "count": 7,
+   "summary": "도로과 계약 22.2억 원 중 강원동서부아스콘사업협동조합이 8.3억 원 (37.1%, 7건 / 모집단 40건)",
    "threshold": "부서 내 한 업체 점유율 35% 초과 & 3건 이상 & 5,000만 원 이상",
    "facts": {
-    "모집단 금액": 2200061959,
-    "모집단 건수": 35,
-    "업체 금액": 803270640,
-    "점유율": "36.5%",
-    "건수": 5
+    "모집단 금액": 2224463819,
+    "모집단 건수": 40,
+    "업체 금액": 825238520,
+    "점유율": "37.1%",
+    "건수": 7
    },
    "checks": [
     "해당 업체의 다른 지자체·부서 수주 이력(지역·부서 편중)",
@@ -2787,6 +2719,32 @@
      "contract_date": "2026-12-03",
      "vendor": "강원동서부아스콘사업협동조합",
      "detail_url": "https://www.gn.go.kr/gyeyak/contract/post/145041",
+     "source_type": "crawl"
+    },
+    {
+     "id": "gangneung:edd19bcee9b3",
+     "agency_id": "gangneung",
+     "agency": "강릉시",
+     "department": "도로과",
+     "contract_no": "145536",
+     "title": "교항리 325-5 일원 외 1개소 도로정비공사 관급(아스콘)",
+     "amount": 18704900,
+     "contract_date": "2026-12-12",
+     "vendor": "강원동서부아스콘사업협동조합",
+     "detail_url": "https://www.gn.go.kr/gyeyak/contract/post/145536",
+     "source_type": "crawl"
+    },
+    {
+     "id": "gangneung:251cbbfe1ef0",
+     "agency_id": "gangneung",
+     "agency": "강릉시",
+     "department": "도로과",
+     "contract_no": "145550",
+     "title": "성산205호선(성산면 보광리 826일원)외 6개소 긴급보수공사 관급(아스콘)",
+     "amount": 3262980,
+     "contract_date": "2026-12-12",
+     "vendor": "강원동서부아스콘사업협동조합",
+     "detail_url": "https://www.gn.go.kr/gyeyak/contract/post/145550",
      "source_type": "crawl"
     }
    ],
@@ -2861,6 +2819,74 @@
    "agency_id": "chuncheon"
   },
   {
+   "id": "conc-양양군-x-주식회사 태성종합건설",
+   "type": "CONCENTRATION",
+   "type_label": "일감 몰아주기",
+   "severity": "중",
+   "title": "x · 주식회사 태성종합건설 점유율 58.4%",
+   "vendor": "주식회사 태성종합건설",
+   "agency": "양양군",
+   "department": "x",
+   "amount": 129602000,
+   "count": 3,
+   "summary": "x 계약 2.2억 원 중 주식회사 태성종합건설이 1.3억 원 (58.4%, 3건 / 모집단 9건)",
+   "threshold": "부서 내 한 업체 점유율 35% 초과 & 3건 이상 & 5,000만 원 이상",
+   "facts": {
+    "모집단 금액": 222047000,
+    "모집단 건수": 9,
+    "업체 금액": 129602000,
+    "점유율": "58.4%",
+    "건수": 3
+   },
+   "checks": [
+    "해당 업체의 다른 지자체·부서 수주 이력(지역·부서 편중)",
+    "업체 대표·주소·설립일과 발주부서 공무원과의 관계(이해충돌)",
+    "경쟁 업체가 입찰하지 못한 이유(자격 제한·지역 제한·견적 미요청)"
+   ],
+   "contracts": [
+    {
+     "id": "yangyang:f0b2de4823d7",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "x",
+     "contract_no": "R26TE20193233",
+     "title": "서림리(450) 석축 보강공사",
+     "amount": 49900000,
+     "contract_date": "2026-11-24",
+     "vendor": "주식회사 태성종합건설",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02421315&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "yangyang:c254a7d5ae66",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "x",
+     "contract_no": "R26TE20710169",
+     "title": "서림리(450) 석축 보강공사",
+     "amount": 49702000,
+     "contract_date": "2026-12-09",
+     "vendor": "주식회사 태성종합건설",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02421315&ctrtChgOrd=02&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "yangyang:c115e5ebd432",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "x",
+     "contract_no": "R26TE19897577",
+     "title": "서림리(450) 석축 보강공사",
+     "amount": 30000000,
+     "contract_date": "2026-11-12",
+     "vendor": "주식회사 태성종합건설",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02421315&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "yangyang"
+  },
+  {
    "id": "split-wonju:480e04dc58d4-wonju:95294464eec4",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -2930,6 +2956,77 @@
     }
    ],
    "agency_id": "wonju"
+  },
+  {
+   "id": "split-hwacheon:bf16659055a4-hwacheon:c3f119791",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "화천군 본청 · 2026 시가지 경관조명 설치공사(화천초 방음벽)",
+   "vendor": "금강전력(주)",
+   "agency": "화천군",
+   "department": "본청",
+   "amount": 58609800,
+   "count": 3,
+   "summary": "금강전력(주)가 7일 안에 3건을 나눠 받음 · 합산 5,861만 원 (건별 최대 1,977만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 58609800,
+    "건수": 3,
+    "건별금액": [
+     19765800,
+     19701000,
+     19143000
+    ],
+    "기간": "2026-12-09 ~ 2026-12-09"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "hwacheon:bf16659055a4",
+     "agency_id": "hwacheon",
+     "agency": "화천군",
+     "department": "본청",
+     "contract_no": "202600114697",
+     "title": "2026 시가지 경관조명 설치공사(화천초 방음벽)",
+     "amount": 19765800,
+     "contract_date": "2026-12-09",
+     "vendor": "금강전력(주)",
+     "detail_url": "https://contract.ihc.go.kr/situDetail/suwi/202600114697",
+     "source_type": "both"
+    },
+    {
+     "id": "hwacheon:c3f119791e93",
+     "agency_id": "hwacheon",
+     "agency": "화천군",
+     "department": "본청",
+     "contract_no": "202600114663",
+     "title": "2027 가평휴게소 화천산천어축제 경관조명 설치공사",
+     "amount": 19701000,
+     "contract_date": "2026-12-09",
+     "vendor": "금강전력(주)",
+     "detail_url": "https://contract.ihc.go.kr/situDetail/suwi/202600114663",
+     "source_type": "both"
+    },
+    {
+     "id": "hwacheon:d8c212787f3d",
+     "agency_id": "hwacheon",
+     "agency": "화천군",
+     "department": "본청",
+     "contract_no": "202600114707",
+     "title": "2026 시가지 경관조명 설치공사(화천중고 앞 교통섬)",
+     "amount": 19143000,
+     "contract_date": "2026-12-09",
+     "vendor": "금강전력(주)",
+     "detail_url": "https://contract.ihc.go.kr/situDetail/suwi/202600114707",
+     "source_type": "both"
+    }
+   ],
+   "agency_id": "hwacheon"
   },
   {
    "id": "split-inje:0fc406674230-inje:6b6f89ecb0d8",
@@ -3980,77 +4077,6 @@
     }
    ],
    "agency_id": "yanggu"
-  },
-  {
-   "id": "split-goseong:5386550c2865-goseong:5616a6ff25c",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "고성군 계약관리 · 죽왕면 다목적회관 신축공사 실시설계용역",
-   "vendor": "가람건축사사무소",
-   "agency": "고성군",
-   "department": "계약관리",
-   "amount": 53376000,
-   "count": 3,
-   "summary": "가람건축사사무소가 7일 안에 3건을 나눠 받음 · 합산 5,338만 원 (건별 최대 1,980만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 53376000,
-    "건수": 3,
-    "건별금액": [
-     19800000,
-     19440000,
-     14136000
-    ],
-    "기간": "2026-12-11 ~ 2026-12-11"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "goseong:5616a6ff25c9",
-     "agency_id": "goseong",
-     "agency": "고성군",
-     "department": "계약관리",
-     "contract_no": "R26TE20842863",
-     "title": "죽왕면 다목적회관 신축공사 실시설계용역",
-     "amount": 19800000,
-     "contract_date": "2026-12-11",
-     "vendor": "가람건축사사무소",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA00364526&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "goseong:821ad3907183",
-     "agency_id": "goseong",
-     "agency": "고성군",
-     "department": "계약관리",
-     "contract_no": "R26TE20842837",
-     "title": "신안4리경로당 그린리모델링공사 실시설계용역",
-     "amount": 19440000,
-     "contract_date": "2026-12-11",
-     "vendor": "가람건축사사무소",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02542331&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "goseong:5386550c2865",
-     "agency_id": "goseong",
-     "agency": "고성군",
-     "department": "계약관리",
-     "contract_no": "R26TE20842478",
-     "title": "학야1리경로당 그린리모델링 실시설계용역",
-     "amount": 14136000,
-     "contract_date": "2026-12-11",
-     "vendor": "가람건축사사무소",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02542273&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    }
-   ],
-   "agency_id": "goseong"
   },
   {
    "id": "split-hoengseong:14d5429719cb-hoengseong:86d78",
@@ -7544,63 +7570,6 @@
    "agency_id": "cheorwon"
   },
   {
-   "id": "split-hwacheon:bf16659055a4-hwacheon:c3f119791",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "화천군 본청 · 2026 시가지 경관조명 설치공사(화천초 방음벽)",
-   "vendor": "금강전력(주)",
-   "agency": "화천군",
-   "department": "본청",
-   "amount": 39466800,
-   "count": 2,
-   "summary": "금강전력(주)가 7일 안에 2건을 나눠 받음 · 합산 3,947만 원 (건별 최대 1,977만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 39466800,
-    "건수": 2,
-    "건별금액": [
-     19765800,
-     19701000
-    ],
-    "기간": "2026-12-09 ~ 2026-12-09"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "hwacheon:bf16659055a4",
-     "agency_id": "hwacheon",
-     "agency": "화천군",
-     "department": "본청",
-     "contract_no": "202600114697",
-     "title": "2026 시가지 경관조명 설치공사(화천초 방음벽)",
-     "amount": 19765800,
-     "contract_date": "2026-12-09",
-     "vendor": "금강전력(주)",
-     "detail_url": "https://contract.ihc.go.kr/situDetail/suwi/202600114697",
-     "source_type": "both"
-    },
-    {
-     "id": "hwacheon:c3f119791e93",
-     "agency_id": "hwacheon",
-     "agency": "화천군",
-     "department": "본청",
-     "contract_no": "202600114663",
-     "title": "2027 가평휴게소 화천산천어축제 경관조명 설치공사",
-     "amount": 19701000,
-     "contract_date": "2026-12-09",
-     "vendor": "금강전력(주)",
-     "detail_url": "https://contract.ihc.go.kr/situDetail/suwi/202600114663",
-     "source_type": "both"
-    }
-   ],
-   "agency_id": "hwacheon"
-  },
-  {
    "id": "split-sokcho:b2ff1815dd78-sokcho:ee5f525aa4f8",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -8126,6 +8095,63 @@
     }
    ],
    "agency_id": "samcheok"
+  },
+  {
+   "id": "split-yangyang:62a58df056c4-yangyang:d7877c457",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "양양군 세무회계과 · 물치 도시계획시설(도로) 아스콘 절삭 후 덧씌우기 공사",
+   "vendor": "(주)삼환건설",
+   "agency": "양양군",
+   "department": "세무회계과",
+   "amount": 39153500,
+   "count": 2,
+   "summary": "(주)삼환건설이 7일 안에 2건을 나눠 받음 · 합산 3,915만 원 (건별 최대 1,972만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 39153500,
+    "건수": 2,
+    "건별금액": [
+     19723500,
+     19430000
+    ],
+    "기간": "2026-12-04 ~ 2026-12-07"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "yangyang:d7877c4574eb",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "세무회계과",
+     "contract_no": "R26TE20706817",
+     "title": "물치 도시계획시설(도로) 아스콘 절삭 후 덧씌우기 공사",
+     "amount": 19723500,
+     "contract_date": "2026-12-04",
+     "vendor": "(주)삼환건설",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02501228&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "both"
+    },
+    {
+     "id": "yangyang:62a58df056c4",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "세무회계과",
+     "contract_no": "R26TE20611402",
+     "title": "도시계획시설(도로) 아스콘 절삭 후 덧씌우기 공사",
+     "amount": 19430000,
+     "contract_date": "2026-12-07",
+     "vendor": "(주)삼환건설",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02391316&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "yangyang"
   },
   {
    "id": "split-cheorwon:05a4ac83b225-cheorwon:d965fb394",
@@ -14037,6 +14063,63 @@
    "agency_id": "chuncheon"
   },
   {
+   "id": "split-goseong:1b2199520623-goseong:e4a3a13e7e1",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "고성군 본청 · 신안4리경로당 그린리모델링공사 실시설계용역",
+   "vendor": "가람건축사사무소",
+   "agency": "고성군",
+   "department": "본청",
+   "amount": 33576000,
+   "count": 2,
+   "summary": "가람건축사사무소가 7일 안에 2건을 나눠 받음 · 합산 3,358만 원 (건별 최대 1,944만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 33576000,
+    "건수": 2,
+    "건별금액": [
+     19440000,
+     14136000
+    ],
+    "기간": "2026-12-11 ~ 2026-12-11"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "goseong:e4a3a13e7e12",
+     "agency_id": "goseong",
+     "agency": "고성군",
+     "department": "본청",
+     "contract_no": "60327",
+     "title": "신안4리경로당 그린리모델링공사 실시설계용역",
+     "amount": 19440000,
+     "contract_date": "2026-12-11",
+     "vendor": "가람건축사사무소",
+     "detail_url": "https://www.gwgs.go.kr/gyeyak/contract/post/60327",
+     "source_type": "both"
+    },
+    {
+     "id": "goseong:1b2199520623",
+     "agency_id": "goseong",
+     "agency": "고성군",
+     "department": "본청",
+     "contract_no": "60328",
+     "title": "학야1리경로당 그린리모델링공사 실시설계용역",
+     "amount": 14136000,
+     "contract_date": "2026-12-11",
+     "vendor": "가람건축사사무소",
+     "detail_url": "https://www.gwgs.go.kr/gyeyak/contract/post/60328",
+     "source_type": "both"
+    }
+   ],
+   "agency_id": "goseong"
+  },
+  {
    "id": "split-wonju:3b36fbc512ce-wonju:e930114c885b",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -14265,6 +14348,63 @@
    "agency_id": "pyeongchang"
   },
   {
+   "id": "split-hwacheon:021d312631af-hwacheon:4c9ccd20f",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "화천군 세무경영과 · 2026년 소규모주민숙원사업(봉오리 393번지 일원) 석축 기초보강공사",
+   "vendor": "합자회사 덕산건설",
+   "agency": "화천군",
+   "department": "세무경영과",
+   "amount": 33300000,
+   "count": 2,
+   "summary": "합자회사 덕산건설이 7일 안에 2건을 나눠 받음 · 합산 3,330만 원 (건별 최대 1,768만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 33300000,
+    "건수": 2,
+    "건별금액": [
+     17683000,
+     15617000
+    ],
+    "기간": "2026-12-07 ~ 2026-12-11"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "hwacheon:021d312631af",
+     "agency_id": "hwacheon",
+     "agency": "화천군",
+     "department": "세무경영과",
+     "contract_no": "R26TE20610905",
+     "title": "2026년 소규모주민숙원사업(봉오리 393번지 일원) 석축 기초보강공사",
+     "amount": 15617000,
+     "contract_date": "2026-12-07",
+     "vendor": "합자회사 덕산건설",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02319674&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "hwacheon:4c9ccd20f52e",
+     "agency_id": "hwacheon",
+     "agency": "화천군",
+     "department": "세무경영과",
+     "contract_no": "R26TE20873469",
+     "title": "2026년 지방하천(화천천) 시설물 유지보수공사(중리 199번지 일원)",
+     "amount": 17683000,
+     "contract_date": "2026-12-11",
+     "vendor": "합자회사 덕산건설",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02415105&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "hwacheon"
+  },
+  {
    "id": "split-goe:10570e6ae449-goe:82ee0bd822d1",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -14379,14 +14519,14 @@
    "agency_id": "chuncheon"
   },
   {
-   "id": "split-yangyang:9ed5177eeecc-yangyang:b34573246",
+   "id": "split-yangyang:968d0a10156d-yangyang:9750c91cb",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
    "severity": "중",
-   "title": "양양군 본청 · 후진항 어촌신확력증진사업 어촌신활력스테이션(활어회센터) 신축 전기공사 감",
+   "title": "양양군 세무회계과 · 후진항 어촌신활력증진사업 어촌신활력스테이션(활어회센터) 신축 소방공사 감",
    "vendor": "(주)대주기술",
    "agency": "양양군",
-   "department": "본청",
+   "department": "세무회계과",
    "amount": 33193000,
    "count": 2,
    "summary": "(주)대주기술이 7일 안에 2건을 나눠 받음 · 합산 3,319만 원 (건별 최대 1,869만 원)",
@@ -14398,7 +14538,7 @@
      18693000,
      14500000
     ],
-    "기간": "2026-12-11 ~ 2026-12-11"
+    "기간": "2026-12-10 ~ 2026-12-11"
    },
    "checks": [
     "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
@@ -14407,30 +14547,30 @@
    ],
    "contracts": [
     {
-     "id": "yangyang:9ed5177eeecc",
+     "id": "yangyang:968d0a10156d",
      "agency_id": "yangyang",
      "agency": "양양군",
-     "department": "본청",
-     "contract_no": "41383",
-     "title": "후진항 어촌신확력증진사업 어촌신활력스테이션(활어회센터) 신축 전기공사 감리용역",
+     "department": "세무회계과",
+     "contract_no": "R26TE20834012",
+     "title": "후진항 어촌신활력증진사업 어촌신활력스테이션(활어회센터) 신축 소방공사 감리용역",
+     "amount": 14500000,
+     "contract_date": "2026-12-10",
+     "vendor": "(주)대주기술",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02532672&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "yangyang:9750c91cb7d7",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "세무회계과",
+     "contract_no": "R26TE20833770",
+     "title": "후진항 어촌신활력증진사업 어촌신활력스테이션(활어회센터) 신축 전기공사 감리용역",
      "amount": 18693000,
      "contract_date": "2026-12-11",
      "vendor": "(주)대주기술",
-     "detail_url": "http://gyeyak.yangyang.go.kr/contract/post/41383",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02532785&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
      "source_type": "both"
-    },
-    {
-     "id": "yangyang:b345732467fc",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "본청",
-     "contract_no": "41382",
-     "title": "후진항 어촌신확력증진사업 어촌신활력스테이션(활어회센터) 신축 소방공사 감리용역",
-     "amount": 14500000,
-     "contract_date": "2026-12-11",
-     "vendor": "(주)대주기술",
-     "detail_url": "http://gyeyak.yangyang.go.kr/contract/post/41382",
-     "source_type": "crawl"
     }
    ],
    "agency_id": "yangyang"
@@ -15516,6 +15656,63 @@
     }
    ],
    "agency_id": "goe"
+  },
+  {
+   "id": "split-yangyang:6392c43033ef-yangyang:b53b94ac8",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "양양군 관리팀 · 강현면 금풍리 일원 지방상수도 관로 이설공사",
+   "vendor": "양주건설(주)",
+   "agency": "양양군",
+   "department": "관리팀",
+   "amount": 31978000,
+   "count": 2,
+   "summary": "양주건설(주)가 7일 안에 2건을 나눠 받음 · 합산 3,198만 원 (건별 최대 1,814만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 31978000,
+    "건수": 2,
+    "건별금액": [
+     18143000,
+     13835000
+    ],
+    "기간": "2026-12-01 ~ 2026-12-04"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "yangyang:6392c43033ef",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "관리팀",
+     "contract_no": "R26TE20433899",
+     "title": "강현면 금풍리 일원 지방상수도 관로 이설공사",
+     "amount": 13835000,
+     "contract_date": "2026-12-01",
+     "vendor": "양주건설(주)",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02464462&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "yangyang:b53b94ac8a3e",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "관리팀",
+     "contract_no": "R26TE20590822",
+     "title": "아테라아파트 일원 지방상수도 배수관로 신설공사",
+     "amount": 18143000,
+     "contract_date": "2026-12-04",
+     "vendor": "양주건설(주)",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02507196&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "both"
+    }
+   ],
+   "agency_id": "yangyang"
   },
   {
    "id": "split-hoengseong:24e6af876d2d-hoengseong:b0152",
@@ -18137,63 +18334,6 @@
    "agency_id": "wonju"
   },
   {
-   "id": "split-yangyang:0f5ac348496e-yangyang:55c503d34",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "양양군 서면 · 장승리(189-5)외 1개소 공사 시행 (광산주변지역)",
-   "vendor": "(주)삼환건설",
-   "agency": "양양군",
-   "department": "서면",
-   "amount": 29400000,
-   "count": 2,
-   "summary": "(주)삼환건설이 7일 안에 2건을 나눠 받음 · 합산 2,940만 원 (건별 최대 1,980만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 29400000,
-    "건수": 2,
-    "건별금액": [
-     19800000,
-     9600000
-    ],
-    "기간": "2026-12-02 ~ 2026-12-09"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "yangyang:55c503d34d8d",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "서면",
-     "contract_no": "41372",
-     "title": "장승리(189-5)외 1개소 공사 시행 (광산주변지역)",
-     "amount": 9600000,
-     "contract_date": "2026-12-02",
-     "vendor": "(주)삼환건설",
-     "detail_url": "http://gyeyak.yangyang.go.kr/contract/post/41372",
-     "source_type": "both"
-    },
-    {
-     "id": "yangyang:0f5ac348496e",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "서면",
-     "contract_no": "41373",
-     "title": "장승리(310) 배수로 설치공사 시행",
-     "amount": 19800000,
-     "contract_date": "2026-12-09",
-     "vendor": "(주)삼환건설",
-     "detail_url": "http://gyeyak.yangyang.go.kr/contract/post/41373",
-     "source_type": "both"
-    }
-   ],
-   "agency_id": "yangyang"
-  },
-  {
    "id": "split-hoengseong:41a1a4c4e2f8-hoengseong:c2e6b",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -18591,6 +18731,63 @@
     }
    ],
    "agency_id": "yanggu"
+  },
+  {
+   "id": "split-goseong:bfaa2c311d54-goseong:d1123a83232",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "고성군 본청 · 가진리경로당 그린리모델링공사 실시설계용역",
+   "vendor": "드림디자인 건축사사무소",
+   "agency": "고성군",
+   "department": "본청",
+   "amount": 29114000,
+   "count": 2,
+   "summary": "드림디자인 건축사사무소가 7일 안에 2건을 나눠 받음 · 합산 2,911만 원 (건별 최대 1,957만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 29114000,
+    "건수": 2,
+    "건별금액": [
+     19570000,
+     9544000
+    ],
+    "기간": "2026-12-08 ~ 2026-12-08"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "goseong:bfaa2c311d54",
+     "agency_id": "goseong",
+     "agency": "고성군",
+     "department": "본청",
+     "contract_no": "60322",
+     "title": "가진리경로당 그린리모델링공사 실시설계용역",
+     "amount": 19570000,
+     "contract_date": "2026-12-08",
+     "vendor": "드림디자인 건축사사무소",
+     "detail_url": "https://www.gwgs.go.kr/gyeyak/contract/post/60322",
+     "source_type": "both"
+    },
+    {
+     "id": "goseong:d1123a83232b",
+     "agency_id": "goseong",
+     "agency": "고성군",
+     "department": "본청",
+     "contract_no": "60323",
+     "title": "해상2리경로당 그린리모델링공사 실시설계용역",
+     "amount": 9544000,
+     "contract_date": "2026-12-08",
+     "vendor": "드림디자인 건축사사무소",
+     "detail_url": "https://www.gwgs.go.kr/gyeyak/contract/post/60323",
+     "source_type": "both"
+    }
+   ],
+   "agency_id": "goseong"
   },
   {
    "id": "split-jeongseon:28fc1c64d274-jeongseon:4b33965",
@@ -23162,6 +23359,63 @@
    "agency_id": "inje"
   },
   {
+   "id": "split-hoengseong:20fc5a9dcd1b-hoengseong:9dae2",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "횡성군  · 읍상1리(횡성성당 인근) 주차장 조성사업 기존건축물 철거공사",
+   "vendor": "주식회사 거성환경",
+   "agency": "횡성군",
+   "department": "",
+   "amount": 25573000,
+   "count": 2,
+   "summary": "주식회사 거성환경이 7일 안에 2건을 나눠 받음 · 합산 2,557만 원 (건별 최대 1,958만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 25573000,
+    "건수": 2,
+    "건별금액": [
+     19585000,
+     5988000
+    ],
+    "기간": "2026-12-07 ~ 2026-12-07"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "hoengseong:20fc5a9dcd1b",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE20873200",
+     "title": "읍상1리(횡성성당 인근) 주차장 조성사업 기존건축물 철거공사",
+     "amount": 19585000,
+     "contract_date": "2026-12-07",
+     "vendor": "주식회사 거성환경",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02510153&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "hoengseong:9dae2d4ff542",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE20873192",
+     "title": "읍상1리(횡성성당 인근) 주차장 조성사업 기존건축물 석면 해체·철거공사",
+     "amount": 5988000,
+     "contract_date": "2026-12-07",
+     "vendor": "주식회사 거성환경",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02518307&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "hoengseong"
+  },
+  {
    "id": "split-hongcheon:460f444f0859-hongcheon:b3f3d68",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -26094,14 +26348,14 @@
    "agency_id": "hwacheon"
   },
   {
-   "id": "split-goseong:255cf7822305-goseong:9d0b99c18cd",
+   "id": "split-goseong:2da320e116ea-goseong:53e655689da",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
    "severity": "중",
-   "title": "고성군 계약관리 · 거진8리 경로당 그린리모델링공사 실시설계용역",
+   "title": "고성군 본청 · 거진8리 경로당 그린리모델링공사 실시설계용역",
    "vendor": "주식회사 플레이건축사사무소",
    "agency": "고성군",
-   "department": "계약관리",
+   "department": "본청",
    "amount": 23373000,
    "count": 2,
    "summary": "주식회사 플레이건축사사무소가 7일 안에 2건을 나눠 받음 · 합산 2,337만 원 (건별 최대 1,311만 원)",
@@ -26122,30 +26376,30 @@
    ],
    "contracts": [
     {
-     "id": "goseong:255cf7822305",
+     "id": "goseong:53e655689da4",
      "agency_id": "goseong",
      "agency": "고성군",
-     "department": "계약관리",
-     "contract_no": "R26TE20843035",
+     "department": "본청",
+     "contract_no": "60324",
      "title": "거진8리 경로당 그린리모델링공사 실시설계용역",
      "amount": 13113000,
      "contract_date": "2026-12-08",
      "vendor": "주식회사 플레이건축사사무소",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02525814&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
+     "detail_url": "https://www.gwgs.go.kr/gyeyak/contract/post/60324",
+     "source_type": "both"
     },
     {
-     "id": "goseong:9d0b99c18cd9",
+     "id": "goseong:2da320e116ea",
      "agency_id": "goseong",
      "agency": "고성군",
-     "department": "계약관리",
-     "contract_no": "R26TE20843012",
-     "title": "학야2리 경로당 그린리모델링공사 실시설계용역",
+     "department": "본청",
+     "contract_no": "60325",
+     "title": "학야2리경로당 그린리모델링공사 실시설계용역",
      "amount": 10260000,
      "contract_date": "2026-12-08",
      "vendor": "주식회사 플레이건축사사무소",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02525806&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
+     "detail_url": "https://www.gwgs.go.kr/gyeyak/contract/post/60325",
+     "source_type": "both"
     }
    ],
    "agency_id": "goseong"
@@ -28239,6 +28493,63 @@
      "vendor": "주식회사페이스",
      "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02500151&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
      "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "gangneung"
+  },
+  {
+   "id": "split-gangneung:251cbbfe1ef0-gangneung:edd19bc",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "강릉시 도로과 · 교항리 325-5 일원 외 1개소 도로정비공사 관급(아스콘)",
+   "vendor": "강원동서부아스콘사업협동조합",
+   "agency": "강릉시",
+   "department": "도로과",
+   "amount": 21967880,
+   "count": 2,
+   "summary": "강원동서부아스콘사업협동조합이 7일 안에 2건을 나눠 받음 · 합산 2,197만 원 (건별 최대 1,870만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 21967880,
+    "건수": 2,
+    "건별금액": [
+     18704900,
+     3262980
+    ],
+    "기간": "2026-12-12 ~ 2026-12-12"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "gangneung:edd19bcee9b3",
+     "agency_id": "gangneung",
+     "agency": "강릉시",
+     "department": "도로과",
+     "contract_no": "145536",
+     "title": "교항리 325-5 일원 외 1개소 도로정비공사 관급(아스콘)",
+     "amount": 18704900,
+     "contract_date": "2026-12-12",
+     "vendor": "강원동서부아스콘사업협동조합",
+     "detail_url": "https://www.gn.go.kr/gyeyak/contract/post/145536",
+     "source_type": "crawl"
+    },
+    {
+     "id": "gangneung:251cbbfe1ef0",
+     "agency_id": "gangneung",
+     "agency": "강릉시",
+     "department": "도로과",
+     "contract_no": "145550",
+     "title": "성산205호선(성산면 보광리 826일원)외 6개소 긴급보수공사 관급(아스콘)",
+     "amount": 3262980,
+     "contract_date": "2026-12-12",
+     "vendor": "강원동서부아스콘사업협동조합",
+     "detail_url": "https://www.gn.go.kr/gyeyak/contract/post/145550",
+     "source_type": "crawl"
     }
    ],
    "agency_id": "gangneung"
