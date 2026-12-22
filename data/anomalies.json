@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22 06:35:41",
- "base_generated_at": "2026-12-22 06:35:17",
+ "generated_at": "2026-12-23 06:32:14",
+ "base_generated_at": "2026-12-23 06:32:03",
  "source": "live",
  "thresholds": {
   "SPLIT_WINDOW_DAYS": 7,
@@ -18,31 +18,34 @@
   "YEAR_END_MIN_SHARE": 0.25
  },
  "summary": {
-  "total": 670,
+  "total": 698,
   "by_type": {
-   "CONCENTRATION": 14,
-   "SPLIT": 631,
+   "CONCENTRATION": 15,
+   "SPLIT": 656,
+   "YEAR_END": 2,
    "NEWCOMER": 25
   },
   "amount_by_type": {
-   "CONCENTRATION": 42850665930,
-   "SPLIT": 21426264570,
-   "NEWCOMER": 109754924750
+   "CONCENTRATION": 46378307930,
+   "SPLIT": 22361282180,
+   "YEAR_END": 1338002750,
+   "NEWCOMER": 105456780230
   },
-  "contracts": 24717,
-  "contract_amount": 2173475798500,
+  "contracts": 25517,
+  "contract_amount": 2272592175466,
   "agencies": 20,
   "by_agency": [
    {
     "id": "goe",
     "name": "강원특별자치도교육청",
     "category": "교육청",
-    "contracts": 3115,
-    "amount": 271733271110,
-    "anomalies": 42,
+    "contracts": 3204,
+    "amount": 284354712050,
+    "anomalies": 47,
     "by_type": {
      "CONCENTRATION": 4,
-     "SPLIT": 34,
+     "SPLIT": 37,
+     "YEAR_END": 2,
      "NEWCOMER": 4
     },
     "status": "성공",
@@ -52,13 +55,13 @@
     "id": "chuncheon",
     "name": "춘천시",
     "category": "시군",
-    "contracts": 2291,
-    "amount": 190022961340,
-    "anomalies": 65,
+    "contracts": 2366,
+    "amount": 198810721620,
+    "anomalies": 68,
     "by_type": {
      "CONCENTRATION": 1,
-     "SPLIT": 60,
-     "NEWCOMER": 4
+     "SPLIT": 62,
+     "NEWCOMER": 5
     },
     "status": "성공",
     "source": "홈페이지 + 나라장터 API"
@@ -67,22 +70,22 @@
     "id": "wonju",
     "name": "원주시",
     "category": "시군",
-    "contracts": 2168,
-    "amount": 103591699340,
-    "anomalies": 42,
+    "contracts": 2248,
+    "amount": 109935829530,
+    "anomalies": 46,
     "by_type": {
-     "SPLIT": 40,
+     "SPLIT": 44,
      "NEWCOMER": 2
     },
     "status": "성공",
-    "source": "홈페이지 + 나라장터 API"
+    "source": "나라장터 API"
    },
    {
     "id": "gangneung",
     "name": "강릉시",
     "category": "시군",
-    "contracts": 1883,
-    "amount": 123350509219,
+    "contracts": 1920,
+    "amount": 125464353019,
     "anomalies": 22,
     "by_type": {
      "CONCENTRATION": 1,
@@ -96,8 +99,8 @@
     "id": "donghae",
     "name": "동해시",
     "category": "시군",
-    "contracts": 905,
-    "amount": 49889726860,
+    "contracts": 918,
+    "amount": 50279039170,
     "anomalies": 14,
     "by_type": {
      "SPLIT": 12,
@@ -110,11 +113,11 @@
     "id": "hongcheon",
     "name": "홍천군",
     "category": "시군",
-    "contracts": 1326,
-    "amount": 149163180910,
-    "anomalies": 43,
+    "contracts": 1372,
+    "amount": 163289236100,
+    "anomalies": 44,
     "by_type": {
-     "SPLIT": 41,
+     "SPLIT": 42,
      "NEWCOMER": 2
     },
     "status": "성공",
@@ -124,11 +127,11 @@
     "id": "gwd",
     "name": "강원특별자치도",
     "category": "도청",
-    "contracts": 1360,
-    "amount": 211625692651,
-    "anomalies": 17,
+    "contracts": 1407,
+    "amount": 227972149861,
+    "anomalies": 18,
     "by_type": {
-     "SPLIT": 17
+     "SPLIT": 18
     },
     "status": "성공",
     "source": "홈페이지 + 나라장터 API"
@@ -137,8 +140,8 @@
     "id": "pyeongchang",
     "name": "평창군",
     "category": "시군",
-    "contracts": 714,
-    "amount": 75809423490,
+    "contracts": 721,
+    "amount": 77035329490,
     "anomalies": 29,
     "by_type": {
      "SPLIT": 28,
@@ -151,8 +154,8 @@
     "id": "yanggu",
     "name": "양구군",
     "category": "시군",
-    "contracts": 740,
-    "amount": 66794081940,
+    "contracts": 766,
+    "amount": 71188668166,
     "anomalies": 16,
     "by_type": {
      "SPLIT": 16
@@ -164,12 +167,12 @@
     "id": "yeongwol",
     "name": "영월군",
     "category": "시군",
-    "contracts": 623,
-    "amount": 113514679685,
-    "anomalies": 21,
+    "contracts": 641,
+    "amount": 113897251425,
+    "anomalies": 20,
     "by_type": {
      "SPLIT": 18,
-     "NEWCOMER": 3
+     "NEWCOMER": 2
     },
     "status": "성공",
     "source": "홈페이지 + 나라장터 API"
@@ -178,11 +181,11 @@
     "id": "jeongseon",
     "name": "정선군",
     "category": "시군",
-    "contracts": 1479,
-    "amount": 66502349180,
-    "anomalies": 49,
+    "contracts": 1530,
+    "amount": 68372224670,
+    "anomalies": 50,
     "by_type": {
-     "SPLIT": 45,
+     "SPLIT": 46,
      "CONCENTRATION": 3,
      "NEWCOMER": 1
     },
@@ -193,12 +196,13 @@
     "id": "samcheok",
     "name": "삼척시",
     "category": "시군",
-    "contracts": 1495,
-    "amount": 157073702740,
-    "anomalies": 40,
+    "contracts": 1540,
+    "amount": 159922450020,
+    "anomalies": 42,
     "by_type": {
      "SPLIT": 38,
-     "NEWCOMER": 2
+     "CONCENTRATION": 1,
+     "NEWCOMER": 3
     },
     "status": "성공",
     "source": "나라장터 API"
@@ -207,11 +211,11 @@
     "id": "taebaek",
     "name": "태백시",
     "category": "시군",
-    "contracts": 277,
-    "amount": 51049462146,
-    "anomalies": 5,
+    "contracts": 290,
+    "amount": 54541461546,
+    "anomalies": 6,
     "by_type": {
-     "SPLIT": 5
+     "SPLIT": 6
     },
     "status": "성공",
     "source": "나라장터 API"
@@ -220,8 +224,8 @@
     "id": "sokcho",
     "name": "속초시",
     "category": "시군",
-    "contracts": 786,
-    "amount": 38594328420,
+    "contracts": 822,
+    "amount": 39362455590,
     "anomalies": 23,
     "by_type": {
      "SPLIT": 23
@@ -233,13 +237,13 @@
     "id": "hoengseong",
     "name": "횡성군",
     "category": "시군",
-    "contracts": 1472,
-    "amount": 116804207142,
-    "anomalies": 86,
+    "contracts": 1552,
+    "amount": 123529816892,
+    "anomalies": 90,
     "by_type": {
      "CONCENTRATION": 1,
-     "SPLIT": 83,
-     "NEWCOMER": 2
+     "SPLIT": 88,
+     "NEWCOMER": 1
     },
     "status": "성공",
     "source": "홈페이지 + 나라장터 API"
@@ -248,8 +252,8 @@
     "id": "cheorwon",
     "name": "철원군",
     "category": "시군",
-    "contracts": 578,
-    "amount": 87973173150,
+    "contracts": 591,
+    "amount": 90847515150,
     "anomalies": 12,
     "by_type": {
      "SPLIT": 12
@@ -261,11 +265,11 @@
     "id": "hwacheon",
     "name": "화천군",
     "category": "시군",
-    "contracts": 1311,
-    "amount": 105686203689,
-    "anomalies": 49,
+    "contracts": 1362,
+    "amount": 113410163259,
+    "anomalies": 51,
     "by_type": {
-     "SPLIT": 49
+     "SPLIT": 51
     },
     "status": "성공",
     "source": "홈페이지 + 나라장터 API"
@@ -274,8 +278,8 @@
     "id": "inje",
     "name": "인제군",
     "category": "시군",
-    "contracts": 790,
-    "amount": 66128708240,
+    "contracts": 811,
+    "amount": 69568211980,
     "anomalies": 30,
     "by_type": {
      "SPLIT": 30
@@ -287,8 +291,8 @@
     "id": "goseong",
     "name": "고성군",
     "category": "시군",
-    "contracts": 883,
-    "amount": 72075263550,
+    "contracts": 908,
+    "amount": 73598821380,
     "anomalies": 40,
     "by_type": {
      "CONCENTRATION": 3,
@@ -301,24 +305,24 @@
     "id": "yangyang",
     "name": "양양군",
     "category": "시군",
-    "contracts": 521,
-    "amount": 56093173698,
-    "anomalies": 25,
+    "contracts": 548,
+    "amount": 57211764548,
+    "anomalies": 30,
     "by_type": {
      "CONCENTRATION": 1,
-     "SPLIT": 23,
+     "SPLIT": 28,
      "NEWCOMER": 1
     },
     "status": "성공",
-    "source": "홈페이지 + 나라장터 API"
+    "source": "나라장터 API"
    }
   ]
  },
  "contract_stats": {
-  "total": 24717,
+  "total": 25517,
   "bad_dates": 2,
-  "with_amount": 24713,
-  "with_vendor": 24567,
+  "with_amount": 25513,
+  "with_vendor": 25361,
   "period": [
    "2026-08-10",
    "2029-01-29"
@@ -339,7 +343,7 @@
    "summary": "관리담당 계약 32.4억 원 중 (주)현대철거가 25.8억 원 (79.6%, 3건 / 모집단 23건)",
    "threshold": "부서 내 한 업체 점유율 35% 초과 & 3건 이상 & 5,000만 원 이상",
    "facts": {
-    "모집단 금액": 3235469730,
+    "모집단 금액": 3236953730,
     "모집단 건수": 23,
     "업체 금액": 2575596280,
     "점유율": "79.6%",
@@ -1360,6 +1364,211 @@
    "agency_id": "pyeongchang"
   },
   {
+   "id": "split-sokcho:0173409a3c1c-sokcho:06a0372266d7",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "상",
+   "title": "속초시 속초시립박물관 · 속초시립박물관 증축 및 리모델링사업 건축공사 재해예방 기술지도 용역",
+   "vendor": "주식회사 한국안전보건기술원",
+   "agency": "속초시",
+   "department": "속초시립박물관",
+   "amount": 103352000,
+   "count": 20,
+   "summary": "주식회사 한국안전보건기술원이 7일 안에 20건을 나눠 받음 · 합산 1.0억 원 (건별 최대 627만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 103352000,
+    "건수": 20,
+    "건별금액": [
+     6270000,
+     6270000,
+     6270000,
+     6270000,
+     5016000,
+     5016000,
+     5016000,
+     5016000,
+     5016000,
+     5016000,
+     5016000,
+     5016000,
+     5016000,
+     5016000,
+     5016000,
+     5016000,
+     4520000,
+     4520000,
+     4520000,
+     4520000
+    ],
+    "기간": "2026-12-16 ~ 2026-12-16"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "sokcho:f3b2ea973f60",
+     "agency_id": "sokcho",
+     "agency": "속초시",
+     "department": "속초시립박물관",
+     "contract_no": "8414",
+     "title": "속초시립박물관 증축 및 리모델링사업 건축공사 재해예방 기술지도 용역",
+     "amount": 6270000,
+     "contract_date": "2026-12-16",
+     "vendor": "주식회사 한국안전보건기술원",
+     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212977",
+     "source_type": "crawl"
+    },
+    {
+     "id": "sokcho:83a93f97dd46",
+     "agency_id": "sokcho",
+     "agency": "속초시",
+     "department": "속초시립박물관",
+     "contract_no": "R26TE20994237",
+     "title": "속초시립박물관 증축 및 리모델링사업 건축공사 재해예방 기술지도 용역",
+     "amount": 6270000,
+     "contract_date": "2026-12-16",
+     "vendor": "(주)한국안전보건기술원",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02556100&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "sokcho:8b97f15e7d43",
+     "agency_id": "sokcho",
+     "agency": "속초시",
+     "department": "속초시립박물관",
+     "contract_no": "8413",
+     "title": "속초시립박물관 증축 및 리모델링사업 건축공사 재해예방 기술지도 용역",
+     "amount": 6270000,
+     "contract_date": "2026-12-16",
+     "vendor": "주식회사 한국안전보건기술원",
+     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212977",
+     "source_type": "crawl"
+    },
+    {
+     "id": "sokcho:06a0372266d7",
+     "agency_id": "sokcho",
+     "agency": "속초시",
+     "department": "속초시립박물관",
+     "contract_no": "8411",
+     "title": "속초시립박물관 증축 및 리모델링사업 건축공사 재해예방 기술지도 용역",
+     "amount": 6270000,
+     "contract_date": "2026-12-16",
+     "vendor": "주식회사 한국안전보건기술원",
+     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212977",
+     "source_type": "both"
+    },
+    {
+     "id": "sokcho:febe8117cc89",
+     "agency_id": "sokcho",
+     "agency": "속초시",
+     "department": "속초시립박물관",
+     "contract_no": "8418",
+     "title": "속초시립박물관 증축 및 리모델링사업 소방공사 재해예방 기술지도 용역",
+     "amount": 5016000,
+     "contract_date": "2026-12-16",
+     "vendor": "주식회사 한국안전보건기술원",
+     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212982",
+     "source_type": "crawl"
+    },
+    {
+     "id": "sokcho:9efe40271f29",
+     "agency_id": "sokcho",
+     "agency": "속초시",
+     "department": "속초시립박물관",
+     "contract_no": "8417",
+     "title": "속초시립박물관 증축 및 리모델링사업 통신공사 재해예방 기술지도 용역",
+     "amount": 5016000,
+     "contract_date": "2026-12-16",
+     "vendor": "주식회사 한국안전보건기술원",
+     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212981",
+     "source_type": "crawl"
+    },
+    {
+     "id": "sokcho:a31342209eed",
+     "agency_id": "sokcho",
+     "agency": "속초시",
+     "department": "속초시립박물관",
+     "contract_no": "8416",
+     "title": "속초시립박물관 증축 및 리모델링사업 전기공사 재해예방 기술지도 용역",
+     "amount": 5016000,
+     "contract_date": "2026-12-16",
+     "vendor": "주식회사 한국안전보건기술원",
+     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212980",
+     "source_type": "crawl"
+    },
+    {
+     "id": "sokcho:afa2c6175c35",
+     "agency_id": "sokcho",
+     "agency": "속초시",
+     "department": "속초시립박물관",
+     "contract_no": "R26TE20994623",
+     "title": "속초시립박물관 증축 및 리모델링사업 소방공사 재해예방 기술지도 용역",
+     "amount": 5016000,
+     "contract_date": "2026-12-16",
+     "vendor": "(주)한국안전보건기술원",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02556520&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "sokcho:fa8699550a1f",
+     "agency_id": "sokcho",
+     "agency": "속초시",
+     "department": "속초시립박물관",
+     "contract_no": "R26TE20994393",
+     "title": "속초시립박물관 증축 및 리모델링사업 전기공사 재해예방 기술지도 용역",
+     "amount": 5016000,
+     "contract_date": "2026-12-16",
+     "vendor": "(주)한국안전보건기술원",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02556255&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "sokcho:fef559541778",
+     "agency_id": "sokcho",
+     "agency": "속초시",
+     "department": "속초시립박물관",
+     "contract_no": "R26TE20994511",
+     "title": "속초시립박물관 증축 및 리모델링사업 통신공사 재해예방 기술지도 용역",
+     "amount": 5016000,
+     "contract_date": "2026-12-16",
+     "vendor": "(주)한국안전보건기술원",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02556470&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "sokcho:8ccfd71f9f59",
+     "agency_id": "sokcho",
+     "agency": "속초시",
+     "department": "속초시립박물관",
+     "contract_no": "8417",
+     "title": "속초시립박물관 증축 및 리모델링사업 소방공사 재해예방 기술지도 용역",
+     "amount": 5016000,
+     "contract_date": "2026-12-16",
+     "vendor": "주식회사 한국안전보건기술원",
+     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212982",
+     "source_type": "crawl"
+    },
+    {
+     "id": "sokcho:31a09273b668",
+     "agency_id": "sokcho",
+     "agency": "속초시",
+     "department": "속초시립박물관",
+     "contract_no": "8416",
+     "title": "속초시립박물관 증축 및 리모델링사업 통신공사 재해예방 기술지도 용역",
+     "amount": 5016000,
+     "contract_date": "2026-12-16",
+     "vendor": "주식회사 한국안전보건기술원",
+     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212981",
+     "source_type": "crawl"
+    }
+   ],
+   "agency_id": "sokcho"
+  },
+  {
    "id": "split-jeongseon:04688bc53f72-jeongseon:17cda6c",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -1485,6 +1694,105 @@
     }
    ],
    "agency_id": "jeongseon"
+  },
+  {
+   "id": "split-hoengseong:05e9f14362cd-hoengseong:0d0c4",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "상",
+   "title": "횡성군  · 횡성읍 읍상리 122-7 인근 배수로 정비공사",
+   "vendor": "주식회사 한도",
+   "agency": "횡성군",
+   "department": "",
+   "amount": 89112000,
+   "count": 5,
+   "summary": "주식회사 한도가 7일 안에 5건을 나눠 받음 · 합산 8,911만 원 (건별 최대 1,896만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 89112000,
+    "건수": 5,
+    "건별금액": [
+     18958000,
+     18106000,
+     17938000,
+     17639000,
+     16471000
+    ],
+    "기간": "2026-12-17 ~ 2026-12-21"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "hoengseong:a319f215a72c",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE21153924",
+     "title": "횡성읍 읍상리 122-7 인근 배수로 정비공사",
+     "amount": 18106000,
+     "contract_date": "2026-12-17",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02390838&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "hoengseong:78d55e379d7d",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE21156165",
+     "title": "북천리(태우아파트 인근) 외 5개소 도로시설물 정비공사",
+     "amount": 18958000,
+     "contract_date": "2026-12-18",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02394662&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "hoengseong:0d0c46e9876a",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE21246907",
+     "title": "횡성읍 읍상리 122-7 인근 배수로 정비공사",
+     "amount": 17938000,
+     "contract_date": "2026-12-18",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02390838&ctrtChgOrd=02&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "hoengseong:58b8a937195c",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE21156370",
+     "title": "읍하리(주공아파트 인근)외 3개소 도로시설물 정비공사",
+     "amount": 16471000,
+     "contract_date": "2026-12-18",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02394539&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "hoengseong:05e9f14362cd",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE21246567",
+     "title": "우천면 정금리 대숲입구 배수로 정비공사",
+     "amount": 17639000,
+     "contract_date": "2026-12-21",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02394957&ctrtChgOrd=03&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "hoengseong"
   },
   {
    "id": "split-wonju:a7323da3b0a5-wonju:ba18927bca77",
@@ -1812,6 +2120,105 @@
    "agency_id": "hoengseong"
   },
   {
+   "id": "split-hoengseong:05e9f14362cd-hoengseong:0d0c4",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "상",
+   "title": "횡성군  · 우천면 정금리 대숲입구 배수로 정비공사",
+   "vendor": "주식회사 한도",
+   "agency": "횡성군",
+   "department": "",
+   "amount": 84957000,
+   "count": 5,
+   "summary": "주식회사 한도가 7일 안에 5건을 나눠 받음 · 합산 8,496만 원 (건별 최대 1,825만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 84957000,
+    "건수": 5,
+    "건별금액": [
+     18246000,
+     18106000,
+     17938000,
+     17639000,
+     13028000
+    ],
+    "기간": "2026-12-15 ~ 2026-12-21"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "hoengseong:1842d86f2a4c",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE21001287",
+     "title": "우천면 정금리 대숲입구 배수로 정비공사",
+     "amount": 13028000,
+     "contract_date": "2026-12-15",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02394957&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "hoengseong:6da84a75e3bc",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE21061250",
+     "title": "우천면 정금리 대숲입구 배수로 정비공사",
+     "amount": 18246000,
+     "contract_date": "2026-12-16",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02394957&ctrtChgOrd=02&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "hoengseong:a319f215a72c",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE21153924",
+     "title": "횡성읍 읍상리 122-7 인근 배수로 정비공사",
+     "amount": 18106000,
+     "contract_date": "2026-12-17",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02390838&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "hoengseong:0d0c46e9876a",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE21246907",
+     "title": "횡성읍 읍상리 122-7 인근 배수로 정비공사",
+     "amount": 17938000,
+     "contract_date": "2026-12-18",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02390838&ctrtChgOrd=02&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "hoengseong:05e9f14362cd",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE21246567",
+     "title": "우천면 정금리 대숲입구 배수로 정비공사",
+     "amount": 17639000,
+     "contract_date": "2026-12-21",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02394957&ctrtChgOrd=03&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "hoengseong"
+  },
+  {
    "id": "split-hoengseong:211542c3c70f-hoengseong:4d812",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -2121,206 +2528,6 @@
     }
    ],
    "agency_id": "yanggu"
-  },
-  {
-   "id": "split-sokcho:0173409a3c1c-sokcho:06a0372266d7",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "상",
-   "title": "속초시 속초시립박물관 · 속초시립박물관 증축 및 리모델링사업 건축공사 재해예방 기술지도 용역",
-   "vendor": "주식회사 한국안전보건기술원",
-   "agency": "속초시",
-   "department": "속초시립박물관",
-   "amount": 77514000,
-   "count": 15,
-   "summary": "주식회사 한국안전보건기술원이 7일 안에 15건을 나눠 받음 · 합산 7,751만 원 (건별 최대 627만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 77514000,
-    "건수": 15,
-    "건별금액": [
-     6270000,
-     6270000,
-     6270000,
-     5016000,
-     5016000,
-     5016000,
-     5016000,
-     5016000,
-     5016000,
-     5016000,
-     5016000,
-     5016000,
-     4520000,
-     4520000,
-     4520000
-    ],
-    "기간": "2026-12-16 ~ 2026-12-16"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "sokcho:8b97f15e7d43",
-     "agency_id": "sokcho",
-     "agency": "속초시",
-     "department": "속초시립박물관",
-     "contract_no": "8413",
-     "title": "속초시립박물관 증축 및 리모델링사업 건축공사 재해예방 기술지도 용역",
-     "amount": 6270000,
-     "contract_date": "2026-12-16",
-     "vendor": "주식회사 한국안전보건기술원",
-     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212977",
-     "source_type": "crawl"
-    },
-    {
-     "id": "sokcho:83a93f97dd46",
-     "agency_id": "sokcho",
-     "agency": "속초시",
-     "department": "속초시립박물관",
-     "contract_no": "R26TE20994237",
-     "title": "속초시립박물관 증축 및 리모델링사업 건축공사 재해예방 기술지도 용역",
-     "amount": 6270000,
-     "contract_date": "2026-12-16",
-     "vendor": "(주)한국안전보건기술원",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02556100&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "sokcho:06a0372266d7",
-     "agency_id": "sokcho",
-     "agency": "속초시",
-     "department": "속초시립박물관",
-     "contract_no": "8411",
-     "title": "속초시립박물관 증축 및 리모델링사업 건축공사 재해예방 기술지도 용역",
-     "amount": 6270000,
-     "contract_date": "2026-12-16",
-     "vendor": "주식회사 한국안전보건기술원",
-     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212977",
-     "source_type": "both"
-    },
-    {
-     "id": "sokcho:8ccfd71f9f59",
-     "agency_id": "sokcho",
-     "agency": "속초시",
-     "department": "속초시립박물관",
-     "contract_no": "8417",
-     "title": "속초시립박물관 증축 및 리모델링사업 소방공사 재해예방 기술지도 용역",
-     "amount": 5016000,
-     "contract_date": "2026-12-16",
-     "vendor": "주식회사 한국안전보건기술원",
-     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212982",
-     "source_type": "crawl"
-    },
-    {
-     "id": "sokcho:31a09273b668",
-     "agency_id": "sokcho",
-     "agency": "속초시",
-     "department": "속초시립박물관",
-     "contract_no": "8416",
-     "title": "속초시립박물관 증축 및 리모델링사업 통신공사 재해예방 기술지도 용역",
-     "amount": 5016000,
-     "contract_date": "2026-12-16",
-     "vendor": "주식회사 한국안전보건기술원",
-     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212981",
-     "source_type": "crawl"
-    },
-    {
-     "id": "sokcho:89009a9e67e9",
-     "agency_id": "sokcho",
-     "agency": "속초시",
-     "department": "속초시립박물관",
-     "contract_no": "8415",
-     "title": "속초시립박물관 증축 및 리모델링사업 전기공사 재해예방 기술지도 용역",
-     "amount": 5016000,
-     "contract_date": "2026-12-16",
-     "vendor": "주식회사 한국안전보건기술원",
-     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212980",
-     "source_type": "crawl"
-    },
-    {
-     "id": "sokcho:afa2c6175c35",
-     "agency_id": "sokcho",
-     "agency": "속초시",
-     "department": "속초시립박물관",
-     "contract_no": "R26TE20994623",
-     "title": "속초시립박물관 증축 및 리모델링사업 소방공사 재해예방 기술지도 용역",
-     "amount": 5016000,
-     "contract_date": "2026-12-16",
-     "vendor": "(주)한국안전보건기술원",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02556520&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "sokcho:fa8699550a1f",
-     "agency_id": "sokcho",
-     "agency": "속초시",
-     "department": "속초시립박물관",
-     "contract_no": "R26TE20994393",
-     "title": "속초시립박물관 증축 및 리모델링사업 전기공사 재해예방 기술지도 용역",
-     "amount": 5016000,
-     "contract_date": "2026-12-16",
-     "vendor": "(주)한국안전보건기술원",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02556255&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "sokcho:fef559541778",
-     "agency_id": "sokcho",
-     "agency": "속초시",
-     "department": "속초시립박물관",
-     "contract_no": "R26TE20994511",
-     "title": "속초시립박물관 증축 및 리모델링사업 통신공사 재해예방 기술지도 용역",
-     "amount": 5016000,
-     "contract_date": "2026-12-16",
-     "vendor": "(주)한국안전보건기술원",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02556470&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "sokcho:9ea5de08e94f",
-     "agency_id": "sokcho",
-     "agency": "속초시",
-     "department": "속초시립박물관",
-     "contract_no": "8415",
-     "title": "속초시립박물관 증축 및 리모델링사업 소방공사 재해예방 기술지도 용역",
-     "amount": 5016000,
-     "contract_date": "2026-12-16",
-     "vendor": "주식회사 한국안전보건기술원",
-     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212982",
-     "source_type": "crawl"
-    },
-    {
-     "id": "sokcho:2d5e13214524",
-     "agency_id": "sokcho",
-     "agency": "속초시",
-     "department": "속초시립박물관",
-     "contract_no": "8414",
-     "title": "속초시립박물관 증축 및 리모델링사업 통신공사 재해예방 기술지도 용역",
-     "amount": 5016000,
-     "contract_date": "2026-12-16",
-     "vendor": "주식회사 한국안전보건기술원",
-     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212981",
-     "source_type": "crawl"
-    },
-    {
-     "id": "sokcho:f93554719f1f",
-     "agency_id": "sokcho",
-     "agency": "속초시",
-     "department": "속초시립박물관",
-     "contract_no": "8413",
-     "title": "속초시립박물관 증축 및 리모델링사업 전기공사 재해예방 기술지도 용역",
-     "amount": 5016000,
-     "contract_date": "2026-12-16",
-     "vendor": "주식회사 한국안전보건기술원",
-     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212980",
-     "source_type": "crawl"
-    }
-   ],
-   "agency_id": "sokcho"
   },
   {
    "id": "split-inje:1a05bd6a38e0-inje:49acf7c3c295",
@@ -2776,6 +2983,91 @@
    "agency_id": "jeongseon"
   },
   {
+   "id": "split-hoengseong:05e9f14362cd-hoengseong:1842d",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "상",
+   "title": "횡성군  · 우천면 정금리 377번지 일원 배수로 보수공사",
+   "vendor": "주식회사 한도",
+   "agency": "횡성군",
+   "department": "",
+   "amount": 68683000,
+   "count": 4,
+   "summary": "주식회사 한도가 7일 안에 4건을 나눠 받음 · 합산 6,868만 원 (건별 최대 1,977만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 68683000,
+    "건수": 4,
+    "건별금액": [
+     19770000,
+     18246000,
+     17639000,
+     13028000
+    ],
+    "기간": "2026-12-14 ~ 2026-12-21"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "hoengseong:443068cc5b23",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE20939857",
+     "title": "우천면 정금리 377번지 일원 배수로 보수공사",
+     "amount": 19770000,
+     "contract_date": "2026-12-14",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02085466&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "hoengseong:1842d86f2a4c",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE21001287",
+     "title": "우천면 정금리 대숲입구 배수로 정비공사",
+     "amount": 13028000,
+     "contract_date": "2026-12-15",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02394957&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "hoengseong:6da84a75e3bc",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE21061250",
+     "title": "우천면 정금리 대숲입구 배수로 정비공사",
+     "amount": 18246000,
+     "contract_date": "2026-12-16",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02394957&ctrtChgOrd=02&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "hoengseong:05e9f14362cd",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "",
+     "contract_no": "R26TE21246567",
+     "title": "우천면 정금리 대숲입구 배수로 정비공사",
+     "amount": 17639000,
+     "contract_date": "2026-12-21",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02394957&ctrtChgOrd=03&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "hoengseong"
+  },
+  {
    "id": "split-hoengseong:214ee239fc8f-hoengseong:7b644",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -3014,6 +3306,119 @@
    "agency_id": "goseong"
   },
   {
+   "id": "split-goe:1130f153a92e-goe:2210f5e389b9",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "상",
+   "title": "태백교육지원청 행정과 · 2026년 춘천교육지원청 지역교권보호위원회 속기 용역",
+   "vendor": "속기법인대한 주식회사",
+   "agency": "태백교육지원청",
+   "department": "행정과",
+   "amount": 60252000,
+   "count": 6,
+   "summary": "속기법인대한 주식회사가 7일 안에 6건을 나눠 받음 · 합산 6,025만 원 (건별 최대 1,989만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 60252000,
+    "건수": 6,
+    "건별금액": [
+     19890000,
+     15500000,
+     12402000,
+     8640000,
+     3100000,
+     720000
+    ],
+    "기간": "2026-12-15 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "goe:81119eb3624e",
+     "agency_id": "goe",
+     "agency": "춘천교육지원청",
+     "department": "행정과",
+     "contract_no": "R26TE20934415",
+     "title": "2026년 춘천교육지원청 지역교권보호위원회 속기 용역",
+     "amount": 12402000,
+     "contract_date": "2026-12-15",
+     "vendor": "속기법인대한 주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA01247465&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "goe:98a41c5fd25c",
+     "agency_id": "goe",
+     "agency": "홍천교육지원청",
+     "department": "행정과",
+     "contract_no": "R26TE21037989",
+     "title": "2026년도 홍천교육지원청 학교폭력대책심의위원회 회의록 속기 위탁 용역",
+     "amount": 19890000,
+     "contract_date": "2026-12-17",
+     "vendor": "속기법인대한 주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01308997&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "goe:2210f5e389b9",
+     "agency_id": "goe",
+     "agency": "태백교육지원청",
+     "department": "행정과",
+     "contract_no": "R26TE21062472",
+     "title": "2026년 태백교육지원청 지역교권보호위원회 회의록 속기 용역",
+     "amount": 3100000,
+     "contract_date": "2026-12-17",
+     "vendor": "속기법인대한 주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01320524&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "goe:7107b4888907",
+     "agency_id": "goe",
+     "agency": "영월교육지원청",
+     "department": "행정과",
+     "contract_no": "R26TE21165550",
+     "title": "2026년도 학교폭력대책심의위원회 회의록 속기 용역",
+     "amount": 8640000,
+     "contract_date": "2026-12-21",
+     "vendor": "속기법인대한 주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01308449&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "goe:1130f153a92e",
+     "agency_id": "goe",
+     "agency": "영월교육지원청",
+     "department": "행정과",
+     "contract_no": "R26TE21165772",
+     "title": "2026 지역교권보호위원회 회의록 속기 용역",
+     "amount": 720000,
+     "contract_date": "2026-12-21",
+     "vendor": "속기법인대한 주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01333163&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "goe:9f506bede928",
+     "agency_id": "goe",
+     "agency": "태백교육지원청",
+     "department": "행정과",
+     "contract_no": "R26TE21233517",
+     "title": "2026년 태백교육지원청 학교폭력대책심의위원회 회의록 속기 용역",
+     "amount": 15500000,
+     "contract_date": "2026-12-22",
+     "vendor": "속기법인대한 주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA01268450&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "goe"
+  },
+  {
    "id": "split-samcheok:1441a90ee382-samcheok:2711282b3",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -3103,19 +3508,19 @@
    "type": "CONCENTRATION",
    "type_label": "일감 몰아주기",
    "severity": "중",
-   "title": "상하수도사업소 · 주식회사 넥스트워터 점유율 48.5%",
+   "title": "상하수도사업소 · 주식회사 넥스트워터 점유율 47.6%",
    "vendor": "주식회사 넥스트워터",
    "agency": "고성군",
    "department": "상하수도사업소",
    "amount": 9167888960,
    "count": 3,
-   "summary": "상하수도사업소 계약 189.0억 원 중 주식회사 넥스트워터가 91.7억 원 (48.5%, 3건 / 모집단 82건)",
+   "summary": "상하수도사업소 계약 192.6억 원 중 주식회사 넥스트워터가 91.7억 원 (47.6%, 3건 / 모집단 85건)",
    "threshold": "부서 내 한 업체 점유율 35% 초과 & 3건 이상 & 5,000만 원 이상",
    "facts": {
-    "모집단 금액": 18899224230,
-    "모집단 건수": 82,
+    "모집단 금액": 19264595230,
+    "모집단 건수": 85,
     "업체 금액": 9167888960,
-    "점유율": "48.5%",
+    "점유율": "47.6%",
     "건수": 3
    },
    "checks": [
@@ -3171,19 +3576,19 @@
    "type": "CONCENTRATION",
    "type_label": "일감 몰아주기",
    "severity": "중",
-   "title": "태백교육지원청(기관 전체) · 주식회사 오감 점유율 50.5%",
+   "title": "태백교육지원청(기관 전체) · 주식회사 오감 점유율 50.2%",
    "vendor": "주식회사 오감",
    "agency": "태백교육지원청",
    "department": "",
    "amount": 8981189900,
    "count": 4,
-   "summary": "태백교육지원청(기관 전체) 계약 177.9억 원 중 주식회사 오감이 89.8억 원 (50.5%, 4건 / 모집단 68건)",
+   "summary": "태백교육지원청(기관 전체) 계약 179.1억 원 중 주식회사 오감이 89.8억 원 (50.2%, 4건 / 모집단 71건)",
    "threshold": "기관 내 한 업체 점유율 35% 초과 & 3건 이상 & 5,000만 원 이상",
    "facts": {
-    "모집단 금액": 17792905110,
-    "모집단 건수": 68,
+    "모집단 금액": 17906775500,
+    "모집단 건수": 71,
     "업체 금액": 8981189900,
-    "점유율": "50.5%",
+    "점유율": "50.2%",
     "건수": 4
    },
    "checks": [
@@ -3252,19 +3657,19 @@
    "type": "CONCENTRATION",
    "type_label": "일감 몰아주기",
    "severity": "중",
-   "title": "행정과 · 주식회사 오감 점유율 50.5%",
+   "title": "행정과 · 주식회사 오감 점유율 50.2%",
    "vendor": "주식회사 오감",
    "agency": "태백교육지원청",
    "department": "행정과",
    "amount": 8981189900,
    "count": 4,
-   "summary": "행정과 계약 177.9억 원 중 주식회사 오감이 89.8억 원 (50.5%, 4건 / 모집단 68건)",
+   "summary": "행정과 계약 179.1억 원 중 주식회사 오감이 89.8억 원 (50.2%, 4건 / 모집단 71건)",
    "threshold": "부서 내 한 업체 점유율 35% 초과 & 3건 이상 & 5,000만 원 이상",
    "facts": {
-    "모집단 금액": 17792905110,
-    "모집단 건수": 68,
+    "모집단 금액": 17906775500,
+    "모집단 건수": 71,
     "업체 금액": 8981189900,
-    "점유율": "50.5%",
+    "점유율": "50.2%",
     "건수": 4
    },
    "checks": [
@@ -3333,19 +3738,19 @@
    "type": "CONCENTRATION",
    "type_label": "일감 몰아주기",
    "severity": "중",
-   "title": "상하수도사업소 · 주식회사 그린스워드 점유율 37.7%",
+   "title": "상하수도사업소 · 주식회사 그린스워드 점유율 37.0%",
    "vendor": "주식회사 그린스워드",
    "agency": "고성군",
    "department": "상하수도사업소",
    "amount": 7119672000,
    "count": 3,
-   "summary": "상하수도사업소 계약 189.0억 원 중 주식회사 그린스워드가 71.2억 원 (37.7%, 3건 / 모집단 82건)",
+   "summary": "상하수도사업소 계약 192.6억 원 중 주식회사 그린스워드가 71.2억 원 (37.0%, 3건 / 모집단 85건)",
    "threshold": "부서 내 한 업체 점유율 35% 초과 & 3건 이상 & 5,000만 원 이상",
    "facts": {
-    "모집단 금액": 18899224230,
-    "모집단 건수": 82,
+    "모집단 금액": 19264595230,
+    "모집단 건수": 85,
     "업체 금액": 7119672000,
-    "점유율": "37.7%",
+    "점유율": "37.0%",
     "건수": 3
    },
    "checks": [
@@ -3397,23 +3802,183 @@
    "agency_id": "goseong"
   },
   {
+   "id": "conc-삼척시-수도행정-우진토건주식회사",
+   "type": "CONCENTRATION",
+   "type_label": "일감 몰아주기",
+   "severity": "중",
+   "title": "수도행정 · 우진토건주식회사 점유율 59.0%",
+   "vendor": "우진토건주식회사",
+   "agency": "삼척시",
+   "department": "수도행정",
+   "amount": 3527642000,
+   "count": 3,
+   "summary": "수도행정 계약 59.8억 원 중 우진토건주식회사가 35.3억 원 (59.0%, 3건 / 모집단 119건)",
+   "threshold": "부서 내 한 업체 점유율 35% 초과 & 3건 이상 & 5,000만 원 이상",
+   "facts": {
+    "모집단 금액": 5979898700,
+    "모집단 건수": 119,
+    "업체 금액": 3527642000,
+    "점유율": "59.0%",
+    "건수": 3
+   },
+   "checks": [
+    "해당 업체의 다른 지자체·부서 수주 이력(지역·부서 편중)",
+    "업체 대표·주소·설립일과 발주부서 공무원과의 관계(이해충돌)",
+    "경쟁 업체가 입찰하지 못한 이유(자격 제한·지역 제한·견적 미요청)"
+   ],
+   "contracts": [
+    {
+     "id": "samcheok:56460c819707",
+     "agency_id": "samcheok",
+     "agency": "삼척시",
+     "department": "수도행정",
+     "contract_no": "R26TE21244726",
+     "title": "하장면 판문리 외 1개소 광역상수도 확장공사",
+     "amount": 1177647000,
+     "contract_date": "2026-12-22",
+     "vendor": "우진토건주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=20230500CAB_3&ctrtChgOrd=09&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "samcheok:f854f77b3a91",
+     "agency_id": "samcheok",
+     "agency": "삼척시",
+     "department": "수도행정",
+     "contract_no": "R26TE21175645",
+     "title": "하장면 판문리 외 1개소 광역상수도 확장공사",
+     "amount": 1177647000,
+     "contract_date": "2026-12-18",
+     "vendor": "우진토건주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=20230500CAB_3&ctrtChgOrd=08&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "samcheok:4fd3a3498163",
+     "agency_id": "samcheok",
+     "agency": "삼척시",
+     "department": "수도행정",
+     "contract_no": "R26TE20093615",
+     "title": "하장면 판문리 외 1개소 광역상수도 확장공사",
+     "amount": 1172348000,
+     "contract_date": "2026-11-23",
+     "vendor": "우진토건주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=20230500CAB_3&ctrtChgOrd=07&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "both"
+    }
+   ],
+   "agency_id": "samcheok"
+  },
+  {
+   "id": "ye-화천교육지원청",
+   "type": "YEAR_END",
+   "type_label": "연말 예산 밀어내기",
+   "severity": "중",
+   "title": "화천교육지원청 12월 하순 집행 33.8%",
+   "vendor": "",
+   "agency": "화천교육지원청",
+   "department": "",
+   "amount": 1196828750,
+   "count": 5,
+   "summary": "12/20~12/31 집행 5건 12.0억 원 = 수집분의 33.8%",
+   "threshold": "12월 20일 이후 집행 3건 이상 & 금액 비중 25% 초과",
+   "facts": {
+    "연말 집행 건수": 5,
+    "연말 집행 금액": 1196828750,
+    "수집분 총액": 3541531350
+   },
+   "checks": [
+    "해당 예산의 편성·집행 계획 대비 12월 집행률",
+    "불용액 회피를 위한 긴급 발주 여부(계약 사유·발주일)",
+    "이월·변경 계약 내역"
+   ],
+   "contracts": [
+    {
+     "id": "goe:9b444ea80d40",
+     "agency_id": "goe",
+     "agency": "화천교육지원청",
+     "department": "",
+     "contract_no": "R26TE21234346",
+     "title": "사내초 교사동 및 부속건물 철거공사",
+     "amount": 511807000,
+     "contract_date": "2026-12-22",
+     "vendor": "주식회사 우주철거산업",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02283277&ctrtChgOrd=02&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "goe:304ef0a18eec",
+     "agency_id": "goe",
+     "agency": "화천교육지원청",
+     "department": "",
+     "contract_no": "R26TE21235129",
+     "title": "사내초 교사동 및 부속건물 철거공사 건설폐기물처리용역",
+     "amount": 484958000,
+     "contract_date": "2026-12-22",
+     "vendor": "(주)대한환경산업",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02293437&ctrtChgOrd=02&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "goe:5a5e59e263ca",
+     "agency_id": "goe",
+     "agency": "화천교육지원청",
+     "department": "",
+     "contract_no": "R26TE21238184",
+     "title": "화천교육지원청 청사 시설공사",
+     "amount": 116742220,
+     "contract_date": "2026-12-22",
+     "vendor": "주식회사 양지건설",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02439724&ctrtChgOrd=02&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "goe:e24d454ffa2d",
+     "agency_id": "goe",
+     "agency": "화천교육지원청",
+     "department": "",
+     "contract_no": "R26TE21231827",
+     "title": "사내초 교사동 및 부속건물 철거공사 감리용역",
+     "amount": 75390000,
+     "contract_date": "2026-12-22",
+     "vendor": "모울 건축사사무소",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02287390&ctrtChgOrd=02&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "goe:798677ecb7e1",
+     "agency_id": "goe",
+     "agency": "화천교육지원청",
+     "department": "",
+     "contract_no": "R26TE21235669",
+     "title": "사내초 교사동 철거 전기공사",
+     "amount": 7931530,
+     "contract_date": "2026-12-22",
+     "vendor": "현대전력 (주)",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02294200&ctrtChgOrd=02&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "goe"
+  },
+  {
    "id": "conc-춘천시-서면행정복지센터-국도건설 주식회사",
    "type": "CONCENTRATION",
    "type_label": "일감 몰아주기",
    "severity": "중",
-   "title": "서면행정복지센터 · 국도건설 주식회사 점유율 45.2%",
+   "title": "서면행정복지센터 · 국도건설 주식회사 점유율 44.7%",
    "vendor": "국도건설 주식회사",
    "agency": "춘천시",
    "department": "서면행정복지센터",
    "amount": 486010850,
    "count": 4,
-   "summary": "서면행정복지센터 계약 10.7억 원 중 국도건설 주식회사가 4.9억 원 (45.2%, 4건 / 모집단 45건)",
+   "summary": "서면행정복지센터 계약 10.9억 원 중 국도건설 주식회사가 4.9억 원 (44.7%, 4건 / 모집단 46건)",
    "threshold": "부서 내 한 업체 점유율 35% 초과 & 3건 이상 & 5,000만 원 이상",
    "facts": {
-    "모집단 금액": 1074403480,
-    "모집단 건수": 45,
+    "모집단 금액": 1086978120,
+    "모집단 건수": 46,
     "업체 금액": 486010850,
-    "점유율": "45.2%",
+    "점유율": "44.7%",
     "건수": 4
    },
    "checks": [
@@ -3476,6 +4041,72 @@
     }
    ],
    "agency_id": "chuncheon"
+  },
+  {
+   "id": "ye-강릉고등학교",
+   "type": "YEAR_END",
+   "type_label": "연말 예산 밀어내기",
+   "severity": "중",
+   "title": "강릉고등학교 12월 하순 집행 91.3%",
+   "vendor": "",
+   "agency": "강릉고등학교",
+   "department": "",
+   "amount": 141174000,
+   "count": 3,
+   "summary": "12/20~12/31 집행 3건 1.4억 원 = 수집분의 91.3%",
+   "threshold": "12월 20일 이후 집행 3건 이상 & 금액 비중 25% 초과",
+   "facts": {
+    "연말 집행 건수": 3,
+    "연말 집행 금액": 141174000,
+    "수집분 총액": 154607700
+   },
+   "checks": [
+    "해당 예산의 편성·집행 계획 대비 12월 집행률",
+    "불용액 회피를 위한 긴급 발주 여부(계약 사유·발주일)",
+    "이월·변경 계약 내역"
+   ],
+   "contracts": [
+    {
+     "id": "goe:273e2a95b607",
+     "agency_id": "goe",
+     "agency": "강릉고등학교",
+     "department": "교육행정실",
+     "contract_no": "R26TE21089573",
+     "title": "야구장 스코어보드 전광판 설치",
+     "amount": 78000000,
+     "contract_date": "2026-12-23",
+     "vendor": "주식회사페이스",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02326515&ctrtChgOrd=01&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "goe:7e71006cc5f4",
+     "agency_id": "goe",
+     "agency": "강릉고등학교",
+     "department": "교육행정실",
+     "contract_no": "R26TE21151984",
+     "title": "2027학년도 강릉고등학교 교복(하복,동복)학교주관구매 계약 결의",
+     "amount": 56274000,
+     "contract_date": "2026-12-21",
+     "vendor": "엘리트학생복",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02575947&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "goe:c0b6b2393337",
+     "agency_id": "goe",
+     "agency": "강릉고등학교",
+     "department": "교무부",
+     "contract_no": "2026K100000354350092",
+     "title": "[s2b]2026학년도 국제사회 중점과정 진로 리더십 프로그램 체험비 지출",
+     "amount": 6900000,
+     "contract_date": "2026-12-21",
+     "vendor": "사단법인 아름다운배움",
+     "detail_url": "https://www.gwe.go.kr/open/keris/jaai001f/view.do?viewSn=675173&key=bTIzMDUzMTA3NzUwNTg=",
+     "source_type": "crawl"
+    }
+   ],
+   "agency_id": "goe"
   },
   {
    "id": "conc-정선군-북평면-(합)순흥건설",
@@ -4175,6 +4806,77 @@
    "agency_id": "wonju"
   },
   {
+   "id": "split-samcheok:34e7621dbf55-samcheok:409c542d1",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "삼척시 수도행정 · 가곡면 풍곡리(1~3반) 소규모급수시설 암반관정 이용시설 설치공사",
+   "vendor": "(주)세일",
+   "agency": "삼척시",
+   "department": "수도행정",
+   "amount": 57861000,
+   "count": 3,
+   "summary": "(주)세일이 7일 안에 3건을 나눠 받음 · 합산 5,786만 원 (건별 최대 1,993만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 57861000,
+    "건수": 3,
+    "건별금액": [
+     19930000,
+     19751000,
+     18180000
+    ],
+    "기간": "2026-12-15 ~ 2026-12-21"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "samcheok:34e7621dbf55",
+     "agency_id": "samcheok",
+     "agency": "삼척시",
+     "department": "수도행정",
+     "contract_no": "R26TE21151577",
+     "title": "가곡면 풍곡리(1~3반) 소규모급수시설 암반관정 이용시설 설치공사",
+     "amount": 18180000,
+     "contract_date": "2026-12-15",
+     "vendor": "(주)세일",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02555528&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "samcheok:409c542d1043",
+     "agency_id": "samcheok",
+     "agency": "삼척시",
+     "department": "수도행정",
+     "contract_no": "R26TE20998638",
+     "title": "가곡면 풍곡리(1~3반) 소규모급수시설 암반관정 개발공사",
+     "amount": 19751000,
+     "contract_date": "2026-12-16",
+     "vendor": "(주)세일",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02498964&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "samcheok:a271d5632e2c",
+     "agency_id": "samcheok",
+     "agency": "삼척시",
+     "department": "수도행정",
+     "contract_no": "R26TE21242684",
+     "title": "노곡면 상마읍리(옷밭골) 소규모급수시설 암반관정 개발공사",
+     "amount": 19930000,
+     "contract_date": "2026-12-21",
+     "vendor": "(주)세일",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02587707&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "samcheok"
+  },
+  {
    "id": "split-yeongwol:5282a633bbea-yeongwol:97451b074",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -4400,6 +5102,77 @@
     }
    ],
    "agency_id": "yeongwol"
+  },
+  {
+   "id": "split-jeongseon:65ab26d39649-jeongseon:71edafe",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "정선군 본청 · 산림재난대응단(산불) 안전화 구매",
+   "vendor": "박광현(조은광고기획)",
+   "agency": "정선군",
+   "department": "본청",
+   "amount": 56700000,
+   "count": 3,
+   "summary": "박광현(조은광고기획)이 7일 안에 3건을 나눠 받음 · 합산 5,670만 원 (건별 최대 1,890만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 56700000,
+    "건수": 3,
+    "건별금액": [
+     18900000,
+     18900000,
+     18900000
+    ],
+    "기간": "2026-12-15 ~ 2026-12-15"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "jeongseon:9eb9f65b5e64",
+     "agency_id": "jeongseon",
+     "agency": "정선군",
+     "department": "본청",
+     "contract_no": "18571",
+     "title": "산림재난대응단(산불) 안전화 구매",
+     "amount": 18900000,
+     "contract_date": "2026-12-15",
+     "vendor": "박광현(조은광고기획)",
+     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316777",
+     "source_type": "both"
+    },
+    {
+     "id": "jeongseon:71edafed9e63",
+     "agency_id": "jeongseon",
+     "agency": "정선군",
+     "department": "본청",
+     "contract_no": "18564",
+     "title": "산림재난대응단(산불) 안전화 구매",
+     "amount": 18900000,
+     "contract_date": "2026-12-15",
+     "vendor": "박광현(조은광고기획)",
+     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316777",
+     "source_type": "crawl"
+    },
+    {
+     "id": "jeongseon:65ab26d39649",
+     "agency_id": "jeongseon",
+     "agency": "정선군",
+     "department": "본청",
+     "contract_no": "18552",
+     "title": "산림재난대응단(산불) 안전화 구매",
+     "amount": 18900000,
+     "contract_date": "2026-12-15",
+     "vendor": "박광현(조은광고기획)",
+     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316777",
+     "source_type": "crawl"
+    }
+   ],
+   "agency_id": "jeongseon"
   },
   {
    "id": "split-jeongseon:a8c5e764b64f-jeongseon:e00ea52",
@@ -5069,77 +5842,6 @@
    "agency_id": "hoengseong"
   },
   {
-   "id": "split-hoengseong:58b8a937195c-hoengseong:78d55",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "횡성군  · 횡성읍 읍상리 122-7 인근 배수로 정비공사",
-   "vendor": "주식회사 한도",
-   "agency": "횡성군",
-   "department": "",
-   "amount": 53535000,
-   "count": 3,
-   "summary": "주식회사 한도가 7일 안에 3건을 나눠 받음 · 합산 5,354만 원 (건별 최대 1,896만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 53535000,
-    "건수": 3,
-    "건별금액": [
-     18958000,
-     18106000,
-     16471000
-    ],
-    "기간": "2026-12-17 ~ 2026-12-18"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "hoengseong:a319f215a72c",
-     "agency_id": "hoengseong",
-     "agency": "횡성군",
-     "department": "",
-     "contract_no": "R26TE21153924",
-     "title": "횡성읍 읍상리 122-7 인근 배수로 정비공사",
-     "amount": 18106000,
-     "contract_date": "2026-12-17",
-     "vendor": "주식회사 한도",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02390838&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "hoengseong:78d55e379d7d",
-     "agency_id": "hoengseong",
-     "agency": "횡성군",
-     "department": "",
-     "contract_no": "R26TE21156165",
-     "title": "북천리(태우아파트 인근) 외 5개소 도로시설물 정비공사",
-     "amount": 18958000,
-     "contract_date": "2026-12-18",
-     "vendor": "주식회사 한도",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02394662&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "hoengseong:58b8a937195c",
-     "agency_id": "hoengseong",
-     "agency": "횡성군",
-     "department": "",
-     "contract_no": "R26TE21156370",
-     "title": "읍하리(주공아파트 인근)외 3개소 도로시설물 정비공사",
-     "amount": 16471000,
-     "contract_date": "2026-12-18",
-     "vendor": "주식회사 한도",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02394539&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    }
-   ],
-   "agency_id": "hoengseong"
-  },
-  {
    "id": "split-yanggu:29bbc866bddc-yanggu:6a9d2f7e4017",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -5566,6 +6268,91 @@
    "agency_id": "hoengseong"
   },
   {
+   "id": "split-yangyang:4e459f306bb2-yangyang:5b5221bce",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "양양군 세무회계과 · 2027년 양양군 청사 무인경비시스템 유지관리 용역",
+   "vendor": "에스케이쉴더스 주식회사 영동지점",
+   "agency": "양양군",
+   "department": "세무회계과",
+   "amount": 52652000,
+   "count": 4,
+   "summary": "에스케이쉴더스 주식회사 영동지점이 7일 안에 4건을 나눠 받음 · 합산 5,265만 원 (건별 최대 1,943만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 52652000,
+    "건수": 4,
+    "건별금액": [
+     19430000,
+     15590000,
+     8872000,
+     8760000
+    ],
+    "기간": "2026-12-22 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "yangyang:819c69556bec",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "세무회계과",
+     "contract_no": "R26TE21148157",
+     "title": "2027년 양양군 청사 무인경비시스템 유지관리 용역",
+     "amount": 19430000,
+     "contract_date": "2026-12-22",
+     "vendor": "에스케이쉴더스 주식회사 영동지점",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02566648&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "yangyang:9b9dc61fb341",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "세무회계과",
+     "contract_no": "R26TE21148160",
+     "title": "2027년 양양군 근태관리시스템 유지보수 용역",
+     "amount": 15590000,
+     "contract_date": "2026-12-22",
+     "vendor": "에스케이쉴더스 주식회사 영동지점",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02566644&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "yangyang:4e459f306bb2",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "세무회계과",
+     "contract_no": "R26TE21148143",
+     "title": "2027년 오산리 선사유적박물관 무인경비시스템 유지관리 용역",
+     "amount": 8872000,
+     "contract_date": "2026-12-22",
+     "vendor": "에스케이쉴더스 주식회사 영동지점",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02567606&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "yangyang:5b5221bce662",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "세무회계과",
+     "contract_no": "R26TE21234607",
+     "title": "2027년 양양사이클경기장 CCTV시스템 유지보수 용역",
+     "amount": 8760000,
+     "contract_date": "2026-12-22",
+     "vendor": "에스케이쉴더스 주식회사 영동지점",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02586690&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "yangyang"
+  },
+  {
    "id": "split-gwd:067cc19226ca-gwd:25b3fa5169cc",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -5839,19 +6626,19 @@
    "type": "CONCENTRATION",
    "type_label": "일감 몰아주기",
    "severity": "중",
-   "title": "신동읍 · 장춘건설주식회사 점유율 45.5%",
+   "title": "신동읍 · 장춘건설주식회사 점유율 39.0%",
    "vendor": "장춘건설주식회사",
    "agency": "정선군",
    "department": "신동읍",
    "amount": 51900000,
    "count": 3,
-   "summary": "신동읍 계약 1.1억 원 중 장춘건설주식회사가 5,190만 원 (45.5%, 3건 / 모집단 11건)",
+   "summary": "신동읍 계약 1.3억 원 중 장춘건설주식회사가 5,190만 원 (39.0%, 3건 / 모집단 13건)",
    "threshold": "부서 내 한 업체 점유율 35% 초과 & 3건 이상 & 5,000만 원 이상",
    "facts": {
-    "모집단 금액": 114140000,
-    "모집단 건수": 11,
+    "모집단 금액": 133039350,
+    "모집단 건수": 13,
     "업체 금액": 51900000,
-    "점유율": "45.5%",
+    "점유율": "39.0%",
     "건수": 3
    },
    "checks": [
@@ -5972,77 +6759,6 @@
     }
    ],
    "agency_id": "hwacheon"
-  },
-  {
-   "id": "split-hoengseong:1842d86f2a4c-hoengseong:44306",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "횡성군  · 우천면 정금리 377번지 일원 배수로 보수공사",
-   "vendor": "주식회사 한도",
-   "agency": "횡성군",
-   "department": "",
-   "amount": 51044000,
-   "count": 3,
-   "summary": "주식회사 한도가 7일 안에 3건을 나눠 받음 · 합산 5,104만 원 (건별 최대 1,977만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 51044000,
-    "건수": 3,
-    "건별금액": [
-     19770000,
-     18246000,
-     13028000
-    ],
-    "기간": "2026-12-14 ~ 2026-12-16"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "hoengseong:443068cc5b23",
-     "agency_id": "hoengseong",
-     "agency": "횡성군",
-     "department": "",
-     "contract_no": "R26TE20939857",
-     "title": "우천면 정금리 377번지 일원 배수로 보수공사",
-     "amount": 19770000,
-     "contract_date": "2026-12-14",
-     "vendor": "주식회사 한도",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02085466&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "hoengseong:1842d86f2a4c",
-     "agency_id": "hoengseong",
-     "agency": "횡성군",
-     "department": "",
-     "contract_no": "R26TE21001287",
-     "title": "우천면 정금리 대숲입구 배수로 정비공사",
-     "amount": 13028000,
-     "contract_date": "2026-12-15",
-     "vendor": "주식회사 한도",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02394957&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "hoengseong:6da84a75e3bc",
-     "agency_id": "hoengseong",
-     "agency": "횡성군",
-     "department": "",
-     "contract_no": "R26TE21061250",
-     "title": "우천면 정금리 대숲입구 배수로 정비공사",
-     "amount": 18246000,
-     "contract_date": "2026-12-16",
-     "vendor": "주식회사 한도",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02394957&ctrtChgOrd=02&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    }
-   ],
-   "agency_id": "hoengseong"
   },
   {
    "id": "split-hoengseong:4457cedaff3d-hoengseong:4a9f5",
@@ -6400,6 +7116,77 @@
    "agency_id": "yanggu"
   },
   {
+   "id": "split-sokcho:311b8a9ff16b-sokcho:ca5f15349764",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "속초시 - · 만리근린공원 내 건축물 등 철거 실시설계 등 용역",
+   "vendor": "건축사사무소마루",
+   "agency": "속초시",
+   "department": "-",
+   "amount": 50010000,
+   "count": 3,
+   "summary": "건축사사무소마루가 7일 안에 3건을 나눠 받음 · 합산 5,001만 원 (건별 최대 1,667만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 50010000,
+    "건수": 3,
+    "건별금액": [
+     16670000,
+     16670000,
+     16670000
+    ],
+    "기간": "2026-12-14 ~ 2026-12-14"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "sokcho:ca5f15349764",
+     "agency_id": "sokcho",
+     "agency": "속초시",
+     "department": "-",
+     "contract_no": "8413",
+     "title": "만리근린공원 내 건축물 등 철거 실시설계 등 용역",
+     "amount": 16670000,
+     "contract_date": "2026-12-14",
+     "vendor": "건축사사무소마루",
+     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212962",
+     "source_type": "crawl"
+    },
+    {
+     "id": "sokcho:f4f123c5c0c9",
+     "agency_id": "sokcho",
+     "agency": "속초시",
+     "department": "-",
+     "contract_no": "8412",
+     "title": "만리근린공원 내 건축물 등 철거 실시설계 등 용역",
+     "amount": 16670000,
+     "contract_date": "2026-12-14",
+     "vendor": "건축사사무소마루",
+     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212962",
+     "source_type": "crawl"
+    },
+    {
+     "id": "sokcho:311b8a9ff16b",
+     "agency_id": "sokcho",
+     "agency": "속초시",
+     "department": "-",
+     "contract_no": "8410",
+     "title": "만리근린공원 내 건축물 등 철거 실시설계 등 용역",
+     "amount": 16670000,
+     "contract_date": "2026-12-14",
+     "vendor": "건축사사무소마루",
+     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212962",
+     "source_type": "both"
+    }
+   ],
+   "agency_id": "sokcho"
+  },
+  {
    "id": "split-hoengseong:14d5429719cb-hoengseong:5cb9e",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -6465,77 +7252,6 @@
      "contract_date": "2026-11-05",
      "vendor": "(합)아트이앤씨",
      "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02397720&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    }
-   ],
-   "agency_id": "hoengseong"
-  },
-  {
-   "id": "split-hoengseong:1842d86f2a4c-hoengseong:6da84",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "횡성군  · 우천면 정금리 대숲입구 배수로 정비공사",
-   "vendor": "주식회사 한도",
-   "agency": "횡성군",
-   "department": "",
-   "amount": 49380000,
-   "count": 3,
-   "summary": "주식회사 한도가 7일 안에 3건을 나눠 받음 · 합산 4,938만 원 (건별 최대 1,825만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 49380000,
-    "건수": 3,
-    "건별금액": [
-     18246000,
-     18106000,
-     13028000
-    ],
-    "기간": "2026-12-15 ~ 2026-12-17"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "hoengseong:1842d86f2a4c",
-     "agency_id": "hoengseong",
-     "agency": "횡성군",
-     "department": "",
-     "contract_no": "R26TE21001287",
-     "title": "우천면 정금리 대숲입구 배수로 정비공사",
-     "amount": 13028000,
-     "contract_date": "2026-12-15",
-     "vendor": "주식회사 한도",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02394957&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "hoengseong:6da84a75e3bc",
-     "agency_id": "hoengseong",
-     "agency": "횡성군",
-     "department": "",
-     "contract_no": "R26TE21061250",
-     "title": "우천면 정금리 대숲입구 배수로 정비공사",
-     "amount": 18246000,
-     "contract_date": "2026-12-16",
-     "vendor": "주식회사 한도",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02394957&ctrtChgOrd=02&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "hoengseong:a319f215a72c",
-     "agency_id": "hoengseong",
-     "agency": "횡성군",
-     "department": "",
-     "contract_no": "R26TE21153924",
-     "title": "횡성읍 읍상리 122-7 인근 배수로 정비공사",
-     "amount": 18106000,
-     "contract_date": "2026-12-17",
-     "vendor": "주식회사 한도",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02390838&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
      "source_type": "g2b_api"
     }
    ],
@@ -7194,6 +7910,105 @@
    "agency_id": "hoengseong"
   },
   {
+   "id": "split-wonju:334bf6f114f8-wonju:5a5c124f0637",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "원주시 회계과 · 신설 부서(AI 혁신과) 물품 구입(가구 등)_첨단산업과",
+   "vendor": "만종사무용가구",
+   "agency": "원주시",
+   "department": "회계과",
+   "amount": 46048000,
+   "count": 5,
+   "summary": "만종사무용가구가 7일 안에 5건을 나눠 받음 · 합산 4,605만 원 (건별 최대 1,536만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 46048000,
+    "건수": 5,
+    "건별금액": [
+     15363000,
+     11647000,
+     9287000,
+     4878000,
+     4873000
+    ],
+    "기간": "2026-12-22 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "wonju:334bf6f114f8",
+     "agency_id": "wonju",
+     "agency": "원주시",
+     "department": "회계과",
+     "contract_no": "R26TE21228063",
+     "title": "신설 부서(AI 혁신과) 물품 구입(가구 등)_첨단산업과",
+     "amount": 15363000,
+     "contract_date": "2026-12-22",
+     "vendor": "만종사무용가구",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02580725&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "wonju:5a5c124f0637",
+     "agency_id": "wonju",
+     "agency": "원주시",
+     "department": "회계과",
+     "contract_no": "R26TE21227961",
+     "title": "혁신도시과 부서 가구 구입_지역개발과",
+     "amount": 11647000,
+     "contract_date": "2026-12-22",
+     "vendor": "만종사무용가구",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02580616&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "wonju:948cde453b82",
+     "agency_id": "wonju",
+     "agency": "원주시",
+     "department": "회계과",
+     "contract_no": "R26TE21227754",
+     "title": "서울사무소 사무실 가구 구입_예산과",
+     "amount": 9287000,
+     "contract_date": "2026-12-22",
+     "vendor": "만종사무용가구",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02580464&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "wonju:6ff2a9d18c33",
+     "agency_id": "wonju",
+     "agency": "원주시",
+     "department": "회계과",
+     "contract_no": "R26TE21227999",
+     "title": "사무용 가구 구입_건설과",
+     "amount": 4878000,
+     "contract_date": "2026-12-22",
+     "vendor": "만종사무용가구",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02580718&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "wonju:8f42ebe2fee2",
+     "agency_id": "wonju",
+     "agency": "원주시",
+     "department": "회계과",
+     "contract_no": "R26TE21228086",
+     "title": "신설 부서(AI혁신과) 물품구입(파티션)_첨단산업과",
+     "amount": 4873000,
+     "contract_date": "2026-12-22",
+     "vendor": "만종사무용가구",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02580734&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "wonju"
+  },
+  {
    "id": "split-yeongwol:0fd6a8fd8426-yeongwol:17d6cc856",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -7447,105 +8262,6 @@
     }
    ],
    "agency_id": "samcheok"
-  },
-  {
-   "id": "split-goe:1130f153a92e-goe:2210f5e389b9",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "영월교육지원청 행정과 · 2026년 춘천교육지원청 지역교권보호위원회 속기 용역",
-   "vendor": "속기법인대한 주식회사",
-   "agency": "영월교육지원청",
-   "department": "행정과",
-   "amount": 44752000,
-   "count": 5,
-   "summary": "속기법인대한 주식회사가 7일 안에 5건을 나눠 받음 · 합산 4,475만 원 (건별 최대 1,989만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 44752000,
-    "건수": 5,
-    "건별금액": [
-     19890000,
-     12402000,
-     8640000,
-     3100000,
-     720000
-    ],
-    "기간": "2026-12-15 ~ 2026-12-21"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "goe:81119eb3624e",
-     "agency_id": "goe",
-     "agency": "춘천교육지원청",
-     "department": "행정과",
-     "contract_no": "R26TE20934415",
-     "title": "2026년 춘천교육지원청 지역교권보호위원회 속기 용역",
-     "amount": 12402000,
-     "contract_date": "2026-12-15",
-     "vendor": "속기법인대한 주식회사",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA01247465&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "goe:98a41c5fd25c",
-     "agency_id": "goe",
-     "agency": "홍천교육지원청",
-     "department": "행정과",
-     "contract_no": "R26TE21037989",
-     "title": "2026년도 홍천교육지원청 학교폭력대책심의위원회 회의록 속기 위탁 용역",
-     "amount": 19890000,
-     "contract_date": "2026-12-17",
-     "vendor": "속기법인대한 주식회사",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01308997&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "goe:2210f5e389b9",
-     "agency_id": "goe",
-     "agency": "태백교육지원청",
-     "department": "행정과",
-     "contract_no": "R26TE21062472",
-     "title": "2026년 태백교육지원청 지역교권보호위원회 회의록 속기 용역",
-     "amount": 3100000,
-     "contract_date": "2026-12-17",
-     "vendor": "속기법인대한 주식회사",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01320524&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "goe:7107b4888907",
-     "agency_id": "goe",
-     "agency": "영월교육지원청",
-     "department": "행정과",
-     "contract_no": "R26TE21165550",
-     "title": "2026년도 학교폭력대책심의위원회 회의록 속기 용역",
-     "amount": 8640000,
-     "contract_date": "2026-12-21",
-     "vendor": "속기법인대한 주식회사",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01308449&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "goe:1130f153a92e",
-     "agency_id": "goe",
-     "agency": "영월교육지원청",
-     "department": "행정과",
-     "contract_no": "R26TE21165772",
-     "title": "2026 지역교권보호위원회 회의록 속기 용역",
-     "amount": 720000,
-     "contract_date": "2026-12-21",
-     "vendor": "속기법인대한 주식회사",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01333163&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    }
-   ],
-   "agency_id": "goe"
   },
   {
    "id": "split-inje:10a17c2be2ad-inje:1218eb52a101",
@@ -7985,77 +8701,6 @@
     }
    ],
    "agency_id": "samcheok"
-  },
-  {
-   "id": "split-yangyang:4e459f306bb2-yangyang:819c69556",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "양양군 세무회계과 · 2027년 양양군 청사 무인경비시스템 유지관리 용역",
-   "vendor": "에스케이쉴더스 주식회사 영동지점",
-   "agency": "양양군",
-   "department": "세무회계과",
-   "amount": 43892000,
-   "count": 3,
-   "summary": "에스케이쉴더스 주식회사 영동지점이 7일 안에 3건을 나눠 받음 · 합산 4,389만 원 (건별 최대 1,943만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 43892000,
-    "건수": 3,
-    "건별금액": [
-     19430000,
-     15590000,
-     8872000
-    ],
-    "기간": "2026-12-22 ~ 2026-12-22"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "yangyang:819c69556bec",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "세무회계과",
-     "contract_no": "R26TE21148157",
-     "title": "2027년 양양군 청사 무인경비시스템 유지관리 용역",
-     "amount": 19430000,
-     "contract_date": "2026-12-22",
-     "vendor": "에스케이쉴더스 주식회사 영동지점",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02566648&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "yangyang:9b9dc61fb341",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "세무회계과",
-     "contract_no": "R26TE21148160",
-     "title": "2027년 양양군 근태관리시스템 유지보수 용역",
-     "amount": 15590000,
-     "contract_date": "2026-12-22",
-     "vendor": "에스케이쉴더스 주식회사 영동지점",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02566644&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "yangyang:4e459f306bb2",
-     "agency_id": "yangyang",
-     "agency": "양양군",
-     "department": "세무회계과",
-     "contract_no": "R26TE21148143",
-     "title": "2027년 오산리 선사유적박물관 무인경비시스템 유지관리 용역",
-     "amount": 8872000,
-     "contract_date": "2026-12-22",
-     "vendor": "에스케이쉴더스 주식회사 영동지점",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02567606&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    }
-   ],
-   "agency_id": "yangyang"
   },
   {
    "id": "split-hoengseong:76f8b8b087be-hoengseong:bfee8",
@@ -8502,9 +9147,9 @@
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
    "severity": "중",
-   "title": "영월교육지원청 행정과 · [변경계약]2026학년도 학교폭력대책심의위원회 속기 용역 변경",
+   "title": "태백교육지원청 행정과 · [변경계약]2026학년도 학교폭력대책심의위원회 속기 용역 변경",
    "vendor": "속기법인대한 주식회사",
-   "agency": "영월교육지원청",
+   "agency": "태백교육지원청",
    "department": "행정과",
    "amount": 43312000,
    "count": 4,
@@ -13806,63 +14451,6 @@
    "agency_id": "jeongseon"
   },
   {
-   "id": "split-samcheok:34e7621dbf55-samcheok:409c542d1",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "삼척시 수도행정 · 가곡면 풍곡리(1~3반) 소규모급수시설 암반관정 이용시설 설치공사",
-   "vendor": "(주)세일",
-   "agency": "삼척시",
-   "department": "수도행정",
-   "amount": 37931000,
-   "count": 2,
-   "summary": "(주)세일이 7일 안에 2건을 나눠 받음 · 합산 3,793만 원 (건별 최대 1,975만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 37931000,
-    "건수": 2,
-    "건별금액": [
-     19751000,
-     18180000
-    ],
-    "기간": "2026-12-15 ~ 2026-12-16"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "samcheok:34e7621dbf55",
-     "agency_id": "samcheok",
-     "agency": "삼척시",
-     "department": "수도행정",
-     "contract_no": "R26TE21151577",
-     "title": "가곡면 풍곡리(1~3반) 소규모급수시설 암반관정 이용시설 설치공사",
-     "amount": 18180000,
-     "contract_date": "2026-12-15",
-     "vendor": "(주)세일",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02555528&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    },
-    {
-     "id": "samcheok:409c542d1043",
-     "agency_id": "samcheok",
-     "agency": "삼척시",
-     "department": "수도행정",
-     "contract_no": "R26TE20998638",
-     "title": "가곡면 풍곡리(1~3반) 소규모급수시설 암반관정 개발공사",
-     "amount": 19751000,
-     "contract_date": "2026-12-16",
-     "vendor": "(주)세일",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02498964&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    }
-   ],
-   "agency_id": "samcheok"
-  },
-  {
    "id": "split-jeongseon:0799a2561abc-jeongseon:3690034",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -13957,63 +14545,6 @@
      "vendor": "에스케이렌터카 주식회사",
      "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02546777&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
      "source_type": "g2b_api"
-    }
-   ],
-   "agency_id": "jeongseon"
-  },
-  {
-   "id": "split-jeongseon:65ab26d39649-jeongseon:71edafe",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "정선군 본청 · 산림재난대응단(산불) 안전화 구매",
-   "vendor": "박광현(조은광고기획)",
-   "agency": "정선군",
-   "department": "본청",
-   "amount": 37800000,
-   "count": 2,
-   "summary": "박광현(조은광고기획)이 7일 안에 2건을 나눠 받음 · 합산 3,780만 원 (건별 최대 1,890만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 37800000,
-    "건수": 2,
-    "건별금액": [
-     18900000,
-     18900000
-    ],
-    "기간": "2026-12-15 ~ 2026-12-15"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "jeongseon:71edafed9e63",
-     "agency_id": "jeongseon",
-     "agency": "정선군",
-     "department": "본청",
-     "contract_no": "18564",
-     "title": "산림재난대응단(산불) 안전화 구매",
-     "amount": 18900000,
-     "contract_date": "2026-12-15",
-     "vendor": "박광현(조은광고기획)",
-     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316777",
-     "source_type": "crawl"
-    },
-    {
-     "id": "jeongseon:65ab26d39649",
-     "agency_id": "jeongseon",
-     "agency": "정선군",
-     "department": "본청",
-     "contract_no": "18552",
-     "title": "산림재난대응단(산불) 안전화 구매",
-     "amount": 18900000,
-     "contract_date": "2026-12-15",
-     "vendor": "박광현(조은광고기획)",
-     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316777",
-     "source_type": "crawl"
     }
    ],
    "agency_id": "jeongseon"
@@ -14188,6 +14719,105 @@
     }
    ],
    "agency_id": "chuncheon"
+  },
+  {
+   "id": "split-hoengseong:22fe7b5dd4e1-hoengseong:27127",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "횡성군 상하수도사업소 · 횡성읍 섬강로8 외 19개소 상수도 외선보수공사",
+   "vendor": "(합)현대수도건설",
+   "agency": "횡성군",
+   "department": "상하수도사업소",
+   "amount": 37635000,
+   "count": 5,
+   "summary": "(합)현대수도건설이 7일 안에 5건을 나눠 받음 · 합산 3,764만 원 (건별 최대 1,790만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 37635000,
+    "건수": 5,
+    "건별금액": [
+     17895000,
+     4999000,
+     4999000,
+     4993000,
+     4749000
+    ],
+    "기간": "2026-12-22 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "hoengseong:411244d498c6",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98229",
+     "title": "횡성읍 섬강로8 외 19개소 상수도 외선보수공사",
+     "amount": 17895000,
+     "contract_date": "2026-12-22",
+     "vendor": "(합)현대수도건설",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98229",
+     "source_type": "both"
+    },
+    {
+     "id": "hoengseong:ef462bf1bb03",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98231",
+     "title": "강림면 태종로 567 외 4개소 상수도 외선보수공사",
+     "amount": 4999000,
+     "contract_date": "2026-12-22",
+     "vendor": "(합)현대수도건설",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98231",
+     "source_type": "crawl"
+    },
+    {
+     "id": "hoengseong:22fe7b5dd4e1",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98233",
+     "title": "안흥면 지구2리 마을회관 상수도 외선보수공사",
+     "amount": 4999000,
+     "contract_date": "2026-12-22",
+     "vendor": "(합)현대수도건설",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98233",
+     "source_type": "crawl"
+    },
+    {
+     "id": "hoengseong:271276c729d5",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98232",
+     "title": "우천면 법주서로 108번길 7 외 1개소 상수도 외선보수공사",
+     "amount": 4993000,
+     "contract_date": "2026-12-22",
+     "vendor": "(합)현대수도건설",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98232",
+     "source_type": "both"
+    },
+    {
+     "id": "hoengseong:edd5818fc7d4",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98234",
+     "title": "횡성읍 한우로 277-9 외 17개소 상수도 외선보수공사",
+     "amount": 4749000,
+     "contract_date": "2026-12-22",
+     "vendor": "(합)현대수도건설",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98234",
+     "source_type": "both"
+    }
+   ],
+   "agency_id": "hoengseong"
   },
   {
    "id": "split-inje:4214ae4d118d-inje:bfe6e7e7188f",
@@ -15855,6 +16485,77 @@
    "agency_id": "jeongseon"
   },
   {
+   "id": "split-gwd:4fba05a0ae85-gwd:d6e68cead953",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "강원특별자치도  · 2026년 산물수집(정선지구) 사업",
+   "vendor": "정선군산림조합",
+   "agency": "강원특별자치도",
+   "department": "",
+   "amount": 36849370,
+   "count": 3,
+   "summary": "정선군산림조합이 7일 안에 3건을 나눠 받음 · 합산 3,685만 원 (건별 최대 1,649만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 36849370,
+    "건수": 3,
+    "건별금액": [
+     16490000,
+     14034000,
+     6325370
+    ],
+    "기간": "2026-12-16 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "gwd:4fba05a0ae85",
+     "agency_id": "gwd",
+     "agency": "강원특별자치도",
+     "department": "",
+     "contract_no": "R26TE20995864",
+     "title": "2026년 산물수집(정선지구) 사업",
+     "amount": 16490000,
+     "contract_date": "2026-12-16",
+     "vendor": "정선군산림조합",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02480359&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "gwd:d6e68cead953",
+     "agency_id": "gwd",
+     "agency": "강원특별자치도",
+     "department": "",
+     "contract_no": "R26TE21222958",
+     "title": "2026년 하반기 임도보완사업",
+     "amount": 14034000,
+     "contract_date": "2026-12-22",
+     "vendor": "정선군산림조합",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02521682&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "gwd:debdbf1b6432",
+     "agency_id": "gwd",
+     "agency": "강원특별자치도",
+     "department": "",
+     "contract_no": "R26TE21223007",
+     "title": "2026년 하반기 임도구조개량사업",
+     "amount": 6325370,
+     "contract_date": "2026-12-22",
+     "vendor": "정선군산림조합",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02466737&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "gwd"
+  },
+  {
    "id": "split-inje:1c413c9a0c52-inje:afafec4c14ce",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -16937,6 +17638,63 @@
    "agency_id": "donghae"
   },
   {
+   "id": "split-hwacheon:17253e345ab3-hwacheon:edcd7e2de",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "화천군 세무경영과 · 2026 군도3호선 도로유지 보수사업(거례리 산250-6번지 일원)",
+   "vendor": "(주)낭천산업",
+   "agency": "화천군",
+   "department": "세무경영과",
+   "amount": 36153000,
+   "count": 2,
+   "summary": "(주)낭천산업이 7일 안에 2건을 나눠 받음 · 합산 3,615만 원 (건별 최대 1,910만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 36153000,
+    "건수": 2,
+    "건별금액": [
+     19099000,
+     17054000
+    ],
+    "기간": "2026-12-16 ~ 2026-12-21"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "hwacheon:edcd7e2dee05",
+     "agency_id": "hwacheon",
+     "agency": "화천군",
+     "department": "세무경영과",
+     "contract_no": "R26TE21029766",
+     "title": "2026 군도3호선 도로유지 보수사업(거례리 산250-6번지 일원)",
+     "amount": 19099000,
+     "contract_date": "2026-12-16",
+     "vendor": "(주)낭천산업",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02461164&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "hwacheon:17253e345ab3",
+     "agency_id": "hwacheon",
+     "agency": "화천군",
+     "department": "세무경영과",
+     "contract_no": "R26TE21235488",
+     "title": "2026 소규모주민숙원사업(아리 121번지 일원) 다이크 설치공사",
+     "amount": 17054000,
+     "contract_date": "2026-12-21",
+     "vendor": "(주)낭천산업",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02455879&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "hwacheon"
+  },
+  {
    "id": "split-gangneung:4f2ce5ad6e95-gangneung:6cecfce",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -17889,6 +18647,63 @@
     }
    ],
    "agency_id": "wonju"
+  },
+  {
+   "id": "split-chuncheon:3365a971a76f-chuncheon:65b4c30",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "춘천시 경영지원과 · 2027년 전기안전관리대행 용역(용산배수지 외 5개소)",
+   "vendor": "진흥전기안전(주)",
+   "agency": "춘천시",
+   "department": "경영지원과",
+   "amount": 35308000,
+   "count": 2,
+   "summary": "진흥전기안전(주)가 7일 안에 2건을 나눠 받음 · 합산 3,531만 원 (건별 최대 1,978만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 35308000,
+    "건수": 2,
+    "건별금액": [
+     19780000,
+     15528000
+    ],
+    "기간": "2026-12-22 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "chuncheon:3365a971a76f",
+     "agency_id": "chuncheon",
+     "agency": "춘천시",
+     "department": "경영지원과",
+     "contract_no": "R26TE21228452",
+     "title": "2027년 전기안전관리대행 용역(용산배수지 외 5개소)",
+     "amount": 19780000,
+     "contract_date": "2026-12-22",
+     "vendor": "진흥전기안전(주)",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02577834&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "chuncheon:65b4c30d027d",
+     "agency_id": "chuncheon",
+     "agency": "춘천시",
+     "department": "경영지원과",
+     "contract_no": "R26TE21233964",
+     "title": "2027년 후평중계펌프장 외 4개소 전기안전관리대행 용역",
+     "amount": 15528000,
+     "contract_date": "2026-12-22",
+     "vendor": "진흥전기안전(주)",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02575643&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "chuncheon"
   },
   {
    "id": "split-jeongseon:3a2710775347-jeongseon:4096c41",
@@ -19471,6 +20286,63 @@
    "agency_id": "goe"
   },
   {
+   "id": "split-gwd:15044901ec03-gwd:93868e02a676",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "강원특별자치도  · 양묘지원시설 진입로 정비 및 보수공사",
+   "vendor": "주식회사 다산건설",
+   "agency": "강원특별자치도",
+   "department": "",
+   "amount": 33928660,
+   "count": 2,
+   "summary": "주식회사 다산건설이 7일 안에 2건을 나눠 받음 · 합산 3,393만 원 (건별 최대 1,696만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 33928660,
+    "건수": 2,
+    "건별금액": [
+     16964660,
+     16964000
+    ],
+    "기간": "2026-12-22 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "gwd:15044901ec03",
+     "agency_id": "gwd",
+     "agency": "강원특별자치도",
+     "department": "",
+     "contract_no": "R26TE21237518",
+     "title": "양묘지원시설 진입로 정비 및 보수공사",
+     "amount": 16964660,
+     "contract_date": "2026-12-22",
+     "vendor": "주식회사 다산건설",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02530581&ctrtChgOrd=02&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "gwd:93868e02a676",
+     "agency_id": "gwd",
+     "agency": "강원특별자치도",
+     "department": "",
+     "contract_no": "R26TE21232767",
+     "title": "양묘지원시설 진입로 정비 및 보수공사",
+     "amount": 16964000,
+     "contract_date": "2026-12-22",
+     "vendor": "주식회사 다산건설",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02530581&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "gwd"
+  },
+  {
    "id": "split-hoengseong:1c7adb0d6a02-hoengseong:ea349",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -19654,91 +20526,6 @@
     }
    ],
    "agency_id": "hwacheon"
-  },
-  {
-   "id": "split-jeongseon:0f222f57727a-jeongseon:3d9b200",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "정선군 신동읍 · 운치3리(점재) 소규모수도시설 보수공사",
-   "vendor": "(합)대웅건설",
-   "agency": "정선군",
-   "department": "신동읍",
-   "amount": 33700000,
-   "count": 4,
-   "summary": "(합)대웅건설이 7일 안에 4건을 나눠 받음 · 합산 3,370만 원 (건별 최대 1,165만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 33700000,
-    "건수": 4,
-    "건별금액": [
-     11650000,
-     11650000,
-     5200000,
-     5200000
-    ],
-    "기간": "2026-12-16 ~ 2026-12-16"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "jeongseon:0f222f57727a",
-     "agency_id": "jeongseon",
-     "agency": "정선군",
-     "department": "신동읍",
-     "contract_no": "28529",
-     "title": "운치3리(점재) 소규모수도시설 보수공사",
-     "amount": 11650000,
-     "contract_date": "2026-12-16",
-     "vendor": "(합)대웅건설",
-     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_construction?ctrtAcctBookMngNo=202600116788",
-     "source_type": "crawl"
-    },
-    {
-     "id": "jeongseon:7e0031e0887f",
-     "agency_id": "jeongseon",
-     "agency": "정선군",
-     "department": "신동읍",
-     "contract_no": "28515",
-     "title": "운치3리(점재) 소규모수도시설 보수공사",
-     "amount": 11650000,
-     "contract_date": "2026-12-16",
-     "vendor": "(합)대웅건설",
-     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_construction?ctrtAcctBookMngNo=202600116788",
-     "source_type": "both"
-    },
-    {
-     "id": "jeongseon:3d9b2000caa8",
-     "agency_id": "jeongseon",
-     "agency": "정선군",
-     "department": "신동읍",
-     "contract_no": "28528",
-     "title": "방제2리(새비재), 운치1리 소규모수도시설 보수공사",
-     "amount": 5200000,
-     "contract_date": "2026-12-16",
-     "vendor": "(합)대웅건설",
-     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_construction?ctrtAcctBookMngNo=202600116787",
-     "source_type": "crawl"
-    },
-    {
-     "id": "jeongseon:bb927e2809d7",
-     "agency_id": "jeongseon",
-     "agency": "정선군",
-     "department": "신동읍",
-     "contract_no": "28514",
-     "title": "방제2리(새비재), 운치1리 소규모수도시설 보수공사",
-     "amount": 5200000,
-     "contract_date": "2026-12-16",
-     "vendor": "(합)대웅건설",
-     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_construction?ctrtAcctBookMngNo=202600116787",
-     "source_type": "both"
-    }
-   ],
-   "agency_id": "jeongseon"
   },
   {
    "id": "split-chuncheon:36eb1704988e-chuncheon:c05ef1d",
@@ -20211,63 +20998,6 @@
    "agency_id": "pyeongchang"
   },
   {
-   "id": "split-sokcho:311b8a9ff16b-sokcho:f4f123c5c0c9",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "속초시 - · 만리근린공원 내 건축물 등 철거 실시설계 등 용역",
-   "vendor": "건축사사무소마루",
-   "agency": "속초시",
-   "department": "-",
-   "amount": 33340000,
-   "count": 2,
-   "summary": "건축사사무소마루가 7일 안에 2건을 나눠 받음 · 합산 3,334만 원 (건별 최대 1,667만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 33340000,
-    "건수": 2,
-    "건별금액": [
-     16670000,
-     16670000
-    ],
-    "기간": "2026-12-14 ~ 2026-12-14"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "sokcho:f4f123c5c0c9",
-     "agency_id": "sokcho",
-     "agency": "속초시",
-     "department": "-",
-     "contract_no": "8412",
-     "title": "만리근린공원 내 건축물 등 철거 실시설계 등 용역",
-     "amount": 16670000,
-     "contract_date": "2026-12-14",
-     "vendor": "건축사사무소마루",
-     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212962",
-     "source_type": "crawl"
-    },
-    {
-     "id": "sokcho:311b8a9ff16b",
-     "agency_id": "sokcho",
-     "agency": "속초시",
-     "department": "-",
-     "contract_no": "8410",
-     "title": "만리근린공원 내 건축물 등 철거 실시설계 등 용역",
-     "amount": 16670000,
-     "contract_date": "2026-12-14",
-     "vendor": "건축사사무소마루",
-     "detail_url": "https://confin.sokcho.go.kr/contract/continfo/status/conservice?ctrtAcctBookMngNo=202600212962",
-     "source_type": "both"
-    }
-   ],
-   "agency_id": "sokcho"
-  },
-  {
    "id": "split-hwacheon:021d312631af-hwacheon:4c9ccd20f",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -20604,6 +21334,63 @@
      "contract_date": "2026-11-16",
      "vendor": "주식회사 수이엔씨",
      "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02429633&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "yangyang"
+  },
+  {
+   "id": "split-yangyang:a164c57e3f64-yangyang:bcdc1d690",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "양양군 세무회계과 · 2027년 양양군 버스승강장 전기 시설물 유지보수 용역",
+   "vendor": "주식회사 우리통일전기소방",
+   "agency": "양양군",
+   "department": "세무회계과",
+   "amount": 33010000,
+   "count": 2,
+   "summary": "주식회사 우리통일전기소방이 7일 안에 2건을 나눠 받음 · 합산 3,301만 원 (건별 최대 1,716만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 33010000,
+    "건수": 2,
+    "건별금액": [
+     17160000,
+     15850000
+    ],
+    "기간": "2026-12-22 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "yangyang:bcdc1d6905e3",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "세무회계과",
+     "contract_no": "R26TE21216422",
+     "title": "2027년 양양군 버스승강장 전기 시설물 유지보수 용역",
+     "amount": 17160000,
+     "contract_date": "2026-12-22",
+     "vendor": "주식회사 우리통일전기소방",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02584716&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "yangyang:a164c57e3f64",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "세무회계과",
+     "contract_no": "R26TE21216409",
+     "title": "2027년 양양종합운동장 전기설비 안전관리대행 용역",
+     "amount": 15850000,
+     "contract_date": "2026-12-22",
+     "vendor": "주식회사 우리통일전기소방",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02584795&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
      "source_type": "g2b_api"
     }
    ],
@@ -22048,6 +22835,77 @@
    "agency_id": "yanggu"
   },
   {
+   "id": "split-jeongseon:515d7fded968-jeongseon:ce02f4d",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "정선군 본청 · 산림목재클러스터 조성사업(목재수집센터) 사무동 교육.회의용 전자칠판 구매",
+   "vendor": "주식회사 디엘피컴퍼니",
+   "agency": "정선군",
+   "department": "본청",
+   "amount": 31800000,
+   "count": 3,
+   "summary": "주식회사 디엘피컴퍼니가 7일 안에 3건을 나눠 받음 · 합산 3,180만 원 (건별 최대 1,060만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 31800000,
+    "건수": 3,
+    "건별금액": [
+     10600000,
+     10600000,
+     10600000
+    ],
+    "기간": "2026-12-15 ~ 2026-12-15"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "jeongseon:ce02f4d0ce39",
+     "agency_id": "jeongseon",
+     "agency": "정선군",
+     "department": "본청",
+     "contract_no": "18574",
+     "title": "산림목재클러스터 조성사업(목재수집센터) 사무동 교육.회의용 전자칠판 구매",
+     "amount": 10600000,
+     "contract_date": "2026-12-15",
+     "vendor": "주식회사 디엘피컴퍼니",
+     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316781",
+     "source_type": "both"
+    },
+    {
+     "id": "jeongseon:515d7fded968",
+     "agency_id": "jeongseon",
+     "agency": "정선군",
+     "department": "본청",
+     "contract_no": "18567",
+     "title": "산림목재클러스터 조성사업(목재수집센터) 사무동 교육.회의용 전자칠판 구매",
+     "amount": 10600000,
+     "contract_date": "2026-12-15",
+     "vendor": "주식회사 디엘피컴퍼니",
+     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316781",
+     "source_type": "crawl"
+    },
+    {
+     "id": "jeongseon:d6cb7d3ecde5",
+     "agency_id": "jeongseon",
+     "agency": "정선군",
+     "department": "본청",
+     "contract_no": "18555",
+     "title": "산림목재클러스터 조성사업(목재수집센터) 사무동 교육.회의용 전자칠판 구매",
+     "amount": 10600000,
+     "contract_date": "2026-12-15",
+     "vendor": "주식회사 디엘피컴퍼니",
+     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316781",
+     "source_type": "both"
+    }
+   ],
+   "agency_id": "jeongseon"
+  },
+  {
    "id": "split-hoengseong:cf5dce2001b4-hoengseong:f3704",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -22390,6 +23248,63 @@
    "agency_id": "goseong"
   },
   {
+   "id": "split-chuncheon:9edd16166ae2-chuncheon:bc97933",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "춘천시 농업정책과 농정기획 · 2027년 임도유지관리사업(구조개량-2차) 실시설계 용역",
+   "vendor": "누리숲",
+   "agency": "춘천시",
+   "department": "농업정책과 농정기획",
+   "amount": 31547000,
+   "count": 2,
+   "summary": "누리숲이 7일 안에 2건을 나눠 받음 · 합산 3,155만 원 (건별 최대 1,791만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 31547000,
+    "건수": 2,
+    "건별금액": [
+     17913000,
+     13634000
+    ],
+    "기간": "2026-12-11 ~ 2026-12-15"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "chuncheon:bc97933e9871",
+     "agency_id": "chuncheon",
+     "agency": "춘천시",
+     "department": "농업정책과 농정기획",
+     "contract_no": "R26TE20842031",
+     "title": "2027년 임도유지관리사업(구조개량-2차) 실시설계 용역",
+     "amount": 17913000,
+     "contract_date": "2026-12-11",
+     "vendor": "누리숲",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02538117&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "both"
+    },
+    {
+     "id": "chuncheon:9edd16166ae2",
+     "agency_id": "chuncheon",
+     "agency": "춘천시",
+     "department": "농업정책과 농정기획",
+     "contract_no": "R26TE20953866",
+     "title": "2027년 사방댐 설치 공사(감정2호) 실시설계 용역",
+     "amount": 13634000,
+     "contract_date": "2026-12-15",
+     "vendor": "누리숲",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02558217&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "both"
+    }
+   ],
+   "agency_id": "chuncheon"
+  },
+  {
    "id": "split-goseong:3e6ecdb0567a-goseong:46b741b9674",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -22561,7 +23476,7 @@
    "agency_id": "hongcheon"
   },
   {
-   "id": "split-jeongseon:366cf27072bf-jeongseon:60f7f7d",
+   "id": "split-jeongseon:366cf27072bf-jeongseon:947db61",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
    "severity": "중",
@@ -22590,17 +23505,17 @@
    ],
    "contracts": [
     {
-     "id": "jeongseon:60f7f7dd8779",
+     "id": "jeongseon:f5a4d75aac26",
      "agency_id": "jeongseon",
      "agency": "정선군",
      "department": "임계면",
-     "contract_no": "28536",
+     "contract_no": "28538",
      "title": "2026년 상수원보호구역 임계2리 배수로 정비공사",
      "amount": 10400000,
      "contract_date": "2026-12-17",
      "vendor": "주식회사 성심건설",
      "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_construction?ctrtAcctBookMngNo=202600116784",
-     "source_type": "crawl"
+     "source_type": "both"
     },
     {
      "id": "jeongseon:366cf27072bf",
@@ -22701,6 +23616,63 @@
     }
    ],
    "agency_id": "jeongseon"
+  },
+  {
+   "id": "split-goe:4ed68ae8a760-goe:7e59401849a9",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "강원특별자치도교육청 행정과 · 2026년 하반기 민주시민교육 및 환경교육 성과 보고회 위탁 용역",
+   "vendor": "주식회사 네이처앤드피플(NATUREANDPEOPLE Co,.Ltd)",
+   "agency": "강원특별자치도교육청",
+   "department": "행정과",
+   "amount": 31160000,
+   "count": 2,
+   "summary": "주식회사 네이처앤드피플(NATUREANDPEOPLE Co,.Ltd)가 7일 안에 2건을 나눠 받음 · 합산 3,116만 원 (건별 최대 1,587만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 31160000,
+    "건수": 2,
+    "건별금액": [
+     15870000,
+     15290000
+    ],
+    "기간": "2026-12-17 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "goe:7e59401849a9",
+     "agency_id": "goe",
+     "agency": "강원특별자치도교육청",
+     "department": "행정과",
+     "contract_no": "R26TE21042617",
+     "title": "2026년 하반기 민주시민교육 및 환경교육 성과 보고회 위탁 용역",
+     "amount": 15870000,
+     "contract_date": "2026-12-17",
+     "vendor": "주식회사 네이처앤드피플(NATUREANDPEOPLE Co,.Ltd)",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02566562&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "goe:4ed68ae8a760",
+     "agency_id": "goe",
+     "agency": "강원특별자치도교육청",
+     "department": "행정과",
+     "contract_no": "R26TE21246868",
+     "title": "2026년 하반기 민주시민교육 및 환경교육 성과 보고회 위탁 용역",
+     "amount": 15290000,
+     "contract_date": "2026-12-22",
+     "vendor": "주식회사 네이처앤드피플(NATUREANDPEOPLE Co,.Ltd)",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02566562&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "goe"
   },
   {
    "id": "split-hoengseong:d914da83ab79-hoengseong:efa9e",
@@ -22988,6 +23960,63 @@
    "agency_id": "yangyang"
   },
   {
+   "id": "split-wonju:06c46f8eef6c-wonju:e55b2216e1f7",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "원주시 회계과 · 우산동 도시재생 꿈드림센터 및 마을광장 신축공사 BF본인증용역",
+   "vendor": "아키텍트 B&amp;C",
+   "agency": "원주시",
+   "department": "회계과",
+   "amount": 30890000,
+   "count": 2,
+   "summary": "아키텍트 B&amp;C가 7일 안에 2건을 나눠 받음 · 합산 3,089만 원 (건별 최대 1,584만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 30890000,
+    "건수": 2,
+    "건별금액": [
+     15840000,
+     15050000
+    ],
+    "기간": "2026-12-22 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "wonju:e55b2216e1f7",
+     "agency_id": "wonju",
+     "agency": "원주시",
+     "department": "회계과",
+     "contract_no": "R26TE21243972",
+     "title": "우산동 도시재생 꿈드림센터 및 마을광장 신축공사 BF본인증용역",
+     "amount": 15840000,
+     "contract_date": "2026-12-22",
+     "vendor": "아키텍트 B&amp;C",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=2024010570E_5&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "wonju:06c46f8eef6c",
+     "agency_id": "wonju",
+     "agency": "원주시",
+     "department": "회계과",
+     "contract_no": "R26TE21244070",
+     "title": "중앙동 도시재생 문화공유플랫폼 신축공사 BF본인증용역",
+     "amount": 15050000,
+     "contract_date": "2026-12-22",
+     "vendor": "아키텍트 B&amp;C",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=20240200F13_5&ctrtChgOrd=02&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "wonju"
+  },
+  {
    "id": "split-hongcheon:46931674f3d4-hongcheon:7ab31f5",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -23043,6 +24072,63 @@
     }
    ],
    "agency_id": "hongcheon"
+  },
+  {
+   "id": "split-yangyang:753d4c910b3b-yangyang:8672101a9",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "양양군 세무회계과 · 2027년 양양사이클경기장 오수처리시설 위탁관리 용역",
+   "vendor": "주식회사 청수이앤씨",
+   "agency": "양양군",
+   "department": "세무회계과",
+   "amount": 30798000,
+   "count": 2,
+   "summary": "주식회사 청수이앤씨가 7일 안에 2건을 나눠 받음 · 합산 3,080만 원 (건별 최대 1,799만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 30798000,
+    "건수": 2,
+    "건별금액": [
+     17991000,
+     12807000
+    ],
+    "기간": "2026-12-22 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "yangyang:753d4c910b3b",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "세무회계과",
+     "contract_no": "R26TE21216402",
+     "title": "2027년 양양사이클경기장 오수처리시설 위탁관리 용역",
+     "amount": 17991000,
+     "contract_date": "2026-12-22",
+     "vendor": "주식회사 청수이앤씨",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02585419&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "yangyang:8672101a9029",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "세무회계과",
+     "contract_no": "R26TE21148149",
+     "title": "2027년 오산리 선사유적박물관 하수처리시설 위탁관리 용역",
+     "amount": 12807000,
+     "contract_date": "2026-12-22",
+     "vendor": "주식회사 청수이앤씨",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02567469&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "yangyang"
   },
   {
    "id": "split-hoengseong:341b0c488fad-hoengseong:37649",
@@ -23213,6 +24299,63 @@
     }
    ],
    "agency_id": "gangneung"
+  },
+  {
+   "id": "split-yangyang:78627494dc32-yangyang:f19ca73f7",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "양양군 관리팀 · 2026년 무인경비시스템 유지관리 용역",
+   "vendor": "에스케이쉴더스 주식회사 속초지점",
+   "agency": "양양군",
+   "department": "관리팀",
+   "amount": 30625960,
+   "count": 2,
+   "summary": "에스케이쉴더스 주식회사 속초지점이 7일 안에 2건을 나눠 받음 · 합산 3,063만 원 (건별 최대 1,531만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 30625960,
+    "건수": 2,
+    "건별금액": [
+     15313000,
+     15312960
+    ],
+    "기간": "2026-12-16 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "yangyang:f19ca73f7738",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "관리팀",
+     "contract_no": "R26TE20985653",
+     "title": "2026년 무인경비시스템 유지관리 용역",
+     "amount": 15312960,
+     "contract_date": "2026-12-16",
+     "vendor": "에스케이쉴더스 주식회사 속초지점",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA01266046&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "yangyang:78627494dc32",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "관리팀",
+     "contract_no": "R26TE21216874",
+     "title": "2027년 무인경비시스템 유지관리용역",
+     "amount": 15313000,
+     "contract_date": "2026-12-22",
+     "vendor": "에스케이쉴더스 주식회사 속초지점",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02579956&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "yangyang"
   },
   {
    "id": "split-inje:051ca128bb0b-inje:87e16b709d5e",
@@ -23728,6 +24871,77 @@
    "agency_id": "yeongwol"
   },
   {
+   "id": "split-jeongseon:30719f5a3c2e-jeongseon:862bff4",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "정선군 본청 · 「웰니스 생애 교육사업 」프로그램 운영을 위한 사무비품 구매",
+   "vendor": "현대컴퍼니",
+   "agency": "정선군",
+   "department": "본청",
+   "amount": 30000000,
+   "count": 3,
+   "summary": "현대컴퍼니가 7일 안에 3건을 나눠 받음 · 합산 3,000만 원 (건별 최대 1,000만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 30000000,
+    "건수": 3,
+    "건별금액": [
+     10000000,
+     10000000,
+     10000000
+    ],
+    "기간": "2026-12-15 ~ 2026-12-15"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "jeongseon:c3c983a918f6",
+     "agency_id": "jeongseon",
+     "agency": "정선군",
+     "department": "본청",
+     "contract_no": "18573",
+     "title": "「웰니스 생애 교육사업 」프로그램 운영을 위한 사무비품 구매",
+     "amount": 10000000,
+     "contract_date": "2026-12-15",
+     "vendor": "현대컴퍼니",
+     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316780",
+     "source_type": "crawl"
+    },
+    {
+     "id": "jeongseon:30719f5a3c2e",
+     "agency_id": "jeongseon",
+     "agency": "정선군",
+     "department": "본청",
+     "contract_no": "18566",
+     "title": "「웰니스 생애 교육사업 」프로그램 운영을 위한 사무비품 구매",
+     "amount": 10000000,
+     "contract_date": "2026-12-15",
+     "vendor": "현대컴퍼니",
+     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316780",
+     "source_type": "crawl"
+    },
+    {
+     "id": "jeongseon:862bff4ed478",
+     "agency_id": "jeongseon",
+     "agency": "정선군",
+     "department": "본청",
+     "contract_no": "18554",
+     "title": "「웰니스 생애 교육사업 」프로그램 운영을 위한 사무비품 구매",
+     "amount": 10000000,
+     "contract_date": "2026-12-15",
+     "vendor": "현대컴퍼니",
+     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316780",
+     "source_type": "crawl"
+    }
+   ],
+   "agency_id": "jeongseon"
+  },
+  {
    "id": "split-wonju:7520dbb9f64d-wonju:a82fb75be634",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -23894,6 +25108,120 @@
      "vendor": "주식회사 한도",
      "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02404657&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
      "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "hoengseong"
+  },
+  {
+   "id": "split-hwacheon:3ff7c0fc779c-hwacheon:83985a0fd",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "화천군 본청 · 2027 세계최대 실내얼음조각광장 내 아이스호텔 및 아이스바 조성에 따른",
+   "vendor": "",
+   "agency": "화천군",
+   "department": "본청",
+   "amount": 29835000,
+   "count": 2,
+   "summary": "업체 미상가 7일 안에 2건을 나눠 받음 · 합산 2,984만 원 (건별 최대 1,978만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 29835000,
+    "건수": 2,
+    "건별금액": [
+     19775000,
+     10060000
+    ],
+    "기간": "2026-12-14 ~ 2026-12-17"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "hwacheon:83985a0fdd39",
+     "agency_id": "hwacheon",
+     "agency": "화천군",
+     "department": "본청",
+     "contract_no": "202600314868",
+     "title": "2027 세계최대 실내얼음조각광장 내 아이스호텔 및 아이스바 조성에 따른 얼음구입",
+     "amount": 19775000,
+     "contract_date": "2026-12-14",
+     "vendor": "",
+     "detail_url": "https://contract.ihc.go.kr/situDetail/suwi/202600314868",
+     "source_type": "crawl"
+    },
+    {
+     "id": "hwacheon:3ff7c0fc779c",
+     "agency_id": "hwacheon",
+     "agency": "화천군",
+     "department": "본청",
+     "contract_no": "202600314966",
+     "title": "2027 세계최대 실내얼음조각광장 캐릭터 조성에 따른 칼라얼음 구입",
+     "amount": 10060000,
+     "contract_date": "2026-12-17",
+     "vendor": "",
+     "detail_url": "https://contract.ihc.go.kr/situDetail/suwi/202600314966",
+     "source_type": "crawl"
+    }
+   ],
+   "agency_id": "hwacheon"
+  },
+  {
+   "id": "split-hoengseong:5cbdcabd6938-hoengseong:92210",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "횡성군 상하수도사업소 · 갑천면 구방리 664-3일원 4개소 상수도누수복구공사 시행품의",
+   "vendor": "남산건설(주)",
+   "agency": "횡성군",
+   "department": "상하수도사업소",
+   "amount": 29811000,
+   "count": 2,
+   "summary": "남산건설(주)가 7일 안에 2건을 나눠 받음 · 합산 2,981만 원 (건별 최대 1,869만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 29811000,
+    "건수": 2,
+    "건별금액": [
+     18691000,
+     11120000
+    ],
+    "기간": "2026-12-22 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "hoengseong:9221077dfa5a",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98207",
+     "title": "갑천면 구방리 664-3일원 4개소 상수도누수복구공사 시행품의",
+     "amount": 18691000,
+     "contract_date": "2026-12-22",
+     "vendor": "남산건설(주)",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98207",
+     "source_type": "both"
+    },
+    {
+     "id": "hoengseong:5cbdcabd6938",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98206",
+     "title": "갑천면 상대리 459 가압장 설치공사 시행품의",
+     "amount": 11120000,
+     "contract_date": "2026-12-22",
+     "vendor": "남산건설(주)",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98206",
+     "source_type": "both"
     }
    ],
    "agency_id": "hoengseong"
@@ -24287,9 +25615,9 @@
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
    "severity": "중",
-   "title": "영월교육지원청 행정과 · 2027년 춘천교육지원청 지역교권보호위원회 속기용역",
+   "title": "태백교육지원청 행정과 · 2027년 춘천교육지원청 지역교권보호위원회 속기용역",
    "vendor": "속기법인대한 주식회사",
-   "agency": "영월교육지원청",
+   "agency": "태백교육지원청",
    "department": "행정과",
    "amount": 29682000,
    "count": 2,
@@ -26802,6 +28130,91 @@
    "agency_id": "hwacheon"
   },
   {
+   "id": "split-hwacheon:635f23fee7ec-hwacheon:663414731",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "화천군 본청 · 지촌천 불법시설물 철거 후속 정비사업(용담리 830-4번지 일원) 시행",
+   "vendor": "",
+   "agency": "화천군",
+   "department": "본청",
+   "amount": 28415160,
+   "count": 4,
+   "summary": "업체 미상가 7일 안에 4건을 나눠 받음 · 합산 2,842만 원 (건별 최대 1,430만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 28415160,
+    "건수": 4,
+    "건별금액": [
+     14297720,
+     7051740,
+     3903650,
+     3162050
+    ],
+    "기간": "2026-12-11 ~ 2026-12-17"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "hwacheon:8e4933ae4979",
+     "agency_id": "hwacheon",
+     "agency": "화천군",
+     "department": "본청",
+     "contract_no": "202600314722",
+     "title": "지촌천 불법시설물 철거 후속 정비사업(용담리 830-4번지 일원) 시행",
+     "amount": 14297720,
+     "contract_date": "2026-12-11",
+     "vendor": "",
+     "detail_url": "https://contract.ihc.go.kr/situDetail/suwi/202600314722",
+     "source_type": "crawl"
+    },
+    {
+     "id": "hwacheon:6634147310ff",
+     "agency_id": "hwacheon",
+     "agency": "화천군",
+     "department": "본청",
+     "contract_no": "202600314720",
+     "title": "광덕천 불법시설물 철거 후속정비사업(광덕리 1137-2번지 일원) 관급자재-레미콘",
+     "amount": 7051740,
+     "contract_date": "2026-12-11",
+     "vendor": "",
+     "detail_url": "https://contract.ihc.go.kr/situDetail/suwi/202600314720",
+     "source_type": "crawl"
+    },
+    {
+     "id": "hwacheon:7dd99e8c4aa1",
+     "agency_id": "hwacheon",
+     "agency": "화천군",
+     "department": "본청",
+     "contract_no": "202600314721",
+     "title": "광덕천 불법시설물 철거 후속정비사업(광덕리 1137-2번지 일원) 관급자재-철근",
+     "amount": 3903650,
+     "contract_date": "2026-12-11",
+     "vendor": "",
+     "detail_url": "https://contract.ihc.go.kr/situDetail/suwi/202600314721",
+     "source_type": "crawl"
+    },
+    {
+     "id": "hwacheon:635f23fee7ec",
+     "agency_id": "hwacheon",
+     "agency": "화천군",
+     "department": "본청",
+     "contract_no": "202600315008",
+     "title": "2026년 노후소교량 구조개선사업(용담리 24-11번지 일원) 시행",
+     "amount": 3162050,
+     "contract_date": "2026-12-17",
+     "vendor": "",
+     "detail_url": "https://contract.ihc.go.kr/situDetail/suwi/202600315008",
+     "source_type": "crawl"
+    }
+   ],
+   "agency_id": "hwacheon"
+  },
+  {
    "id": "split-hwacheon:8e87367dbbd4-hwacheon:a706bf33b",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -27455,6 +28868,77 @@
     }
    ],
    "agency_id": "hongcheon"
+  },
+  {
+   "id": "split-taebaek:b4a86d76e9b9-taebaek:be05ab36ba2",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "태백시 회계과 · 2027년 체육시설물 무인경비시스템 운영 용역",
+   "vendor": "에스케이쉴더스 주식회사",
+   "agency": "태백시",
+   "department": "회계과",
+   "amount": 28080000,
+   "count": 3,
+   "summary": "에스케이쉴더스 주식회사가 7일 안에 3건을 나눠 받음 · 합산 2,808만 원 (건별 최대 1,486만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 28080000,
+    "건수": 3,
+    "건별금액": [
+     14860800,
+     7279200,
+     5940000
+    ],
+    "기간": "2026-12-22 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "taebaek:f6958afea535",
+     "agency_id": "taebaek",
+     "agency": "태백시",
+     "department": "회계과",
+     "contract_no": "R26TE21246459",
+     "title": "2027년 체육시설물 무인경비시스템 운영 용역",
+     "amount": 14860800,
+     "contract_date": "2026-12-22",
+     "vendor": "에스케이쉴더스 주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02581802&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "taebaek:b4a86d76e9b9",
+     "agency_id": "taebaek",
+     "agency": "태백시",
+     "department": "회계과",
+     "contract_no": "R26TE21246507",
+     "title": "2027년 초과근무 관리시스템 유지보수 용역",
+     "amount": 7279200,
+     "contract_date": "2026-12-22",
+     "vendor": "에스케이쉴더스 주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02582231&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "taebaek:be05ab36ba2e",
+     "agency_id": "taebaek",
+     "agency": "태백시",
+     "department": "회계과",
+     "contract_no": "R26TE21246417",
+     "title": "2027년 산소드림도서관 무인경비 및 영상감시시스템 유지보수 용역",
+     "amount": 5940000,
+     "contract_date": "2026-12-22",
+     "vendor": "에스케이쉴더스 주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02581950&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "taebaek"
   },
   {
    "id": "split-sokcho:16168b155e6b-sokcho:8186385b50b5",
@@ -28566,6 +30050,63 @@
     }
    ],
    "agency_id": "goe"
+  },
+  {
+   "id": "split-yangyang:4a8740798a8d-yangyang:56a9a50b1",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "양양군 세무회계과 · 2027년 국가유산 재난방지시설(낙산사 방범) 유지관리 용역",
+   "vendor": "케이티텔레캅주식회사",
+   "agency": "양양군",
+   "department": "세무회계과",
+   "amount": 27120000,
+   "count": 2,
+   "summary": "케이티텔레캅주식회사가 7일 안에 2건을 나눠 받음 · 합산 2,712만 원 (건별 최대 1,782만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 27120000,
+    "건수": 2,
+    "건별금액": [
+     17820000,
+     9300000
+    ],
+    "기간": "2026-12-17 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "yangyang:4a8740798a8d",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "세무회계과",
+     "contract_no": "R26TE21104744",
+     "title": "2027년 국가유산 재난방지시설(낙산사 방범) 유지관리 용역",
+     "amount": 17820000,
+     "contract_date": "2026-12-17",
+     "vendor": "케이티텔레캅주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02554381&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "yangyang:56a9a50b1668",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "세무회계과",
+     "contract_no": "R26TE21234386",
+     "title": "2027년 양양종합운동장 CCTV시스템 유지보수 용역",
+     "amount": 9300000,
+     "contract_date": "2026-12-22",
+     "vendor": "케이티텔레캅주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02586867&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "yangyang"
   },
   {
    "id": "split-hongcheon:7bf02602d4ce-hongcheon:c4f10d7",
@@ -31486,77 +33027,6 @@
    "agency_id": "chuncheon"
   },
   {
-   "id": "split-hwacheon:6634147310ff-hwacheon:7dd99e8c4",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "화천군 본청 · 지촌천 불법시설물 철거 후속 정비사업(용담리 830-4번지 일원) 시행",
-   "vendor": "",
-   "agency": "화천군",
-   "department": "본청",
-   "amount": 25253110,
-   "count": 3,
-   "summary": "업체 미상가 7일 안에 3건을 나눠 받음 · 합산 2,525만 원 (건별 최대 1,430만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 25253110,
-    "건수": 3,
-    "건별금액": [
-     14297720,
-     7051740,
-     3903650
-    ],
-    "기간": "2026-12-11 ~ 2026-12-11"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "hwacheon:8e4933ae4979",
-     "agency_id": "hwacheon",
-     "agency": "화천군",
-     "department": "본청",
-     "contract_no": "202600314722",
-     "title": "지촌천 불법시설물 철거 후속 정비사업(용담리 830-4번지 일원) 시행",
-     "amount": 14297720,
-     "contract_date": "2026-12-11",
-     "vendor": "",
-     "detail_url": "https://contract.ihc.go.kr/situDetail/suwi/202600314722",
-     "source_type": "crawl"
-    },
-    {
-     "id": "hwacheon:6634147310ff",
-     "agency_id": "hwacheon",
-     "agency": "화천군",
-     "department": "본청",
-     "contract_no": "202600314720",
-     "title": "광덕천 불법시설물 철거 후속정비사업(광덕리 1137-2번지 일원) 관급자재-레미콘",
-     "amount": 7051740,
-     "contract_date": "2026-12-11",
-     "vendor": "",
-     "detail_url": "https://contract.ihc.go.kr/situDetail/suwi/202600314720",
-     "source_type": "crawl"
-    },
-    {
-     "id": "hwacheon:7dd99e8c4aa1",
-     "agency_id": "hwacheon",
-     "agency": "화천군",
-     "department": "본청",
-     "contract_no": "202600314721",
-     "title": "광덕천 불법시설물 철거 후속정비사업(광덕리 1137-2번지 일원) 관급자재-철근",
-     "amount": 3903650,
-     "contract_date": "2026-12-11",
-     "vendor": "",
-     "detail_url": "https://contract.ihc.go.kr/situDetail/suwi/202600314721",
-     "source_type": "crawl"
-    }
-   ],
-   "agency_id": "hwacheon"
-  },
-  {
    "id": "split-hongcheon:1b519accb310-hongcheon:cbacfbe",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -32967,27 +34437,26 @@
    "agency_id": "pyeongchang"
   },
   {
-   "id": "split-gwd:7eb0ac5b8bff-gwd:a0b2027ea68b",
+   "id": "split-goe:cf1c8b914c19-goe:f232e6a472fc",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
    "severity": "중",
-   "title": "강원특별자치도 총괄기획관 · 69대관령교 진입도로 차선규제봉 설치공사",
-   "vendor": "주식회사 진우에스씨",
-   "agency": "강원특별자치도",
-   "department": "총괄기획관",
-   "amount": 24231000,
-   "count": 3,
-   "summary": "주식회사 진우에스씨가 7일 안에 3건을 나눠 받음 · 합산 2,423만 원 (건별 최대 813만 원)",
+   "title": "인제교육지원청 행정과 · 2027년 인제군 공립학교 오수처리시설 유지관리 용역",
+   "vendor": "(주)이십일세기환경건설",
+   "agency": "인제교육지원청",
+   "department": "행정과",
+   "amount": 24306670,
+   "count": 2,
+   "summary": "(주)이십일세기환경건설이 7일 안에 2건을 나눠 받음 · 합산 2,431만 원 (건별 최대 1,241만 원)",
    "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
    "facts": {
-    "합산금액": 24231000,
-    "건수": 3,
+    "합산금액": 24306670,
+    "건수": 2,
     "건별금액": [
-     8127000,
-     8052000,
-     8052000
+     12414350,
+     11892320
     ],
-    "기간": "2026-12-09 ~ 2026-12-16"
+    "기간": "2026-12-21 ~ 2026-12-22"
    },
    "checks": [
     "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
@@ -32996,46 +34465,33 @@
    ],
    "contracts": [
     {
-     "id": "gwd:a0b2027ea68b",
-     "agency_id": "gwd",
-     "agency": "강원특별자치도",
-     "department": "총괄기획관",
-     "contract_no": "R26TE20719707",
-     "title": "69대관령교 진입도로 차선규제봉 설치공사",
-     "amount": 8127000,
-     "contract_date": "2026-12-09",
-     "vendor": "주식회사 진우에스씨",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02528001&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "id": "goe:cf1c8b914c19",
+     "agency_id": "goe",
+     "agency": "인제교육지원청",
+     "department": "행정과",
+     "contract_no": "R26TE21224882",
+     "title": "2027년 인제군 공립학교 오수처리시설 유지관리 용역",
+     "amount": 11892320,
+     "contract_date": "2026-12-21",
+     "vendor": "(주)이십일세기환경건설",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02520697&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
      "source_type": "g2b_api"
     },
     {
-     "id": "gwd:7eb0ac5b8bff",
-     "agency_id": "gwd",
-     "agency": "강원특별자치도",
-     "department": "총괄기획관",
-     "contract_no": "15830",
-     "title": "69대관령교 진입도로 차선규제봉 설치공사",
-     "amount": 8052000,
-     "contract_date": "2026-12-09",
-     "vendor": "주식회사 진우에스씨",
-     "detail_url": "https://confin.gwd.go.kr/contract/continfo/status/conconst?ctrtAcctBookMngNo=202600117336",
-     "source_type": "both"
-    },
-    {
-     "id": "gwd:ec4d326a69aa",
-     "agency_id": "gwd",
-     "agency": "강원특별자치도",
-     "department": "총괄기획관",
-     "contract_no": "R26TE20996599",
-     "title": "69대관령교 진입도로 차선규제봉 설치공사",
-     "amount": 8052000,
-     "contract_date": "2026-12-16",
-     "vendor": "주식회사 진우에스씨",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02528001&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "id": "goe:f232e6a472fc",
+     "agency_id": "goe",
+     "agency": "인제교육지원청",
+     "department": "행정과",
+     "contract_no": "R26TE21221376",
+     "title": "2026년 인제군 공립학교 오수처리시설 유지관리 용역",
+     "amount": 12414350,
+     "contract_date": "2026-12-22",
+     "vendor": "(주)이십일세기환경건설",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA01200786&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
      "source_type": "g2b_api"
     }
    ],
-   "agency_id": "gwd"
+   "agency_id": "goe"
   },
   {
    "id": "split-jeongseon:551631adae75-jeongseon:d6d3d42",
@@ -33420,6 +34876,77 @@
     }
    ],
    "agency_id": "hwacheon"
+  },
+  {
+   "id": "split-jeongseon:228bb31d8259-jeongseon:7b68317",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "정선군 본청 · 「웰니스 생애교육 사업」프로그램 운영을 위한 PC 구매",
+   "vendor": "와와시스템",
+   "agency": "정선군",
+   "department": "본청",
+   "amount": 24000000,
+   "count": 3,
+   "summary": "와와시스템이 7일 안에 3건을 나눠 받음 · 합산 2,400만 원 (건별 최대 800만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 24000000,
+    "건수": 3,
+    "건별금액": [
+     8000000,
+     8000000,
+     8000000
+    ],
+    "기간": "2026-12-15 ~ 2026-12-15"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "jeongseon:7b683171c141",
+     "agency_id": "jeongseon",
+     "agency": "정선군",
+     "department": "본청",
+     "contract_no": "18572",
+     "title": "「웰니스 생애교육 사업」프로그램 운영을 위한 PC 구매",
+     "amount": 8000000,
+     "contract_date": "2026-12-15",
+     "vendor": "와와시스템",
+     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316779",
+     "source_type": "both"
+    },
+    {
+     "id": "jeongseon:228bb31d8259",
+     "agency_id": "jeongseon",
+     "agency": "정선군",
+     "department": "본청",
+     "contract_no": "18565",
+     "title": "「웰니스 생애교육 사업」프로그램 운영을 위한 PC 구매",
+     "amount": 8000000,
+     "contract_date": "2026-12-15",
+     "vendor": "와와시스템",
+     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316779",
+     "source_type": "crawl"
+    },
+    {
+     "id": "jeongseon:ae92bbc712a4",
+     "agency_id": "jeongseon",
+     "agency": "정선군",
+     "department": "본청",
+     "contract_no": "18553",
+     "title": "「웰니스 생애교육 사업」프로그램 운영을 위한 PC 구매",
+     "amount": 8000000,
+     "contract_date": "2026-12-15",
+     "vendor": "와와시스템",
+     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316779",
+     "source_type": "crawl"
+    }
+   ],
+   "agency_id": "jeongseon"
   },
   {
    "id": "split-jeongseon:5d78587ddce9-jeongseon:6e8771b",
@@ -34574,6 +36101,63 @@
    "agency_id": "sokcho"
   },
   {
+   "id": "split-goe:b51751b51b8e-goe:e3e34b8ae578",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "신평초등학교 교육행정실 · 2026학년도 테마학습 스키캠프 용역계약",
+   "vendor": "(주)교육문화여행",
+   "agency": "신평초등학교",
+   "department": "교육행정실",
+   "amount": 23512000,
+   "count": 2,
+   "summary": "(주)교육문화여행이 7일 안에 2건을 나눠 받음 · 합산 2,351만 원 (건별 최대 1,262만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 23512000,
+    "건수": 2,
+    "건별금액": [
+     12624000,
+     10888000
+    ],
+    "기간": "2026-12-18 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "goe:e3e34b8ae578",
+     "agency_id": "goe",
+     "agency": "신림초등학교",
+     "department": "교육행정실",
+     "contract_no": "R26TE21095386",
+     "title": "2026학년도 테마학습 스키캠프 용역계약",
+     "amount": 10888000,
+     "contract_date": "2026-12-18",
+     "vendor": "(주)교육문화여행",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02533010&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "goe:b51751b51b8e",
+     "agency_id": "goe",
+     "agency": "신평초등학교",
+     "department": "교육행정실",
+     "contract_no": "R26TE21234330",
+     "title": "2026학년도 신평초 오감깨움 겨울스포츠 위탁 용역계약",
+     "amount": 12624000,
+     "contract_date": "2026-12-22",
+     "vendor": "(주)교육문화여행",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02593096&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "goe"
+  },
+  {
    "id": "split-wonju:848d796b8172-wonju:aeab54746f45",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -35457,6 +37041,63 @@
    "agency_id": "cheorwon"
   },
   {
+   "id": "split-hoengseong:a23088f1bf26-hoengseong:f0b80",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "횡성군 상하수도사업소 · 공근면 상동리 686-2일원 소규모수도시설 외선보수공사",
+   "vendor": "주식회사지한건설",
+   "agency": "횡성군",
+   "department": "상하수도사업소",
+   "amount": 23098000,
+   "count": 2,
+   "summary": "주식회사지한건설이 7일 안에 2건을 나눠 받음 · 합산 2,310만 원 (건별 최대 1,925만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 23098000,
+    "건수": 2,
+    "건별금액": [
+     19246000,
+     3852000
+    ],
+    "기간": "2026-12-22 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "hoengseong:a23088f1bf26",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98203",
+     "title": "공근면 상동리 686-2일원 소규모수도시설 외선보수공사",
+     "amount": 19246000,
+     "contract_date": "2026-12-22",
+     "vendor": "주식회사지한건설",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98203",
+     "source_type": "both"
+    },
+    {
+     "id": "hoengseong:f0b80df874e4",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98205",
+     "title": "공근면 어둔리 80-1 외 10개소 상수도 외선보수공사",
+     "amount": 3852000,
+     "contract_date": "2026-12-22",
+     "vendor": "주식회사지한건설",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98205",
+     "source_type": "both"
+    }
+   ],
+   "agency_id": "hoengseong"
+  },
+  {
    "id": "split-gwd:3bf2057bf40b-gwd:3e57ec925d65",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -35898,7 +37539,7 @@
    "agency_id": "wonju"
   },
   {
-   "id": "split-jeongseon:7bdacf3ec1b6-jeongseon:e147302",
+   "id": "split-jeongseon:47aea300ae7e-jeongseon:7bdacf3",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
    "severity": "중",
@@ -35926,11 +37567,11 @@
    ],
    "contracts": [
     {
-     "id": "jeongseon:e147302764eb",
+     "id": "jeongseon:47aea300ae7e",
      "agency_id": "jeongseon",
      "agency": "정선군",
      "department": "여량면",
-     "contract_no": "28525",
+     "contract_no": "28527",
      "title": "여량면 마을 공동집하장 휀스 설치 공사",
      "amount": 11400000,
      "contract_date": "2026-12-16",
@@ -36380,6 +38021,105 @@
     }
    ],
    "agency_id": "gwd"
+  },
+  {
+   "id": "split-hoengseong:00ff33ca6224-hoengseong:0de67",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "횡성군 상하수도사업소 · 우천면 상대리 94-1 일원 상수도 외선보수공사",
+   "vendor": "(합)아트이앤씨",
+   "agency": "횡성군",
+   "department": "상하수도사업소",
+   "amount": 22660000,
+   "count": 5,
+   "summary": "(합)아트이앤씨가 7일 안에 5건을 나눠 받음 · 합산 2,266만 원 (건별 최대 498만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 22660000,
+    "건수": 5,
+    "건별금액": [
+     4985000,
+     4932000,
+     4860000,
+     4228000,
+     3655000
+    ],
+    "기간": "2026-12-22 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "hoengseong:41860294d1c8",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98198",
+     "title": "우천면 상대리 94-1 일원 상수도 외선보수공사",
+     "amount": 4985000,
+     "contract_date": "2026-12-22",
+     "vendor": "(합)아트이앤씨",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98198",
+     "source_type": "both"
+    },
+    {
+     "id": "hoengseong:36e9fbc2399e",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98195",
+     "title": "횡성읍 읍하리 360 외 15개소 상수도 외선보수공사",
+     "amount": 4932000,
+     "contract_date": "2026-12-22",
+     "vendor": "(합)아트이앤씨",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98195",
+     "source_type": "both"
+    },
+    {
+     "id": "hoengseong:00ff33ca6224",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98200",
+     "title": "우천면 상대리 54-1 외 8개소 상수도 외선보수공사",
+     "amount": 4860000,
+     "contract_date": "2026-12-22",
+     "vendor": "(합)아트이앤씨",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98200",
+     "source_type": "both"
+    },
+    {
+     "id": "hoengseong:7a41cf452fe8",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98197",
+     "title": "우천면 상대리 41-4 상수도 외선보수공사",
+     "amount": 4228000,
+     "contract_date": "2026-12-22",
+     "vendor": "(합)아트이앤씨",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98197",
+     "source_type": "both"
+    },
+    {
+     "id": "hoengseong:0de673efa06a",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98199",
+     "title": "우천면 대미원로 13-9 외 7개소 상수도 외선보수공사",
+     "amount": 3655000,
+     "contract_date": "2026-12-22",
+     "vendor": "(합)아트이앤씨",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98199",
+     "source_type": "both"
+    }
+   ],
+   "agency_id": "hoengseong"
   },
   {
    "id": "split-goseong:b9b987ec9705-goseong:de8f48722aa",
@@ -36909,7 +38649,7 @@
    "agency_id": "hoengseong"
   },
   {
-   "id": "split-sokcho:6237511f872a-sokcho:897e677fb80b",
+   "id": "split-sokcho:897e677fb80b-sokcho:8d66b4401f35",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
    "severity": "중",
@@ -36964,11 +38704,11 @@
      "source_type": "both"
     },
     {
-     "id": "sokcho:6237511f872a",
+     "id": "sokcho:8d66b4401f35",
      "agency_id": "sokcho",
      "agency": "속초시",
      "department": "-",
-     "contract_no": "8408",
+     "contract_no": "8409",
      "title": "만리근린공원 부지 정리사업 재해예방 기술지도 용역",
      "amount": 1188000,
      "contract_date": "2026-12-09",
@@ -37892,6 +39632,63 @@
    "agency_id": "yeongwol"
   },
   {
+   "id": "split-hoengseong:497e761f3062-hoengseong:63ed4",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "횡성군 상하수도사업소 · 공근면 학담배수지 일원 4개소 상수도 외선보수공사",
+   "vendor": "주식회사 한도",
+   "agency": "횡성군",
+   "department": "상하수도사업소",
+   "amount": 21855000,
+   "count": 2,
+   "summary": "주식회사 한도가 7일 안에 2건을 나눠 받음 · 합산 2,186만 원 (건별 최대 1,691만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 21855000,
+    "건수": 2,
+    "건별금액": [
+     16910000,
+     4945000
+    ],
+    "기간": "2026-12-22 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "hoengseong:63ed46e89da5",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98217",
+     "title": "공근면 학담배수지 일원 4개소 상수도 외선보수공사",
+     "amount": 16910000,
+     "contract_date": "2026-12-22",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98217",
+     "source_type": "both"
+    },
+    {
+     "id": "hoengseong:497e761f3062",
+     "agency_id": "hoengseong",
+     "agency": "횡성군",
+     "department": "상하수도사업소",
+     "contract_no": "98216",
+     "title": "횡성읍 금계로 1026 외 10개소 상수도 외선보수공사",
+     "amount": 4945000,
+     "contract_date": "2026-12-22",
+     "vendor": "주식회사 한도",
+     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98216",
+     "source_type": "both"
+    }
+   ],
+   "agency_id": "hoengseong"
+  },
+  {
    "id": "split-samcheok:412dc9a3818b-samcheok:83614d7b6",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -38146,6 +39943,63 @@
     }
    ],
    "agency_id": "goseong"
+  },
+  {
+   "id": "split-jeongseon:01bca4016d02-jeongseon:611db49",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "정선군 정선군 회계과 · 2027년도 안전관리 기술지원 용역",
+   "vendor": "한국안전원 주식회사",
+   "agency": "정선군",
+   "department": "정선군 회계과",
+   "amount": 21800000,
+   "count": 2,
+   "summary": "한국안전원 주식회사가 7일 안에 2건을 나눠 받음 · 합산 2,180만 원 (건별 최대 1,090만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 21800000,
+    "건수": 2,
+    "건별금액": [
+     10900000,
+     10900000
+    ],
+    "기간": "2026-12-21 ~ 2026-12-21"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "jeongseon:01bca4016d02",
+     "agency_id": "jeongseon",
+     "agency": "정선군",
+     "department": "정선군 회계과",
+     "contract_no": "R26TE21146450",
+     "title": "2027년도 안전관리 기술지원 용역",
+     "amount": 10900000,
+     "contract_date": "2026-12-21",
+     "vendor": "한국안전원 주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02572881&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "jeongseon:611db49d14e3",
+     "agency_id": "jeongseon",
+     "agency": "정선군",
+     "department": "정선군 회계과",
+     "contract_no": "R26TE21228278",
+     "title": "2027년도 안전관리 기술지원 용역",
+     "amount": 10900000,
+     "contract_date": "2026-12-21",
+     "vendor": "한국안전원 주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02572881&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "jeongseon"
   },
   {
    "id": "split-hoengseong:1a0b0a968822-hoengseong:e08c2",
@@ -38746,63 +40600,6 @@
    "agency_id": "yeongwol"
   },
   {
-   "id": "split-pyeongchang:5cd27c474f36-pyeongchang:634",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "평창군 총무팀 · 용산1리(283번지 일원) 배수로 정비공사",
-   "vendor": "태산건설 주식회사",
-   "agency": "평창군",
-   "department": "총무팀",
-   "amount": 21453000,
-   "count": 2,
-   "summary": "태산건설 주식회사가 7일 안에 2건을 나눠 받음 · 합산 2,145만 원 (건별 최대 1,100만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 21453000,
-    "건수": 2,
-    "건별금액": [
-     11003000,
-     10450000
-    ],
-    "기간": "2026-11-27 ~ 2026-12-01"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "pyeongchang:634cbe356453",
-     "agency_id": "pyeongchang",
-     "agency": "평창군",
-     "department": "총무팀",
-     "contract_no": "202600113531",
-     "title": "용산1리(283번지 일원) 배수로 정비공사",
-     "amount": 10450000,
-     "contract_date": "2026-11-27",
-     "vendor": "태산건설 주식회사",
-     "detail_url": "https://www.pc.go.kr/contract/continfo/status/conconst?ctrtAcctBookMngNo=202600113531",
-     "source_type": "both"
-    },
-    {
-     "id": "pyeongchang:5cd27c474f36",
-     "agency_id": "pyeongchang",
-     "agency": "평창군",
-     "department": "총무팀",
-     "contract_no": "202600113546",
-     "title": "횡계7리(산430-1번지 일원) 배수로 정비공사",
-     "amount": 11003000,
-     "contract_date": "2026-12-01",
-     "vendor": "태산건설 주식회사",
-     "detail_url": "https://www.pc.go.kr/contract/continfo/status/conconst?ctrtAcctBookMngNo=202600113546",
-     "source_type": "both"
-    }
-   ],
-   "agency_id": "pyeongchang"
-  },
-  {
    "id": "split-yanggu:6c0ffe977994-yanggu:702eb01e2467",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
@@ -38858,6 +40655,63 @@
     }
    ],
    "agency_id": "yanggu"
+  },
+  {
+   "id": "split-hongcheon:7ded750b233a-hongcheon:dad2678",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "홍천군 세무회계과 · 농촌유학 가족체류시설 배수로 설치공사",
+   "vendor": "주식회사 에스엔제이건설",
+   "agency": "홍천군",
+   "department": "세무회계과",
+   "amount": 21449000,
+   "count": 2,
+   "summary": "주식회사 에스엔제이건설이 7일 안에 2건을 나눠 받음 · 합산 2,145만 원 (건별 최대 1,096만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 21449000,
+    "건수": 2,
+    "건별금액": [
+     10960000,
+     10489000
+    ],
+    "기간": "2026-12-16 ~ 2026-12-21"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "hongcheon:7ded750b233a",
+     "agency_id": "hongcheon",
+     "agency": "홍천군",
+     "department": "세무회계과",
+     "contract_no": "R26TE21174183",
+     "title": "농촌유학 가족체류시설 배수로 설치공사",
+     "amount": 10960000,
+     "contract_date": "2026-12-16",
+     "vendor": "주식회사 에스엔제이건설",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02459747&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "hongcheon:dad26788a552",
+     "agency_id": "hongcheon",
+     "agency": "홍천군",
+     "department": "세무회계과",
+     "contract_no": "R26TE21232676",
+     "title": "농촌유학 가족체류시설 배수로 설치공사",
+     "amount": 10489000,
+     "contract_date": "2026-12-21",
+     "vendor": "주식회사 에스엔제이건설",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02459747&ctrtChgOrd=02&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "hongcheon"
   },
   {
    "id": "split-goe:799bbd4b0150-goe:9f5285266992",
@@ -38972,6 +40826,63 @@
     }
    ],
    "agency_id": "yanggu"
+  },
+  {
+   "id": "split-pyeongchang:5cd27c474f36-pyeongchang:aba",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "평창군 총무팀 · 용산1리(283번지 일원) 배수로 정비공사",
+   "vendor": "태산건설 주식회사",
+   "agency": "평창군",
+   "department": "총무팀",
+   "amount": 21363900,
+   "count": 2,
+   "summary": "태산건설 주식회사가 7일 안에 2건을 나눠 받음 · 합산 2,136만 원 (건별 최대 1,100만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 21363900,
+    "건수": 2,
+    "건별금액": [
+     11003000,
+     10360900
+    ],
+    "기간": "2026-11-27 ~ 2026-12-01"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "pyeongchang:aba188509245",
+     "agency_id": "pyeongchang",
+     "agency": "평창군",
+     "department": "총무팀",
+     "contract_no": "202600113531",
+     "title": "용산1리(283번지 일원) 배수로 정비공사",
+     "amount": 10360900,
+     "contract_date": "2026-11-27",
+     "vendor": "태산건설 주식회사",
+     "detail_url": "https://www.pc.go.kr/contract/continfo/status/conconst?ctrtAcctBookMngNo=202600113531",
+     "source_type": "both"
+    },
+    {
+     "id": "pyeongchang:5cd27c474f36",
+     "agency_id": "pyeongchang",
+     "agency": "평창군",
+     "department": "총무팀",
+     "contract_no": "202600113546",
+     "title": "횡계7리(산430-1번지 일원) 배수로 정비공사",
+     "amount": 11003000,
+     "contract_date": "2026-12-01",
+     "vendor": "태산건설 주식회사",
+     "detail_url": "https://www.pc.go.kr/contract/continfo/status/conconst?ctrtAcctBookMngNo=202600113546",
+     "source_type": "both"
+    }
+   ],
+   "agency_id": "pyeongchang"
   },
   {
    "id": "split-goseong:d0c911135efb-goseong:d685905e935",
@@ -39202,26 +41113,26 @@
    "agency_id": "goe"
   },
   {
-   "id": "split-jeongseon:515d7fded968-jeongseon:d6cb7d3",
+   "id": "split-wonju:18741f76f059-wonju:4f1a492b0bc8",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
    "severity": "중",
-   "title": "정선군 본청 · 산림목재클러스터 조성사업(목재수집센터) 사무동 교육.회의용 전자칠판 구매",
-   "vendor": "주식회사 디엘피컴퍼니",
-   "agency": "정선군",
-   "department": "본청",
-   "amount": 21200000,
+   "title": "원주시 회계과 · 시민주권담당관 신설에 따른 사무용 가구 구입_기획과",
+   "vendor": "다솜우드",
+   "agency": "원주시",
+   "department": "회계과",
+   "amount": 21188000,
    "count": 2,
-   "summary": "주식회사 디엘피컴퍼니가 7일 안에 2건을 나눠 받음 · 합산 2,120만 원 (건별 최대 1,060만 원)",
+   "summary": "다솜우드가 7일 안에 2건을 나눠 받음 · 합산 2,119만 원 (건별 최대 1,851만 원)",
    "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
    "facts": {
-    "합산금액": 21200000,
+    "합산금액": 21188000,
     "건수": 2,
     "건별금액": [
-     10600000,
-     10600000
+     18507000,
+     2681000
     ],
-    "기간": "2026-12-15 ~ 2026-12-15"
+    "기간": "2026-12-21 ~ 2026-12-21"
    },
    "checks": [
     "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
@@ -39230,33 +41141,90 @@
    ],
    "contracts": [
     {
-     "id": "jeongseon:515d7fded968",
-     "agency_id": "jeongseon",
-     "agency": "정선군",
-     "department": "본청",
-     "contract_no": "18567",
-     "title": "산림목재클러스터 조성사업(목재수집센터) 사무동 교육.회의용 전자칠판 구매",
-     "amount": 10600000,
-     "contract_date": "2026-12-15",
-     "vendor": "주식회사 디엘피컴퍼니",
-     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316781",
-     "source_type": "crawl"
+     "id": "wonju:18741f76f059",
+     "agency_id": "wonju",
+     "agency": "원주시",
+     "department": "회계과",
+     "contract_no": "R26TE21234617",
+     "title": "시민주권담당관 신설에 따른 사무용 가구 구입_기획과",
+     "amount": 18507000,
+     "contract_date": "2026-12-21",
+     "vendor": "다솜우드",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02580650&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
     },
     {
-     "id": "jeongseon:d6cb7d3ecde5",
-     "agency_id": "jeongseon",
-     "agency": "정선군",
-     "department": "본청",
-     "contract_no": "18555",
-     "title": "산림목재클러스터 조성사업(목재수집센터) 사무동 교육.회의용 전자칠판 구매",
-     "amount": 10600000,
-     "contract_date": "2026-12-15",
-     "vendor": "주식회사 디엘피컴퍼니",
-     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316781",
-     "source_type": "both"
+     "id": "wonju:4f1a492b0bc8",
+     "agency_id": "wonju",
+     "agency": "원주시",
+     "department": "회계과",
+     "contract_no": "R26TE21176173",
+     "title": "증원에 따른 사무가구 구입_징수과",
+     "amount": 2681000,
+     "contract_date": "2026-12-21",
+     "vendor": "다솜우드",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02580664&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
     }
    ],
-   "agency_id": "jeongseon"
+   "agency_id": "wonju"
+  },
+  {
+   "id": "split-wonju:39e3743028d2-wonju:6ff2a9d18c33",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "원주시 회계과 · 미술관건립추진단 신설에 따른 사무용 가구_문화예술과",
+   "vendor": "만종사무용가구",
+   "agency": "원주시",
+   "department": "회계과",
+   "amount": 21178000,
+   "count": 2,
+   "summary": "만종사무용가구가 7일 안에 2건을 나눠 받음 · 합산 2,118만 원 (건별 최대 1,630만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 21178000,
+    "건수": 2,
+    "건별금액": [
+     16300000,
+     4878000
+    ],
+    "기간": "2026-12-22 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "wonju:39e3743028d2",
+     "agency_id": "wonju",
+     "agency": "원주시",
+     "department": "회계과",
+     "contract_no": "R26TE21227865",
+     "title": "미술관건립추진단 신설에 따른 사무용 가구_문화예술과",
+     "amount": 16300000,
+     "contract_date": "2026-12-22",
+     "vendor": "만종사무용가구",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02580493&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "wonju:6ff2a9d18c33",
+     "agency_id": "wonju",
+     "agency": "원주시",
+     "department": "회계과",
+     "contract_no": "R26TE21227999",
+     "title": "사무용 가구 구입_건설과",
+     "amount": 4878000,
+     "contract_date": "2026-12-22",
+     "vendor": "만종사무용가구",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02580718&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "wonju"
   },
   {
    "id": "split-gwd:39d4ffccd656-gwd:f6842eab5167",
@@ -39485,6 +41453,63 @@
     }
    ],
    "agency_id": "hoengseong"
+  },
+  {
+   "id": "split-yangyang:3a796297d841-yangyang:80d97ac87",
+   "type": "SPLIT",
+   "type_label": "쪼개기 수의계약",
+   "severity": "중",
+   "title": "양양군 세무회계과 · 2027년 양양전통시장 공영주차장 주차관제시스템 통합콜센터 외주 용역",
+   "vendor": "아마노코리아(주)",
+   "agency": "양양군",
+   "department": "세무회계과",
+   "amount": 21039000,
+   "count": 2,
+   "summary": "아마노코리아(주)가 7일 안에 2건을 나눠 받음 · 합산 2,104만 원 (건별 최대 1,058만 원)",
+   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
+   "facts": {
+    "합산금액": 21039000,
+    "건수": 2,
+    "건별금액": [
+     10584000,
+     10455000
+    ],
+    "기간": "2026-12-22 ~ 2026-12-22"
+   },
+   "checks": [
+    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
+    "각 건의 계약 사유·견적 수(1인 견적 여부)",
+    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
+   ],
+   "contracts": [
+    {
+     "id": "yangyang:80d97ac87393",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "세무회계과",
+     "contract_no": "R26TE21148146",
+     "title": "2027년 양양전통시장 공영주차장 주차관제시스템 통합콜센터 외주 용역",
+     "amount": 10584000,
+     "contract_date": "2026-12-22",
+     "vendor": "아마노코리아(주)",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02569856&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    },
+    {
+     "id": "yangyang:3a796297d841",
+     "agency_id": "yangyang",
+     "agency": "양양군",
+     "department": "세무회계과",
+     "contract_no": "R26TE21237410",
+     "title": "2027년 양양종합운동장 주차관제 유지보수 용역",
+     "amount": 10455000,
+     "contract_date": "2026-12-22",
+     "vendor": "아마노코리아(주)",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02585000&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "yangyang"
   },
   {
    "id": "split-wonju:b18a899680af-wonju:f9c906aa75c3",
@@ -40510,14 +42535,14 @@
    "agency_id": "yeongwol"
   },
   {
-   "id": "split-hoengseong:8f3b9d3e5c1d-hoengseong:b3c17",
+   "id": "split-hoengseong:2dd1961caa50-hoengseong:41c8a",
    "type": "SPLIT",
    "type_label": "쪼개기 수의계약",
    "severity": "중",
-   "title": "횡성군 상하수도사업소 · 서원면 유현리(유현교차로 인근) 서원배수지 설치공사 관급자재(기계 및 배",
+   "title": "횡성군 수도행정 · 서원면 유현리(유현교차로 인근) 서원배수지 설치공사 관급자재(기계 및 배",
    "vendor": "주식회사 서원이엔지",
    "agency": "횡성군",
-   "department": "상하수도사업소",
+   "department": "수도행정",
    "amount": 20633000,
    "count": 2,
    "summary": "주식회사 서원이엔지가 7일 안에 2건을 나눠 받음 · 합산 2,063만 원 (건별 최대 1,883만 원)",
@@ -40538,29 +42563,29 @@
    ],
    "contracts": [
     {
-     "id": "hoengseong:b3c17392feba",
+     "id": "hoengseong:41c8a68e3119",
      "agency_id": "hoengseong",
      "agency": "횡성군",
-     "department": "상하수도사업소",
-     "contract_no": "98035",
+     "department": "수도행정",
+     "contract_no": "R26TE20999195",
      "title": "서원면 유현리(유현교차로 인근) 서원배수지 설치공사 관급자재(기계 및 배관설치) 구입",
      "amount": 18833000,
      "contract_date": "2026-12-16",
      "vendor": "주식회사 서원이엔지",
-     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98035",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02558281&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
      "source_type": "both"
     },
     {
-     "id": "hoengseong:8f3b9d3e5c1d",
+     "id": "hoengseong:2dd1961caa50",
      "agency_id": "hoengseong",
      "agency": "횡성군",
-     "department": "상하수도사업소",
-     "contract_no": "98036",
+     "department": "수도행정",
+     "contract_no": "R26TE20999589",
      "title": "서원면 유현리(유현교차로 인근) 서원배수지 설치공사 관급자재(수질측정기 흡입,토출배관설치) 구입",
      "amount": 1800000,
      "contract_date": "2026-12-16",
      "vendor": "주식회사 서원이엔지",
-     "detail_url": "https://gyeyak.hsg.go.kr/contract/post/98036",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02557942&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
      "source_type": "both"
     }
    ],
@@ -41820,63 +43845,6 @@
    "agency_id": "sokcho"
   },
   {
-   "id": "split-jeongseon:30719f5a3c2e-jeongseon:862bff4",
-   "type": "SPLIT",
-   "type_label": "쪼개기 수의계약",
-   "severity": "중",
-   "title": "정선군 본청 · 「웰니스 생애 교육사업 」프로그램 운영을 위한 사무비품 구매",
-   "vendor": "현대컴퍼니",
-   "agency": "정선군",
-   "department": "본청",
-   "amount": 20000000,
-   "count": 2,
-   "summary": "현대컴퍼니가 7일 안에 2건을 나눠 받음 · 합산 2,000만 원 (건별 최대 1,000만 원)",
-   "threshold": "같은 부서·같은 업체 / 7일 이내 / 건별 2,000만 원 미만 & 합산 2,000만 원 이상 / 계약명 유사도 0.45 이상",
-   "facts": {
-    "합산금액": 20000000,
-    "건수": 2,
-    "건별금액": [
-     10000000,
-     10000000
-    ],
-    "기간": "2026-12-15 ~ 2026-12-15"
-   },
-   "checks": [
-    "지방계약법 시행령 제77조(분할계약 금지) 위반 여부",
-    "각 건의 계약 사유·견적 수(1인 견적 여부)",
-    "동일 사업을 나눈 근거가 있는지(예산 절감·현장 여건) 발주부서 해명"
-   ],
-   "contracts": [
-    {
-     "id": "jeongseon:30719f5a3c2e",
-     "agency_id": "jeongseon",
-     "agency": "정선군",
-     "department": "본청",
-     "contract_no": "18566",
-     "title": "「웰니스 생애 교육사업 」프로그램 운영을 위한 사무비품 구매",
-     "amount": 10000000,
-     "contract_date": "2026-12-15",
-     "vendor": "현대컴퍼니",
-     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316780",
-     "source_type": "crawl"
-    },
-    {
-     "id": "jeongseon:862bff4ed478",
-     "agency_id": "jeongseon",
-     "agency": "정선군",
-     "department": "본청",
-     "contract_no": "18554",
-     "title": "「웰니스 생애 교육사업 」프로그램 운영을 위한 사무비품 구매",
-     "amount": 10000000,
-     "contract_date": "2026-12-15",
-     "vendor": "현대컴퍼니",
-     "detail_url": "https://www.jeongseon.go.kr/portal/admininfo/contractinfo/privatecontract/private_goods?ctrtAcctBookMngNo=202600316780",
-     "source_type": "crawl"
-    }
-   ],
-   "agency_id": "jeongseon"
-  },
-  {
    "id": "new-대화건설 주식회사",
    "type": "NEWCOMER",
    "type_label": "신생법인 특혜(의심)",
@@ -41955,46 +43923,6 @@
     }
    ],
    "agency_id": "goe"
-  },
-  {
-   "id": "new-리뉴어스 주식회사",
-   "type": "NEWCOMER",
-   "type_label": "신생법인 특혜(의심)",
-   "severity": "하",
-   "title": "영월군 · 리뉴어스 주식회사 첫 등장 62.3억 원",
-   "vendor": "리뉴어스 주식회사",
-   "agency": "영월군",
-   "department": "",
-   "amount": 6228189000,
-   "count": 1,
-   "summary": "수집된 계약 중 이 업체의 첫 계약이 2026-12-14 62.3억 원 · 전체 등장 1건",
-   "threshold": "수집 데이터 내 등장 1건 이하 & 첫 계약 1.0억 원 이상 (설립일 데이터 없음 → '데이터 첫 등장' 기준)",
-   "facts": {
-    "첫 계약일": "2026-12-14",
-    "첫 계약금액": 6228189000,
-    "등장 건수": 1
-   },
-   "checks": [
-    "법인등기부·사업자등록증으로 설립일 확인(국세청 사업자 상태 조회)",
-    "설립 후 첫 수주까지 걸린 기간과 입찰 참여 자격",
-    "대표자·주소가 기존 수주 업체와 겹치는지(페이퍼컴퍼니 의심)"
-   ],
-   "contracts": [
-    {
-     "id": "yeongwol:f7ce738ab0c2",
-     "agency_id": "yeongwol",
-     "agency": "영월군",
-     "department": "",
-     "contract_no": "R26TE20986887",
-     "title": "영월군 공공하수처리시설 관리대행용역-1차분",
-     "amount": 6228189000,
-     "contract_date": "2026-12-14",
-     "vendor": "리뉴어스 주식회사",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01306886&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    }
-   ],
-   "agency_id": "yeongwol"
   },
   {
    "id": "new-주식회사 장원",
@@ -42437,46 +44365,6 @@
    "agency_id": "wonju"
   },
   {
-   "id": "new-주식회사 동성환경엔지니어링",
-   "type": "NEWCOMER",
-   "type_label": "신생법인 특혜(의심)",
-   "severity": "하",
-   "title": "횡성군 · 주식회사 동성환경엔지니어링 첫 등장 34.9억 원",
-   "vendor": "주식회사 동성환경엔지니어링",
-   "agency": "횡성군",
-   "department": "수도행정",
-   "amount": 3493465000,
-   "count": 1,
-   "summary": "수집된 계약 중 이 업체의 첫 계약이 2026-12-18 34.9억 원 · 전체 등장 1건",
-   "threshold": "수집 데이터 내 등장 1건 이하 & 첫 계약 1.0억 원 이상 (설립일 데이터 없음 → '데이터 첫 등장' 기준)",
-   "facts": {
-    "첫 계약일": "2026-12-18",
-    "첫 계약금액": 3493465000,
-    "등장 건수": 1
-   },
-   "checks": [
-    "법인등기부·사업자등록증으로 설립일 확인(국세청 사업자 상태 조회)",
-    "설립 후 첫 수주까지 걸린 기간과 입찰 참여 자격",
-    "대표자·주소가 기존 수주 업체와 겹치는지(페이퍼컴퍼니 의심)"
-   ],
-   "contracts": [
-    {
-     "id": "hoengseong:c60f33782232",
-     "agency_id": "hoengseong",
-     "agency": "횡성군",
-     "department": "수도행정",
-     "contract_no": "R26TE21165332",
-     "title": "횡성군 공공하수처리시설 단순관리대행 용역(2026년)",
-     "amount": 3493465000,
-     "contract_date": "2026-12-18",
-     "vendor": "주식회사 동성환경엔지니어링",
-     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA01272154&ctrtChgOrd=04&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-     "source_type": "g2b_api"
-    }
-   ],
-   "agency_id": "hoengseong"
-  },
-  {
    "id": "new-대유종합건설 주식회사",
    "type": "NEWCOMER",
    "type_label": "신생법인 특혜(의심)",
@@ -42875,6 +44763,86 @@
     }
    ],
    "agency_id": "pyeongchang"
+  },
+  {
+   "id": "new-신평건설 주식회사",
+   "type": "NEWCOMER",
+   "type_label": "신생법인 특혜(의심)",
+   "severity": "하",
+   "title": "삼척시 · 신평건설 주식회사 첫 등장 27.3억 원",
+   "vendor": "신평건설 주식회사",
+   "agency": "삼척시",
+   "department": "회계과",
+   "amount": 2728017480,
+   "count": 1,
+   "summary": "수집된 계약 중 이 업체의 첫 계약이 2026-12-21 27.3억 원 · 전체 등장 1건",
+   "threshold": "수집 데이터 내 등장 1건 이하 & 첫 계약 1.0억 원 이상 (설립일 데이터 없음 → '데이터 첫 등장' 기준)",
+   "facts": {
+    "첫 계약일": "2026-12-21",
+    "첫 계약금액": 2728017480,
+    "등장 건수": 1
+   },
+   "checks": [
+    "법인등기부·사업자등록증으로 설립일 확인(국세청 사업자 상태 조회)",
+    "설립 후 첫 수주까지 걸린 기간과 입찰 참여 자격",
+    "대표자·주소가 기존 수주 업체와 겹치는지(페이퍼컴퍼니 의심)"
+   ],
+   "contracts": [
+    {
+     "id": "samcheok:4286db307421",
+     "agency_id": "samcheok",
+     "agency": "삼척시",
+     "department": "회계과",
+     "contract_no": "R26TE21171796",
+     "title": "폐산업시설 문화재생사업 2단계(2차)(1차분,전체분)",
+     "amount": 2728017480,
+     "contract_date": "2026-12-21",
+     "vendor": "신평건설 주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02236235&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "samcheok"
+  },
+  {
+   "id": "new-유원건설 주식회사",
+   "type": "NEWCOMER",
+   "type_label": "신생법인 특혜(의심)",
+   "severity": "하",
+   "title": "춘천시 · 유원건설 주식회사 첫 등장 27.0억 원",
+   "vendor": "유원건설 주식회사",
+   "agency": "춘천시",
+   "department": "회계과",
+   "amount": 2695492000,
+   "count": 1,
+   "summary": "수집된 계약 중 이 업체의 첫 계약이 2026-12-08 27.0억 원 · 전체 등장 1건",
+   "threshold": "수집 데이터 내 등장 1건 이하 & 첫 계약 1.0억 원 이상 (설립일 데이터 없음 → '데이터 첫 등장' 기준)",
+   "facts": {
+    "첫 계약일": "2026-12-08",
+    "첫 계약금액": 2695492000,
+    "등장 건수": 1
+   },
+   "checks": [
+    "법인등기부·사업자등록증으로 설립일 확인(국세청 사업자 상태 조회)",
+    "설립 후 첫 수주까지 걸린 기간과 입찰 참여 자격",
+    "대표자·주소가 기존 수주 업체와 겹치는지(페이퍼컴퍼니 의심)"
+   ],
+   "contracts": [
+    {
+     "id": "chuncheon:23ec66789be9",
+     "agency_id": "chuncheon",
+     "agency": "춘천시",
+     "department": "회계과",
+     "contract_no": "R26TE20659959",
+     "title": "퇴계천 지방하천 정비사업(3차)",
+     "amount": 2695492000,
+     "contract_date": "2026-12-08",
+     "vendor": "유원건설 주식회사",
+     "detail_url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01567487&ctrtChgOrd=02&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+     "source_type": "g2b_api"
+    }
+   ],
+   "agency_id": "chuncheon"
   }
  ]
 }
